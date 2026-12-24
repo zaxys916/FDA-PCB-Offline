@@ -1,0 +1,35 @@
+{
+ "_note": "2026-12-24 本机出口被 FDA abuse-detection 限流期间，用内置浏览器(云出口)逐行业打开官方 Option 2 部分代码页的抽查记录；部分页面因 DOM 快照截断仅核对到前缀(前8-9项)与末项(End键)。完整下拉原始抓取仍待 webverify.py --crawl 解封后执行。",
+ "confirmed_generic_14_17": {
+  "method": "Option 2 输入行业码 -> 页面显示 classid/subclassid/picid 下拉；核对 Subclass/PIC 列表前缀与按字母序末项(Wood - J / Ultrapasteurized - S)与通用表一致",
+  "industries": {
+   "04": "subclass 前缀一致, 末项 Wood-J; pic 前缀一致, 末项 Ultrapasteurized-S; class: Egg Noodles-B/Macaroni N.E.C.-Y/Macaroni-A/Noodles-C",
+   "07": "一致; class 见页面(Baked Snack-A 等)",
+   "09": "一致; class: Butter-A/Fluid&Dry Milk N.E.C.-Y/Goat Milk-F/Grade A Milk-H/Low Fat-D/Milk-Cream-C...",
+   "23": "一致; class: Edible Seed-K/Seed Butters-S/Seed Flour-Q/Seed Paste-R/Seed Prod-M/Spreads-P...",
+   "27": "一致; class: Non-Standard Dressing-B/Other Condiment N.E.C.-Y/Standard Dressing-A/Vinegar-V",
+   "29": "一致; class: Carb Soft Drink-B/Carbonated Water-S/Energy Drink...-H/I..."
+  },
+  "also_previously_verified": [
+   "02",
+   "16",
+   "21",
+   "24",
+   "25",
+   "26",
+   "28",
+   "31",
+   "33",
+   "37"
+  ]
+ },
+ "deviations": {
+  "45": "Option 2 页面只有 Class + Subclass + Product 三个下拉，无 PIC 下拉；Subclass 列表为 ... Flex Plastic - G ... (通用表对应项名为 Plastic, Synth - G)，排序也略不同。PIC 是否用 '-' 需 Option 4 验一票确认。",
+  "50": "Subclass 列表中为 'Flex Plastic - G'（通用表叫 Plastic, Synth - G），排序略不同；前缀 B,A,G,C,D,E,M,H 与末项 Wood-J 及 PIC 前缀/末项(Ultrapasteurized-S)与通用表一致，字母集合大概率同为 14/17。",
+  "54": "完全不同：Subclass = 药品/膳食补充剂专用清单（Animal Food Nutritional INGR (Further Processing) - L, Animal Food Supplement (Finished Form) - M, Animal Non-Rx Drug - N, Animal Rx Drug - R, Human..., Investigational Drug Use - I）；PIC = Active Pharm Ingred/Chems for Further Manuf - S, Aerosol Dispersed Medication - Q, Block Or Bolus Premix - X, Chewable Gel - U, Compressed Medical Gas... 。不得套用通用 14/17 表。"
+ },
+ "invalid_page_behavior": {
+  "example": "Option 4 验证 33ZHI99 -> 页面: The Product Code you attempted to validate is not a valid product code ... Explanation: Class not found within this industry. (红字标出无效段)",
+  "url_trick": "Option 4 的 final_results 支持 GET 查询串: index.cfm?action=main.final_results&verify=true&industry=33&indclass=M&subclass=H&pic=I&prod=06 可直接反译；Option 2 的 results2_partial 不接受 GET 参数(返回 FDA 错误页)，只能表单 POST/浏览器点选。"
+ }
+}

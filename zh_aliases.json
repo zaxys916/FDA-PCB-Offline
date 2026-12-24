@@ -1,0 +1,22 @@
+{
+  "火鸡面": {
+    "industry": "04",
+    "class_product": "C-07",
+    "note": "火鸡面为辣鸡风味方便面（Hot Chicken Flavor Ramen），按官方条目 04C-07 Noodles, Instant / 方便面（速食面）归类；第 4/5 位按实物包装与工艺自选，首票须 PCB Option 4 Verify"
+  },
+  "螺蛳粉": {
+    "industry": "04",
+    "class_product": "C-07",
+    "note": "螺蛳粉（Luosifen）是袋装/杯装速食米粉，按官方条目 04C-07 Noodles, Instant / 方便面（速食面）归类；若报的是非即食干米粉（需煮、无调味包），应改核 04Y-02 Rice Vermicelli / 米粉，勿归 02 行业 Rice Flour（那是大米磨的粉）；第 4/5 位按实物包装与工艺自选，首票须 PCB Option 4 Verify"
+  },
+  "酸辣粉": {
+    "industry": "04",
+    "class_product": "C-07",
+    "note": "酸辣粉为速食粉丝/面制品，按官方条目 04C-07 Noodles, Instant 归类；非即食干粉丝应核 04Y-03 Bean Thread；第 4/5 位按实物包装与工艺自选，首票须 PCB Option 4 Verify"
+  },
+  "米线": {
+    "industry": "04",
+    "class_product": "Y-02",
+    "note": "米线为大米制条状米粉（Rice Vermicelli），按官方条目 04Y-02 归类；即食调味米线应改核 04C-07 Noodles, Instant；勿归 02 行业 Rice Flour（大米粉原料）；第 4/5 位按实物包装与工艺自选，首票须 PCB Option 4 Verify"
+  }
+}

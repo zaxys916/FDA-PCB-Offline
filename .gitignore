@@ -1,0 +1,25 @@
+# 凭据（绝不入库）
+pcb_credentials.json
+pcb_credentials.json.txt
+.env
+
+# 业务数据 / 实际报关案例 / 官方缓存（脱敏排除）
+parsed.json
+parsed.json.bak
+cases.json
+official_cache/
+webcache/
+build_report.json
+reference_codes_verified.csv
+
+# 客户案例向量表（cases.lance 含实际报关品名与备注，脱敏排除）
+fda_lancedb/cases.lance/
+
+# 大模型（首次克隆后运行 python fetch_model.py 下载，约 224MB）
+models/
+
+# 运行产物
+__pycache__/
+*.pyc
+*.pyo
+*.log
