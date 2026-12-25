@@ -13,6 +13,7 @@
 | `query.py` | 检索、RRF 融合、`/verify` 预检、`--bench`、`SUBCLASS(14)`/`PIC(17)`/`VERIFIED`/`SPECIAL_RULES` |
 | `cases.json` | 28 条已核实报关案例 |
 | `zh_aliases.json` | 中文通名 → 三段码映射（如「火鸡面」→ `04C-07`），仅三段码、第 4/5 位仍按实物选；可继续追加 |
+| `en_aliases.json` | 英文品名短语 → 三段码映射（整词短语匹配，如 `tom yum` → `38B-99`，标 `source=en_alias`），仅三段码、第 4/5 位仍按实物选；可继续追加 |
 | `industry_rules.json` | 6 行业（04/07/09/23/27/29）官方 Option 2 合法 Subclass/PIC |
 | `industry_probe_notes.json` | 45/50/54 例外与 Option 4 GET 规律 |
 | `pcbapi.py` | 官方 REST 客户端（严格按官方 pcb-python.txt 示例构造请求，含 Apology 识别与缓存） |

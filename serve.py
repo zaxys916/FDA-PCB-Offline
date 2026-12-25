@@ -128,8 +128,8 @@ async function doQuery(){
   const d=await call('/query?q='+encodeURIComponent(q));
   let h='<div class="muted">'+d.ms+' ms · '+d.count+' 条 · 官方 Verify 仍必需</div>';
   if(d.cases.length) h+='<div class="box"><b>已核实案例</b> '+esc(d.cases[0].code)+' — '+esc(d.cases[0].desc)+'<br>'+esc(d.cases[0].note.slice(0,300))+'</div>';
-  const an=(d.results.find(r=>r.source==='zh_alias'&&r.note)||{}).note;
-  if(an) h+='<div class="box"><b>中文别名依据</b> '+esc(an)+'</div>';
+  const an=(d.results.find(r=>(r.source==='zh_alias'||r.source==='en_alias')&&r.note)||{}).note;
+  if(an) h+='<div class="box"><b>别名依据</b> '+esc(an)+'</div>';
   h+='<table><tr><th>推导</th><th>Class-Product</th><th>英文品名</th><th>中文</th><th>行业</th><th>细分位</th></tr>';
   for(const r of d.results){
     let st;

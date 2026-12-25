@@ -324,25 +324,42 @@ def search(query, industry=None, topk=8, explain=False):
         scores[k] = scores.get(k, 0.0) + v
     by_id = {r["id"]: r for r in vec_hits + fts_hits + like_hits}
 
-    # 5) 官方英文品名/别名精确命中：直接注入前列，避免被长串报关描述稀释
+    # 5) 品名别名/通名命中（中文 zh_aliases.json + 英文 en_aliases.json）：注入前列
+    #    中文键按去标点紧凑串包含匹配；英文键按规范化后的整词短语匹配（避免 tom 命中 tomato）
     m = meta()
-    za = HERE / "zh_aliases.json"
-    if za.exists():
-        qz = re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", (query or "").lower())
+    qz = re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", (query or "").lower())
+    qn = " " + re.sub(r"[^a-z0-9]+", " ", (query or "").lower()).strip() + " "
+    alias_done = False
+    for fname, src_tag in (("zh_aliases.json", "zh_alias"), ("en_aliases.json", "en_alias")):
+        za = HERE / fname
+        if not za.exists():
+            continue
         for name, item in json.loads(za.read_text(encoding="utf-8")).items():
-            if name in qz:
-                ind_z, cp_z = item["industry"], item["class_product"]
-                if industry and ind_z != industry:
-                    continue
-                rid = -100 - len(scores)
-                by_id[rid] = {
-                    "id": rid, "industry": ind_z, "industry_name": m["names"].get(ind_z, ind_z),
-                    "class_product": cp_z, "product_en": m["cp"].get((ind_z, cp_z), ("", ""))[0],
-                    "product_zh": m["cp"].get((ind_z, cp_z), ("", ""))[1],
-                    "_alias_name": name, "_alias_note": item.get("note", ""),
-                }
-                scores[rid] = 11.0
-                break
+            key = str(name).strip()
+            if not key:
+                continue
+            if re.search(r"[\u4e00-\u9fff]", key):
+                hit = re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", key.lower()) in qz
+            else:
+                kn = re.sub(r"[^a-z0-9]+", " ", key.lower()).strip()
+                hit = bool(kn) and f" {kn} " in qn
+            if not hit:
+                continue
+            ind_z, cp_z = item["industry"], item["class_product"]
+            if industry and ind_z != industry:
+                continue
+            rid = -100 - len(scores)
+            by_id[rid] = {
+                "id": rid, "industry": ind_z, "industry_name": m["names"].get(ind_z, ind_z),
+                "class_product": cp_z, "product_en": m["cp"].get((ind_z, cp_z), ("", ""))[0],
+                "product_zh": m["cp"].get((ind_z, cp_z), ("", ""))[1],
+                "_alias_src": src_tag, "_alias_name": name, "_alias_note": item.get("note", ""),
+            }
+            scores[rid] = 11.0
+            alias_done = True
+            break
+        if alias_done:
+            break
     alias_hits = official_alias_hits(query, topn=10 if industry else 3)
     if industry:
         alias_hits = [h for h in alias_hits if h[0] == industry][:3]
@@ -481,7 +498,7 @@ def result_dict(rank, r, scores):
             res["warning"] = "17 行业现行 PCB 无此 Class（官方 GET /product/ 与 /productcode/ 实测无效），本地为历史表条目，勿用"
         return res
     if r["id"] < -99:
-        res["source"] = "zh_alias"
+        res["source"] = r.get("_alias_src") or "zh_alias"
         if r.get("_alias_note"):
             res["note"] = r["_alias_note"]
     elif r["id"] < 0:

@@ -21,7 +21,8 @@
 ├── pcbapi.py             官方 REST API 客户端（Verify / 全表）
 ├── webverify.py          官方网页表单客户端（Verify / Search / crawl）
 ├── fetch_model.py        下载 384 维 ONNX 模型到 models/minilm
-├── zh_aliases.json       中文通名 → 三段码映射（如 火鸡面 → 04C-07）
+├── zh_aliases.json       中文通名 → 三段码映射（如 火鸡面 → 04C-07、冬阴功 → 38B-99）
+├── en_aliases.json       英文品名短语 → 三段码映射（如 tom yum → 38B-99，整词短语匹配）
 ├── industry_rules.json   行业规则（核实状态、Subclass/PIC 取值对照）
 ├── industry_probe_notes.json
 ├── requirements.txt
@@ -79,7 +80,7 @@ python skill/scripts/fda.py add-case 33MHI06 --desc "品名" --note "依据"
 
 ## 检索与判定机制
 
-1. **中文通名精确层**（`zh_aliases.json`）：如「火鸡面 → 04C-07」「螺蛳粉 → 04C-07」「米线 → 04Y-02」，命中标 `source=zh_alias`；仅给三段码，第 4/5 位仍按实物选。
+1. **通名/别名精确层**：中文 `zh_aliases.json`（如「火鸡面 → 04C-07」「螺蛳粉 → 04C-07」「米线 → 04Y-02」「冬阴功 → 38B-99」，标 `source=zh_alias`）；英文 `en_aliases.json`（整词短语匹配，如 `tom yum` → `38B-99`，标 `source=en_alias`）。命中后连同依据说明置顶，仅给三段码，第 4/5 位仍按实物选。
 2. **官方英文别名层**：官方全表中的同义品名（如 `Tai Tan Tsoi`、`Ba Mee Noodle`）命中标 `source=official_alias`。
 3. **案例层（置顶）**：基于 `cases.json` 的词面（英文词 + 中文二元组 IDF + 中文整段短语命中如 泡椒/甜辣酱/方便面/速溶咖啡）召回，向量相似度仅作兜底且需词面重合（避免「火鸡面」误召「拌面酱」）；命中后直接注入 `results[0]`，标 `source=case`，完整 7 位参考码时 `subclass_pic_state=verified_case`、仅三段参考码时为 `case_ref`。案例表需自行维护。
 4. **向量 + 全文融合**：384 维多语言向量（paraphrase-multilingual-MiniLM-L12-v2）+ `product_en` FTS + `zh_tokens` 中文二元组 FTS + LIKE，RRF 融合排序。
