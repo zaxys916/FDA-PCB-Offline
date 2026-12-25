@@ -236,5 +236,40 @@
     "note": "姜黄提取物（Turmeric Extract）按官方条目 28C-49 Turmeric, Natural Extract or Flavor (Spice)（姜黄，天然提取物/香精）归类，行业 28 香辛料、香精及食用盐，作食品调味/配料用。同物区分：整粒姜黄 28A-49 Haldi / Turmeric, Whole；姜黄粉 28B-49 Turmeric, Ground, Cracked；若作色素/着色剂用（姜黄油树脂 Turmeric Oleoresin）→ 50L-30，姜黄/姜黄素着色剂 → 50L-29（50 行业 Color Additive）；若为膳食补充剂成品（姜黄/姜黄素胶囊片剂）→ 54K-22 Turmeric (Herbal & Botanicals, not Teas II)，茶饮形态 54J-22；Curcuma 系条目（28A/B/C-68）是姜黄属另一组，按实物学名核对。28 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋 / H 硬塑瓶罐 / C 玻璃 / E 金属 / F 纸袋 / D 层压复合），第 5 位按工艺（干混分装常温非商业无菌 T；干燥口径 H），首票须官方 Option 4 Verify",
     "product_en": "Turmeric, Natural Extract or Flavor (Spice)",
     "product_zh": "姜黄（天然提取物/香精）"
+  },
+  "berberine hcl": {
+    "industry": "54",
+    "class_product": "F-99",
+    "note": "盐酸小檗碱（Berberine HCl / Berberine Hydrochloride，黄连素）是黄连、黄柏、北美黄连（Goldenseal）等植物中提取的生物碱单体，常作膳食补充剂原料（血糖/代谢类），按 54 行业 Herbal & Botanicals (not Teas) 兜底：54F-99 Herbals & Botanicals (not Teas), N.E.C.。官方全表 26,357 行无 berberine / goldenseal / hydrastis / coptis 专门条目；20A~F-21 Berberis Dumetorum / Barberry 是**小檗果实及其果酱果汁**（20 行业水果），不是小檗碱提取物，勿用；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类表，纯生物碱单体不属茶饮。若为已获批人用药品制剂，不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
+    "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
+    "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
+  },
+  "berberine hydrochloride": {
+    "industry": "54",
+    "class_product": "F-99",
+    "note": "盐酸小檗碱（Berberine HCl / Berberine Hydrochloride，黄连素）是黄连、黄柏、北美黄连（Goldenseal）等植物中提取的生物碱单体，常作膳食补充剂原料（血糖/代谢类），按 54 行业 Herbal & Botanicals (not Teas) 兜底：54F-99 Herbals & Botanicals (not Teas), N.E.C.。官方全表 26,357 行无 berberine / goldenseal / hydrastis / coptis 专门条目；20A~F-21 Berberis Dumetorum / Barberry 是**小檗果实及其果酱果汁**（20 行业水果），不是小檗碱提取物，勿用；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类表，纯生物碱单体不属茶饮。若为已获批人用药品制剂，不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
+    "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
+    "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
+  },
+  "berberine": {
+    "industry": "54",
+    "class_product": "F-99",
+    "note": "盐酸小檗碱（Berberine HCl / Berberine Hydrochloride，黄连素）是黄连、黄柏、北美黄连（Goldenseal）等植物中提取的生物碱单体，常作膳食补充剂原料（血糖/代谢类），按 54 行业 Herbal & Botanicals (not Teas) 兜底：54F-99 Herbals & Botanicals (not Teas), N.E.C.。官方全表 26,357 行无 berberine / goldenseal / hydrastis / coptis 专门条目；20A~F-21 Berberis Dumetorum / Barberry 是**小檗果实及其果酱果汁**（20 行业水果），不是小檗碱提取物，勿用；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类表，纯生物碱单体不属茶饮。若为已获批人用药品制剂，不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
+    "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
+    "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
+  },
+  "berberine chloride": {
+    "industry": "54",
+    "class_product": "F-99",
+    "note": "盐酸小檗碱（Berberine HCl / Berberine Hydrochloride，黄连素）是黄连、黄柏、北美黄连（Goldenseal）等植物中提取的生物碱单体，常作膳食补充剂原料（血糖/代谢类），按 54 行业 Herbal & Botanicals (not Teas) 兜底：54F-99 Herbals & Botanicals (not Teas), N.E.C.。官方全表 26,357 行无 berberine / goldenseal / hydrastis / coptis 专门条目；20A~F-21 Berberis Dumetorum / Barberry 是**小檗果实及其果酱果汁**（20 行业水果），不是小檗碱提取物，勿用；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类表，纯生物碱单体不属茶饮。若为已获批人用药品制剂，不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
+    "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
+    "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
+  },
+  "berberine hci": {
+    "industry": "54",
+    "class_product": "F-99",
+    "note": "盐酸小檗碱（Berberine HCl / Berberine Hydrochloride，黄连素）是黄连、黄柏、北美黄连（Goldenseal）等植物中提取的生物碱单体，常作膳食补充剂原料（血糖/代谢类），按 54 行业 Herbal & Botanicals (not Teas) 兜底：54F-99 Herbals & Botanicals (not Teas), N.E.C.。官方全表 26,357 行无 berberine / goldenseal / hydrastis / coptis 专门条目；20A~F-21 Berberis Dumetorum / Barberry 是**小檗果实及其果酱果汁**（20 行业水果），不是小檗碱提取物，勿用；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类表，纯生物碱单体不属茶饮。若为已获批人用药品制剂，不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
+    "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
+    "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
   }
 }
