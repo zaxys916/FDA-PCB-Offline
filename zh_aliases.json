@@ -130,5 +130,26 @@
     "note": "Croscarmellose Sodium（交联羧甲纤维素钠 / 交联 CMC-Na）是片剂、胶囊用的超级崩解剂，属药用辅料，走 55 行业（Pharm Necess & Ctnr For Drug/Bio）。官方全表 26,357 行无 croscarmellose 专门条目：55 行业同功能只有 55R39 Polacrilin Potassium (Tablet Disintegrant)，是另一种化学成分；55R12 Carboxymethylcellulose Sodium (Pharmaceutic Necessity - Suspending Agent) 是非交联 CMC-Na 作混悬剂，用途不同勿混用；55R42/43/44/45 等 Tablet Excipient 也各指具体成分。故按 55R99 Pharmaceutic Necessities, N.E.C.（药用辅料/必备品，其他未列名）兜底。区分实物：作药品崩解剂/辅料→本节 55R99；作食品增稠稳定剂且为普通（非交联）CMC-Na→属食品添加剂 45/46 行业；化妆品用→53；药用普通 CMC-Na 作混悬剂→55R12。交联羧甲纤维素钠未列入美国允许食品添加剂，不作食品用。55 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 选定，首票须 Option 4 Verify",
     "product_en": "Pharmaceutic Necessities, N.E.C.",
     "product_zh": "药用辅料/必备品（其他未列名）"
+  },
+  "硫酸氨基葡萄糖钾": {
+    "industry": "54",
+    "class_product": "K-13",
+    "note": "氨基葡萄糖硫酸钾（Glucosamine Sulfate Potassium / Potassium Chloride 稳定型）按官方条目 54K-13 Glucosamine Sulfate（Herbal and Botanicals, not Teas II；行业 54 维生素/矿物质/蛋白质及非常规膳食补充剂）归类。同组区分：54K-14 是盐酸氨基葡萄糖（Glucosamine Hydrochloride）；54J-13 是茶饮形态的 Glucosamine Sulfate（Herbals and Botanical Teas II），非茶饮勿用；55P-01 Glucosamine (Pharmaceutic Necessity) 是药品辅料用途的 55 行业条目，不用于膳食补充剂成品；钾 54B-11 是矿物质钾元素、50 行业叶绿素铜钠钾是着色剂，均非本品。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 选定，首票须 Option 4 Verify",
+    "product_en": "Glucosamine Sulfate",
+    "product_zh": "硫酸氨基葡萄糖"
+  },
+  "氨基葡萄糖硫酸钾": {
+    "industry": "54",
+    "class_product": "K-13",
+    "note": "氨基葡萄糖硫酸钾（Glucosamine Sulfate Potassium / Potassium Chloride 稳定型）按官方条目 54K-13 Glucosamine Sulfate（Herbal and Botanicals, not Teas II；行业 54 维生素/矿物质/蛋白质及非常规膳食补充剂）归类。同组区分：54K-14 是盐酸氨基葡萄糖（Glucosamine Hydrochloride）；54J-13 是茶饮形态的 Glucosamine Sulfate（Herbals and Botanical Teas II），非茶饮勿用；55P-01 Glucosamine (Pharmaceutic Necessity) 是药品辅料用途的 55 行业条目，不用于膳食补充剂成品；钾 54B-11 是矿物质钾元素、50 行业叶绿素铜钠钾是着色剂，均非本品。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 选定，首票须 Option 4 Verify",
+    "product_en": "Glucosamine Sulfate",
+    "product_zh": "硫酸氨基葡萄糖"
+  },
+  "硫酸氨基葡萄糖钾盐": {
+    "industry": "54",
+    "class_product": "K-13",
+    "note": "氨基葡萄糖硫酸钾（Glucosamine Sulfate Potassium / Potassium Chloride 稳定型）按官方条目 54K-13 Glucosamine Sulfate（Herbal and Botanicals, not Teas II；行业 54 维生素/矿物质/蛋白质及非常规膳食补充剂）归类。同组区分：54K-14 是盐酸氨基葡萄糖（Glucosamine Hydrochloride）；54J-13 是茶饮形态的 Glucosamine Sulfate（Herbals and Botanical Teas II），非茶饮勿用；55P-01 Glucosamine (Pharmaceutic Necessity) 是药品辅料用途的 55 行业条目，不用于膳食补充剂成品；钾 54B-11 是矿物质钾元素、50 行业叶绿素铜钠钾是着色剂，均非本品。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 选定，首票须 Option 4 Verify",
+    "product_en": "Glucosamine Sulfate",
+    "product_zh": "硫酸氨基葡萄糖"
   }
 }
