@@ -34,3 +34,7 @@ official_diffs/
 *.bak[0-9]*
 en_aliases.json.bak*
 zh_aliases.json.bak*
+
+# 全表倒排索引（由快照派生，可 rebuild）
+official_index.sqlite
+official_index.sqlite.tmp

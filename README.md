@@ -129,6 +129,25 @@ python official_diff.py --list                 # 查看已有快照
 - 比对五张表的新增、删除/停用与描述变更：Industry 按 `INDID`、Class 按 `INDID-CLASSID`、Subclass 按 `SUBCLASSID`、PIC 按 `PICID`、Product 按「`INDID+CLASS+GROUP` | 品名」计数比对。
 - 建议每月执行一次 `--snapshot --refresh` 后直接跑比对，关注 Product 新增/停用码；若官方新增或停用了组合，再按需运行 `patch_official.py` → `build.py` → `patch.py` 更新本地库。
 
+### 全表倒排索引（`official_index.py`，独立工具）
+
+把快照的 `product.json` 建成 SQLite FTS5 倒排索引 `official_index.sqlite`（约 2.2MB），用于「全表排查」——确认某品名在官方 26,357 行里有无条目、哪些是误配、哪些组共用同码。**不参与也不改动 `query.py` 的排序与判定逻辑**，仅替代反复加载 23MB JSON 逐词遍历的做法。
+
+```bash
+python official_index.py build                  # 从最新快照重建索引（约 0.1s）
+python official_index.py search flax linseed    # 多词 AND，默认前缀匹配
+python official_index.py search flax --any      # 任一词命中（OR）
+python official_index.py search ala --exact     # 整词匹配（不展开前缀）
+python official_index.py search "flaxseed oil" --phrase   # 连续短语（可命中连字符写法）
+python official_index.py search flax --indid 26 --count   # 限行业、只输出条数
+python official_index.py dups 54                # 同 INDID-CLASS-GROUP 多条（7 位码反译歧义风险）
+python official_index.py stats                  # 索引概况
+```
+
+- 词法：FTS5 `unicode61`，按整词/前缀匹配（`ala` 不再误吃 `Gala`、`Kala Jeera`）；`alpha-linolenic` 这类连字符写法拆词后可被 `search "alpha linolenic"` 命中。
+- `dups` 直接列出「一组两位码对应多条 PRODDESC」的组（如 `54F-99` 同时含 Herbals N.E.C. 与 Swedish Bilberry），是判断反译歧义的依据。
+- 索引文件由快照派生，已在 `.gitignore` 排除；快照更新后重跑 `build` 即可。库内批量调用：`import official_index; official_index.search("flax")`。
+
 ---
 
 ## 从零重建（仅当需要更新数据）
