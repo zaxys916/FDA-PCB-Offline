@@ -68,5 +68,54 @@
     "note": "姜粉（Ginger Powder / Ground Ginger）对应官方条目 28B-19 Ginger, Ground, Cracked (Spice)（姜，粉碎/破碎）；整粒干姜用 28A-19 Ginger, Whole (Spice)（另有 Geung 中式姜根 28A-19、Shoga 日式姜根 28A-19）；姜提取物/香精 28C-19；新鲜生姜根茎作蔬菜另核 25J-24 Ginger Root (Root & Tuber Vegetable)，姜黄不是姜（50 行业）。28 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋 / H 硬塑瓶罐 / C 玻璃 / E 金属 / F 纸袋 / D 层压复合），第 5 位按工艺（干混分装常温非商业无菌 T；干燥口径 H），首票须官方 Option 4 Verify",
     "product_en": "Ginger, Ground, Cracked (Spice)",
     "product_zh": "姜（粉碎/破碎）"
+  },
+  "croscarmellose sodium": {
+    "industry": "55",
+    "class_product": "R-99",
+    "note": "Croscarmellose Sodium（交联羧甲纤维素钠 / 交联 CMC-Na）是片剂、胶囊用的超级崩解剂，属药用辅料，走 55 行业（Pharm Necess & Ctnr For Drug/Bio）。官方全表 26,357 行无 croscarmellose 专门条目：55 行业同功能只有 55R39 Polacrilin Potassium (Tablet Disintegrant)，是另一种化学成分；55R12 Carboxymethylcellulose Sodium (Pharmaceutic Necessity - Suspending Agent) 是非交联 CMC-Na 作混悬剂，用途不同勿混用；55R42/43/44/45 等 Tablet Excipient 也各指具体成分。故按 55R99 Pharmaceutic Necessities, N.E.C.（药用辅料/必备品，其他未列名）兜底。区分实物：作药品崩解剂/辅料→本节 55R99；作食品增稠稳定剂且为普通（非交联）CMC-Na→属食品添加剂 45/46 行业；化妆品用→53；药用普通 CMC-Na 作混悬剂→55R12。交联羧甲纤维素钠未列入美国允许食品添加剂，不作食品用。55 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 选定，首票须 Option 4 Verify",
+    "product_en": "Pharmaceutic Necessities, N.E.C.",
+    "product_zh": "药用辅料/必备品（其他未列名）"
+  },
+  "croscarmellose": {
+    "industry": "55",
+    "class_product": "R-99",
+    "note": "Croscarmellose Sodium（交联羧甲纤维素钠 / 交联 CMC-Na）是片剂、胶囊用的超级崩解剂，属药用辅料，走 55 行业（Pharm Necess & Ctnr For Drug/Bio）。官方全表 26,357 行无 croscarmellose 专门条目：55 行业同功能只有 55R39 Polacrilin Potassium (Tablet Disintegrant)，是另一种化学成分；55R12 Carboxymethylcellulose Sodium (Pharmaceutic Necessity - Suspending Agent) 是非交联 CMC-Na 作混悬剂，用途不同勿混用；55R42/43/44/45 等 Tablet Excipient 也各指具体成分。故按 55R99 Pharmaceutic Necessities, N.E.C.（药用辅料/必备品，其他未列名）兜底。区分实物：作药品崩解剂/辅料→本节 55R99；作食品增稠稳定剂且为普通（非交联）CMC-Na→属食品添加剂 45/46 行业；化妆品用→53；药用普通 CMC-Na 作混悬剂→55R12。交联羧甲纤维素钠未列入美国允许食品添加剂，不作食品用。55 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 选定，首票须 Option 4 Verify",
+    "product_en": "Pharmaceutic Necessities, N.E.C.",
+    "product_zh": "药用辅料/必备品（其他未列名）"
+  },
+  "sodium croscarmellose": {
+    "industry": "55",
+    "class_product": "R-99",
+    "note": "Croscarmellose Sodium（交联羧甲纤维素钠 / 交联 CMC-Na）是片剂、胶囊用的超级崩解剂，属药用辅料，走 55 行业（Pharm Necess & Ctnr For Drug/Bio）。官方全表 26,357 行无 croscarmellose 专门条目：55 行业同功能只有 55R39 Polacrilin Potassium (Tablet Disintegrant)，是另一种化学成分；55R12 Carboxymethylcellulose Sodium (Pharmaceutic Necessity - Suspending Agent) 是非交联 CMC-Na 作混悬剂，用途不同勿混用；55R42/43/44/45 等 Tablet Excipient 也各指具体成分。故按 55R99 Pharmaceutic Necessities, N.E.C.（药用辅料/必备品，其他未列名）兜底。区分实物：作药品崩解剂/辅料→本节 55R99；作食品增稠稳定剂且为普通（非交联）CMC-Na→属食品添加剂 45/46 行业；化妆品用→53；药用普通 CMC-Na 作混悬剂→55R12。交联羧甲纤维素钠未列入美国允许食品添加剂，不作食品用。55 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 选定，首票须 Option 4 Verify",
+    "product_en": "Pharmaceutic Necessities, N.E.C.",
+    "product_zh": "药用辅料/必备品（其他未列名）"
+  },
+  "crossarmellose sodium": {
+    "industry": "55",
+    "class_product": "R-99",
+    "note": "Croscarmellose Sodium（交联羧甲纤维素钠 / 交联 CMC-Na）是片剂、胶囊用的超级崩解剂，属药用辅料，走 55 行业（Pharm Necess & Ctnr For Drug/Bio）。官方全表 26,357 行无 croscarmellose 专门条目：55 行业同功能只有 55R39 Polacrilin Potassium (Tablet Disintegrant)，是另一种化学成分；55R12 Carboxymethylcellulose Sodium (Pharmaceutic Necessity - Suspending Agent) 是非交联 CMC-Na 作混悬剂，用途不同勿混用；55R42/43/44/45 等 Tablet Excipient 也各指具体成分。故按 55R99 Pharmaceutic Necessities, N.E.C.（药用辅料/必备品，其他未列名）兜底。区分实物：作药品崩解剂/辅料→本节 55R99；作食品增稠稳定剂且为普通（非交联）CMC-Na→属食品添加剂 45/46 行业；化妆品用→53；药用普通 CMC-Na 作混悬剂→55R12。交联羧甲纤维素钠未列入美国允许食品添加剂，不作食品用。55 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 选定，首票须 Option 4 Verify",
+    "product_en": "Pharmaceutic Necessities, N.E.C.",
+    "product_zh": "药用辅料/必备品（其他未列名）"
+  },
+  "cross-linked carboxymethylcellulose sodium": {
+    "industry": "55",
+    "class_product": "R-99",
+    "note": "Croscarmellose Sodium（交联羧甲纤维素钠 / 交联 CMC-Na）是片剂、胶囊用的超级崩解剂，属药用辅料，走 55 行业（Pharm Necess & Ctnr For Drug/Bio）。官方全表 26,357 行无 croscarmellose 专门条目：55 行业同功能只有 55R39 Polacrilin Potassium (Tablet Disintegrant)，是另一种化学成分；55R12 Carboxymethylcellulose Sodium (Pharmaceutic Necessity - Suspending Agent) 是非交联 CMC-Na 作混悬剂，用途不同勿混用；55R42/43/44/45 等 Tablet Excipient 也各指具体成分。故按 55R99 Pharmaceutic Necessities, N.E.C.（药用辅料/必备品，其他未列名）兜底。区分实物：作药品崩解剂/辅料→本节 55R99；作食品增稠稳定剂且为普通（非交联）CMC-Na→属食品添加剂 45/46 行业；化妆品用→53；药用普通 CMC-Na 作混悬剂→55R12。交联羧甲纤维素钠未列入美国允许食品添加剂，不作食品用。55 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 选定，首票须 Option 4 Verify",
+    "product_en": "Pharmaceutic Necessities, N.E.C.",
+    "product_zh": "药用辅料/必备品（其他未列名）"
+  },
+  "crosslinked carboxymethylcellulose sodium": {
+    "industry": "55",
+    "class_product": "R-99",
+    "note": "Croscarmellose Sodium（交联羧甲纤维素钠 / 交联 CMC-Na）是片剂、胶囊用的超级崩解剂，属药用辅料，走 55 行业（Pharm Necess & Ctnr For Drug/Bio）。官方全表 26,357 行无 croscarmellose 专门条目：55 行业同功能只有 55R39 Polacrilin Potassium (Tablet Disintegrant)，是另一种化学成分；55R12 Carboxymethylcellulose Sodium (Pharmaceutic Necessity - Suspending Agent) 是非交联 CMC-Na 作混悬剂，用途不同勿混用；55R42/43/44/45 等 Tablet Excipient 也各指具体成分。故按 55R99 Pharmaceutic Necessities, N.E.C.（药用辅料/必备品，其他未列名）兜底。区分实物：作药品崩解剂/辅料→本节 55R99；作食品增稠稳定剂且为普通（非交联）CMC-Na→属食品添加剂 45/46 行业；化妆品用→53；药用普通 CMC-Na 作混悬剂→55R12。交联羧甲纤维素钠未列入美国允许食品添加剂，不作食品用。55 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 选定，首票须 Option 4 Verify",
+    "product_en": "Pharmaceutic Necessities, N.E.C.",
+    "product_zh": "药用辅料/必备品（其他未列名）"
+  },
+  "cross-linked cmc sodium": {
+    "industry": "55",
+    "class_product": "R-99",
+    "note": "Croscarmellose Sodium（交联羧甲纤维素钠 / 交联 CMC-Na）是片剂、胶囊用的超级崩解剂，属药用辅料，走 55 行业（Pharm Necess & Ctnr For Drug/Bio）。官方全表 26,357 行无 croscarmellose 专门条目：55 行业同功能只有 55R39 Polacrilin Potassium (Tablet Disintegrant)，是另一种化学成分；55R12 Carboxymethylcellulose Sodium (Pharmaceutic Necessity - Suspending Agent) 是非交联 CMC-Na 作混悬剂，用途不同勿混用；55R42/43/44/45 等 Tablet Excipient 也各指具体成分。故按 55R99 Pharmaceutic Necessities, N.E.C.（药用辅料/必备品，其他未列名）兜底。区分实物：作药品崩解剂/辅料→本节 55R99；作食品增稠稳定剂且为普通（非交联）CMC-Na→属食品添加剂 45/46 行业；化妆品用→53；药用普通 CMC-Na 作混悬剂→55R12。交联羧甲纤维素钠未列入美国允许食品添加剂，不作食品用。55 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 选定，首票须 Option 4 Verify",
+    "product_en": "Pharmaceutic Necessities, N.E.C.",
+    "product_zh": "药用辅料/必备品（其他未列名）"
   }
 }
