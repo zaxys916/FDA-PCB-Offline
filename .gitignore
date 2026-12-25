@@ -7,6 +7,7 @@ pcb_credentials.json.txt
 parsed.json
 parsed.json.bak
 cases.json
+cases.json.bak*
 official_cache/
 webcache/
 build_report.json
@@ -23,3 +24,7 @@ __pycache__/
 *.pyc
 *.pyo
 *.log
+
+# 官方全表快照与变更报告（派生数据，不入库）
+official_snapshots/
+official_diffs/

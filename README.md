@@ -13,9 +13,10 @@
 ├── query.py              检索核心：向量 + FTS + 中文别名 + 官方别名 + 规则融合
 ├── serve.py              HTTP 服务（默认 127.0.0.1:8000，仅本机）
 ├── build.py              从 parsed.json 重建向量库（products / docs）
-├── patch.py              增量重建 zh_tokens FTS 与案例表（需 cases.json）
+├── patch.py              增量重建 zh_tokens FTS 与案例表（`--cases-only` 仅重建案例）
 ├── parse_docx.py         FDA.docx → parsed.json
 ├── official_sync.py      拉取官方 GET 全表到 official_cache/（需凭据）
+├── official_diff.py      官方全表快照与月度变更比对（新增 / 停用码报告）
 ├── patch_official.py     合并官方别名 / 新增组合后重建
 ├── pcbapi.py             官方 REST API 客户端（Verify / 全表）
 ├── webverify.py          官方网页表单客户端（Verify / Search / crawl）
@@ -112,14 +113,28 @@ python skill/scripts/fda.py add-case 33MHI06 --desc "品名" --note "依据"
 - 不稳定 / 常被拦截：`POST /product/name/`（Option 3 搜索）与网页表单（Option 2 / Option 4）。返回 `302 → abuse-detection-apology.html` 表示出口 IP 被 Akamai 限流，**不是代码错误，不要高频重试**，建议静默数小时或更换出口 IP。
 - 官方网页通道恢复后，可用 `python webverify.py --crawl --delay 5` 补抓 42 个行业的合法 Subclass / PIC 下拉清单（约 6 分钟）。
 
+### 官方全表快照与变更比对
+
+```bash
+python official_diff.py --snapshot --refresh   # 重跑 official_sync 拉最新全表，并存为今日快照
+python official_diff.py --snapshot             # 仅把当前 official_cache 存为快照（不联网）
+python official_diff.py                        # 比较最近两个快照，输出变更报告
+python official_diff.py --base 2026-11-25 --new 2026-12-25
+python official_diff.py --list                 # 查看已有快照
+```
+
+- 快照存于 `official_snapshots/<YYYY-MM-DD>/`，报告写入 `official_diffs/diff_<base>_to_<new>.md`（及同名 `.json`），两目录已加入 `.gitignore`。
+- 比对五张表的新增、删除/停用与描述变更：Industry 按 `INDID`、Class 按 `INDID-CLASSID`、Subclass 按 `SUBCLASSID`、PIC 按 `PICID`、Product 按「`INDID+CLASS+GROUP` | 品名」计数比对。
+- 建议每月执行一次 `--snapshot --refresh` 后直接跑比对，关注 Product 新增/停用码；若官方新增或停用了组合，再按需运行 `patch_official.py` → `build.py` → `patch.py` 更新本地库。
+
 ---
 
 ## 从零重建（仅当需要更新数据）
 
 1. 将 `FDA.docx` 放回根目录，运行 `python parse_docx.py` 生成 `parsed.json`；
 2. 运行 `python build.py` 重建向量库（约数分钟，需已下载模型）；
-3. 有案例时可运行 `python patch.py` 重建 FTS 与案例表；
-4. 有凭据时可运行 `python official_sync.py` 落盘官方全表，再用 `patch_official.py --aliases` 合并官方别名，并依次重跑 `build.py`、`patch.py`。
+3. 有案例时可运行 `python patch.py` 重建 FTS 与案例表；只改了 `cases.json`（如 `add-case` 后）用 `python patch.py --cases-only`，不会重写 products 数据文件；
+4. 有凭据时可运行 `python official_sync.py` 落盘官方全表，再用 `patch_official.py --aliases` 合并官方别名，并依次重跑 `build.py`、`patch.py`；同时可用 `python official_diff.py --snapshot` 存快照做月度变更比对。
 
 ---
 
