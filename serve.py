@@ -9,18 +9,21 @@
        GET /officialsearch?q=pickled%20mustard[&industry=24][&limit=20]
        GET /job?id=<id>
        GET /health
-       GET /          内置极简查码页
+       POST /batch/parse            批量解析 Excel/CSV/TSV/文本型 PDF/粘贴文本
+       POST /batch/run              批量查码（复用 /query，不改判定排序）
+       GET /          内置查码页（单票 + 批量导入页签）
 
 默认只绑定 127.0.0.1，供本机其他软件（Excel Power Query、报关工具、浏览器、
 RPA、Postman 等）调用；不对局域网开放。
 """
-import json, sys, re, time, uuid
+import base64, csv, io, json, sys, re, time, uuid
 from pathlib import Path
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse, parse_qs, unquote
 from concurrent.futures import ThreadPoolExecutor
 
 import query as Q
+import batch_import as BI
 
 HOST = "127.0.0.1"
 PORT = 8000
@@ -171,6 +174,48 @@ def enrich_query(d, qtext):
     return d
 
 
+def batch_run(rows, topk=8):
+    """逐行复用了 /query 的检索与解释层，不改判定与排序；返回可导出 CSV。"""
+    out = []
+    for row in rows:
+        if row.get("skip") or not str(row.get("name", "")).strip():
+            out.append({"line": row.get("line"), "name": row.get("name", ""), "skip": True,
+                        "warnings": (row.get("warnings") or []) + ["已跳过"]})
+            continue
+        name = str(row["name"]).strip()
+        ing = str(row.get("ingredients") or "").strip()
+        pack = str(row.get("packing") or "").strip()
+        ranked, dt, scores, doc_hits, case_hits = Q.search(name, None, topk=max(1, min(20, int(topk))), explain=True)
+        d = enrich_query(Q.json_result(name, ranked, dt, scores, doc_hits, case_hits), name)
+        r0 = (d.get("results") or [{}])[0]
+        ex = d.get("explain") or {}
+        conflicts = BI.conflict_checks(name, ing)
+        warns = list(row.get("warnings") or [])
+        if pack and re.search(r"plastic bag|poly bag|塑料袋|软塑", pack, re.I) and "G" not in str(r0.get("derived", "")):
+            warns.append("包装写明软塑袋，若取 4/5 位可核 Subclass G")
+        out.append({
+            "line": row.get("line"), "name": name, "ingredients": ing, "packing": pack,
+            "skip": False, "derived": r0.get("derived", ""), "class_product": r0.get("class_product", ""),
+            "product_en": r0.get("product_en", ""), "evidence_label": r0.get("evidence_label", ""),
+            "evidence_level": r0.get("evidence_level", ""), "score": r0.get("score"),
+            "gap": ex.get("gap"), "banner": ex.get("banner", ""), "basis": r0.get("basis", ""),
+            "segment_state": r0.get("segment_state") or {},
+            "confusions": ex.get("confusions") or [],
+            "conflicts": conflicts, "warnings": warns, "ms": d.get("ms"),
+        })
+    buf = io.StringIO()
+    w = csv.writer(buf)
+    w.writerow(["行号", "品名", "首选码", "Class-Product", "官方英文品名", "证据等级", "分差",
+                "冲突提示", "数据告警", "依据", "包装", "配料"])
+    for o in out:
+        w.writerow([o.get("line", ""), o.get("name", ""), o.get("derived", ""), o.get("class_product", ""),
+                    o.get("product_en", ""), o.get("evidence_label", ""), o.get("gap", ""),
+                    " | ".join(o.get("conflicts") or o.get("confusions") or []),
+                    " | ".join(o.get("warnings") or []), o.get("basis", ""),
+                    o.get("packing", ""), o.get("ingredients", "")])
+    return {"rows": out, "csv": "\ufeff" + buf.getvalue()}
+
+
 def submit_job(kind, arg, fresh=False):
     """把官方调用丢到后台线程，立即返回 job id（FDA 限速/慢，不阻塞本地服务）。"""
     jid = uuid.uuid4().hex[:10]
@@ -212,14 +257,75 @@ th{color:#666;font-weight:500;background:#fafafa} code{background:#f4f4f4;paddin
 .seg{font-size:11px;color:#555;display:block;margin-top:2px}
 .basis{font-size:11px;color:#666;margin-top:4px;line-height:1.5}
 .mini{font-size:11px;padding:2px 6px;margin-top:4px;background:#fff;border:1px solid #ddd}
+.tabs{display:flex;gap:6px;margin:12px 0 4px} .tab{border:1px solid #ddd;background:#f5f5f5;border-radius:6px 6px 0 0;padding:6px 14px;cursor:pointer}
+.tab.on{background:#fff;border-bottom-color:#fff;font-weight:600}
+input[type=file]{width:auto;font-size:12px}
+#batchTable td,#batchTable th{font-size:12px;padding:5px 6px}
 </style></head><body>
 <h1>FDA 查码（本地向量库 · 证据版）</h1>
 <div class="muted">13,814 条官方 Product 选项 + 26,357 行官方全表别名检索 + 已核实案例；热查询约 30ms。结果按证据等级与置信度展示，首票完整码仍须官方 Option 4 Verify。</div>
+<div class="tabs"><button class="tab on" id="tabOneBtn" onclick="showTab('one')">单票查码</button><button class="tab" id="tabBatchBtn" onclick="showTab('batch')">批量导入</button></div>
+<div id="tabOne">
 <div class="row"><input id="q" placeholder="输入品名，如 马蹄爆爆珠 / GUAVA JUICE / pickled mustard"><button onclick="doQuery()">查品名</button><button onclick="doOfficial()">官方别名(英文)</button><button onclick="doVerify()">预检代码</button><button onclick="doApiVerify()">官方 API Verify</button><button onclick="doWeb()">官方网页 Verify</button></div>
 <div class="row2"><textarea id="ing" placeholder="可选：粘贴配料表 / 包装描述，用于品名与配料冲突检测（例：Wheat flour, bananas, sugar…；In plastic bag, 980g）"></textarea><span class="muted" style="max-width:300px">配料表用于冲突提醒与按配料复核；不改变原品名排序</span></div>
 <div id="out"></div>
+</div>
+<div id="tabBatch" style="display:none">
+<div class="muted">支持 .xlsx / .xlsm / .csv / .tsv / .txt / 文本型 .pdf，或从 Excel 直接复制粘贴；图片与扫描件请发对话由助手识读。列序任意、可缺列，格式不一致会显式告警，不会静默猜码。</div>
+<div class="row"><input type="file" id="bfile" accept=".xlsx,.xlsm,.csv,.tsv,.txt,.pdf"><button onclick="parseFile()">解析文件</button><button onclick="parsePaste()">解析粘贴文本</button><button onclick="runBatch()" style="background:#ecfdf3">批量查码</button><button onclick="exportCsv()">导出 CSV</button></div>
+<div class="row2"><textarea id="btext" style="width:100%;min-height:90px" placeholder="从 Excel 复制多行粘贴，或粘贴 CSV/TSV/自由文本（例：品名 + 配料 + In plastic bag, 500g per bag）"></textarea></div>
+<div id="bout"></div>
+</div>
 <script>
 const out=document.getElementById('out');
+let batchRows=[], batchResult=null;
+function showTab(t){document.getElementById('tabOne').style.display=t==='one'?'':'none';document.getElementById('tabBatch').style.display=t==='batch'?'':'none';document.getElementById('tabOneBtn').classList.toggle('on',t==='one');document.getElementById('tabBatchBtn').classList.toggle('on',t==='batch');}
+async function post(u,body){const r=await fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});return await r.json();}
+function showParsed(d){
+  batchRows=d.rows||[]; batchResult=null;
+  let h='<div class="muted">识别来源：'+esc(d.source||'')+' · 列映射 '+esc(JSON.stringify(d.map||{}))+' · 共 '+batchRows.length+' 行</div>';
+  for(const w of (d.warnings||[])) h+='<div class="banner u">'+esc(w)+'</div>';
+  h+='<table id="batchTable"><tr><th>行</th><th>品名</th><th>配料</th><th>包装</th><th>参与</th><th>告警</th></tr>';
+  batchRows.forEach((r,i)=>{
+    h+='<tr><td>'+esc(r.line)+'</td><td>'+esc(r.name)+'</td><td>'+esc((r.ingredients||'').slice(0,90))+'</td><td>'+esc((r.packing||'').slice(0,60))+'</td>'+
+       '<td><input type="checkbox" id="br'+i+'" '+(r.skip?'':'checked')+'></td>'+
+       '<td class="warn">'+(r.warnings||[]).map(esc).join('<br>')+'</td></tr>';
+  });
+  document.getElementById('bout').innerHTML=h+'</table>';
+}
+async function parsePaste(){
+  const t=document.getElementById('btext').value.trim(); if(!t){alert('请先粘贴数据');return;}
+  document.getElementById('bout').innerHTML='<div class="muted">解析中…</div>';
+  showParsed(await post('/batch/parse',{text:t}));
+}
+async function parseFile(){
+  const f=document.getElementById('bfile').files[0]; if(!f){alert('请先选择文件');return;}
+  document.getElementById('bout').innerHTML='<div class="muted">解析 '+esc(f.name)+'…</div>';
+  const b64=await new Promise((res,rej)=>{const fr=new FileReader();fr.onload=()=>res(fr.result.split(',')[1]);fr.onerror=rej;fr.readAsDataURL(f);});
+  const d=await post('/batch/parse',{name:f.name,data_b64:b64});
+  if(d.error){document.getElementById('bout').innerHTML='<div class="box bad">'+esc(d.error)+'</div>';return;}
+  showParsed(d);
+}
+async function runBatch(){
+  if(!batchRows.length){alert('请先解析文件或粘贴文本');return;}
+  const rows=batchRows.filter((r,i)=>document.getElementById('br'+i)&&document.getElementById('br'+i).checked);
+  document.getElementById('bout').innerHTML='<div class="muted">批量查码中…（'+rows.length+' 行）</div>';
+  const d=await post('/batch/run',{rows:rows}); batchResult=d;
+  let h='<div class="muted">完成 '+d.rows.length+' 行 · 首票完整码仍须官方 Option 4 Verify</div>';
+  h+='<table id="batchTable"><tr><th>行</th><th>品名</th><th>首选码</th><th>证据</th><th>冲突 / 易混 / 告警</th><th>依据</th></tr>';
+  for(const r of d.rows){
+    const notes=[...(r.conflicts||[]),...(r.confusions||[]),...(r.warnings||[])];
+    h+='<tr><td>'+esc(r.line)+'</td><td>'+esc(r.name)+'</td><td>'+(r.skip?'<span class="muted">跳过</span>':'<code>'+esc(r.derived)+'</code>')+'</td>'+
+       '<td>'+esc(r.evidence_label||'')+(r.gap!=null?'<span class="seg">分差 '+esc(r.gap)+'</span>':'')+'</td>'+
+       '<td class="warn">'+notes.map(esc).join('<br>')+'</td><td>'+esc((r.basis||'').slice(0,150))+'</td></tr>';
+  }
+  document.getElementById('bout').innerHTML=h+'</table>';
+}
+function exportCsv(){
+  if(!batchResult){alert('请先批量查码');return;}
+  const blob=new Blob([batchResult.csv],{type:'text/csv;charset=utf-8'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='FDA_batch_result.csv';a.click();
+}
 async function call(u){const r=await fetch(u);return await r.json();}
 function esc(s){return (s==null?'':String(s)).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));}
 function conflictChecks(q,ing){
@@ -360,11 +466,24 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_POST(self):
         u = urlparse(self.path)
-        if u.path != "/feedback":
+        if u.path not in ("/feedback", "/batch/parse", "/batch/run"):
             return self.send({"error": "未知端点"}, 404)
         try:
             n = int(self.headers.get("Content-Length", "0"))
             body = json.loads(self.rfile.read(n).decode("utf-8") or "{}")
+            if u.path == "/batch/parse":
+                if body.get("text"):
+                    res = BI.parse_delimited(str(body["text"])[:2000000])
+                elif body.get("data_b64"):
+                    res = BI.parse_upload(body.get("name", "upload"), base64.b64decode(body["data_b64"]))
+                else:
+                    return self.send({"error": "需提供 text 或 data_b64"}, 400)
+                return self.send(res)
+            if u.path == "/batch/run":
+                rows = body.get("rows")
+                if not isinstance(rows, list):
+                    return self.send({"error": "rows 必须为数组"}, 400)
+                return self.send(batch_run(rows[:500], body.get("topk", 8)))
             rec = {
                 "ts": time.strftime("%Y-%m-%d %H:%M:%S"),
                 "query": str(body.get("query", ""))[:300],
