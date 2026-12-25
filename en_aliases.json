@@ -201,5 +201,40 @@
     "note": "Methyl Sulfonyl Methane（二甲基砜，MSM / Dimethyl Sulfone）是膳食补充剂原料（常与氨基葡萄糖、软骨素配伍），属 54 行业非常规膳食成分。官方全表 26,357 行无 methylsulfonylmethane / dimethyl sulfone / MSM 专门条目（化学近似物 62G-82 Dimethyl Sulfoxide 是 DMSO 消炎药，不同物质、不同行业，勿用），故按 54Y-99 Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C.（其他未列名）兜底。若实物为复配关节保健成品（含氨基葡萄糖/软骨素等），按主要成分核对对应条目；纯 MSM 原料用 54Y-99。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 选定，首票须 Option 4 Verify",
     "product_en": "Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C.",
     "product_zh": "维生素/矿物质/蛋白质及非常规膳食成分（其他未列名）"
+  },
+  "turmeric extract": {
+    "industry": "28",
+    "class_product": "C-49",
+    "note": "姜黄提取物（Turmeric Extract）按官方条目 28C-49 Turmeric, Natural Extract or Flavor (Spice)（姜黄，天然提取物/香精）归类，行业 28 香辛料、香精及食用盐，作食品调味/配料用。同物区分：整粒姜黄 28A-49 Haldi / Turmeric, Whole；姜黄粉 28B-49 Turmeric, Ground, Cracked；若作色素/着色剂用（姜黄油树脂 Turmeric Oleoresin）→ 50L-30，姜黄/姜黄素着色剂 → 50L-29（50 行业 Color Additive）；若为膳食补充剂成品（姜黄/姜黄素胶囊片剂）→ 54K-22 Turmeric (Herbal & Botanicals, not Teas II)，茶饮形态 54J-22；Curcuma 系条目（28A/B/C-68）是姜黄属另一组，按实物学名核对。28 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋 / H 硬塑瓶罐 / C 玻璃 / E 金属 / F 纸袋 / D 层压复合），第 5 位按工艺（干混分装常温非商业无菌 T；干燥口径 H），首票须官方 Option 4 Verify",
+    "product_en": "Turmeric, Natural Extract or Flavor (Spice)",
+    "product_zh": "姜黄（天然提取物/香精）"
+  },
+  "turmeric root extract": {
+    "industry": "28",
+    "class_product": "C-49",
+    "note": "姜黄提取物（Turmeric Extract）按官方条目 28C-49 Turmeric, Natural Extract or Flavor (Spice)（姜黄，天然提取物/香精）归类，行业 28 香辛料、香精及食用盐，作食品调味/配料用。同物区分：整粒姜黄 28A-49 Haldi / Turmeric, Whole；姜黄粉 28B-49 Turmeric, Ground, Cracked；若作色素/着色剂用（姜黄油树脂 Turmeric Oleoresin）→ 50L-30，姜黄/姜黄素着色剂 → 50L-29（50 行业 Color Additive）；若为膳食补充剂成品（姜黄/姜黄素胶囊片剂）→ 54K-22 Turmeric (Herbal & Botanicals, not Teas II)，茶饮形态 54J-22；Curcuma 系条目（28A/B/C-68）是姜黄属另一组，按实物学名核对。28 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋 / H 硬塑瓶罐 / C 玻璃 / E 金属 / F 纸袋 / D 层压复合），第 5 位按工艺（干混分装常温非商业无菌 T；干燥口径 H），首票须官方 Option 4 Verify",
+    "product_en": "Turmeric, Natural Extract or Flavor (Spice)",
+    "product_zh": "姜黄（天然提取物/香精）"
+  },
+  "curcuma extract": {
+    "industry": "28",
+    "class_product": "C-49",
+    "note": "姜黄提取物（Turmeric Extract）按官方条目 28C-49 Turmeric, Natural Extract or Flavor (Spice)（姜黄，天然提取物/香精）归类，行业 28 香辛料、香精及食用盐，作食品调味/配料用。同物区分：整粒姜黄 28A-49 Haldi / Turmeric, Whole；姜黄粉 28B-49 Turmeric, Ground, Cracked；若作色素/着色剂用（姜黄油树脂 Turmeric Oleoresin）→ 50L-30，姜黄/姜黄素着色剂 → 50L-29（50 行业 Color Additive）；若为膳食补充剂成品（姜黄/姜黄素胶囊片剂）→ 54K-22 Turmeric (Herbal & Botanicals, not Teas II)，茶饮形态 54J-22；Curcuma 系条目（28A/B/C-68）是姜黄属另一组，按实物学名核对。28 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋 / H 硬塑瓶罐 / C 玻璃 / E 金属 / F 纸袋 / D 层压复合），第 5 位按工艺（干混分装常温非商业无菌 T；干燥口径 H），首票须官方 Option 4 Verify",
+    "product_en": "Turmeric, Natural Extract or Flavor (Spice)",
+    "product_zh": "姜黄（天然提取物/香精）"
+  },
+  "curcuma longa extract": {
+    "industry": "28",
+    "class_product": "C-49",
+    "note": "姜黄提取物（Turmeric Extract）按官方条目 28C-49 Turmeric, Natural Extract or Flavor (Spice)（姜黄，天然提取物/香精）归类，行业 28 香辛料、香精及食用盐，作食品调味/配料用。同物区分：整粒姜黄 28A-49 Haldi / Turmeric, Whole；姜黄粉 28B-49 Turmeric, Ground, Cracked；若作色素/着色剂用（姜黄油树脂 Turmeric Oleoresin）→ 50L-30，姜黄/姜黄素着色剂 → 50L-29（50 行业 Color Additive）；若为膳食补充剂成品（姜黄/姜黄素胶囊片剂）→ 54K-22 Turmeric (Herbal & Botanicals, not Teas II)，茶饮形态 54J-22；Curcuma 系条目（28A/B/C-68）是姜黄属另一组，按实物学名核对。28 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋 / H 硬塑瓶罐 / C 玻璃 / E 金属 / F 纸袋 / D 层压复合），第 5 位按工艺（干混分装常温非商业无菌 T；干燥口径 H），首票须官方 Option 4 Verify",
+    "product_en": "Turmeric, Natural Extract or Flavor (Spice)",
+    "product_zh": "姜黄（天然提取物/香精）"
+  },
+  "haldi extract": {
+    "industry": "28",
+    "class_product": "C-49",
+    "note": "姜黄提取物（Turmeric Extract）按官方条目 28C-49 Turmeric, Natural Extract or Flavor (Spice)（姜黄，天然提取物/香精）归类，行业 28 香辛料、香精及食用盐，作食品调味/配料用。同物区分：整粒姜黄 28A-49 Haldi / Turmeric, Whole；姜黄粉 28B-49 Turmeric, Ground, Cracked；若作色素/着色剂用（姜黄油树脂 Turmeric Oleoresin）→ 50L-30，姜黄/姜黄素着色剂 → 50L-29（50 行业 Color Additive）；若为膳食补充剂成品（姜黄/姜黄素胶囊片剂）→ 54K-22 Turmeric (Herbal & Botanicals, not Teas II)，茶饮形态 54J-22；Curcuma 系条目（28A/B/C-68）是姜黄属另一组，按实物学名核对。28 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋 / H 硬塑瓶罐 / C 玻璃 / E 金属 / F 纸袋 / D 层压复合），第 5 位按工艺（干混分装常温非商业无菌 T；干燥口径 H），首票须官方 Option 4 Verify",
+    "product_en": "Turmeric, Natural Extract or Flavor (Spice)",
+    "product_zh": "姜黄（天然提取物/香精）"
   }
 }
