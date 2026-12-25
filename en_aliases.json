@@ -432,5 +432,40 @@
     "note": "冷冻裹粉蝴蝶虾（Frozen Breaded Butterfly Shrimp）按官方条目 16K-05 Shrimp & Prawns, Breaded（虾/对虾，裹面包屑）归类，行业 16 渔业/海产品（Fishery/Seafood Products）。同行业区分：未裹粉的原虾/冻虾 16J-05 Shrimp & Prawns；虾饼/虾球 16L-05；仿虾 16R-03；水产养殖来源 16X-21；虾酱 16Y-12；混合菜式 16W-*。16 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋/PE 袋、H 硬塑盒/瓶罐、C 玻璃、E 金属、F 纸、M 多容器、V 真空/气调）选，第 5 位按工艺（生冻未热处理用 D 生鲜冷冻；预炸/熟制等热处理用 N；具体以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
     "product_en": "Shrimp & Prawns, Breaded",
     "product_zh": "虾（裹面包屑）"
+  },
+  "frozen tilapia fillets": {
+    "industry": "16",
+    "class_product": "A-58",
+    "note": "冷冻罗非鱼片（Frozen Tilapia Fillets）按官方条目 16A-58 Tilapia（Class A Fish 鱼类，未裹粉/未烟熏）归类，行业 16 渔业/海产品（Fishery/Seafood Products）。同物区分：裹粉罗非鱼 16B-58；鱼饼/鱼球 16C-58；热熏 16I-58；冷熏 16S-58；明确为养殖收获（Aquaculture Harvested）的罗非鱼另见 16X-06；混合菜式 16W-*。16 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋/PE 袋、H 硬塑盒、V 真空/气调等）选，第 5 位按工艺（生鲜冷冻用 D；热处理用 N；具体以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Tilapia",
+    "product_zh": "罗非鱼"
+  },
+  "frozen tilapia fillet": {
+    "industry": "16",
+    "class_product": "A-58",
+    "note": "冷冻罗非鱼片（Frozen Tilapia Fillets）按官方条目 16A-58 Tilapia（Class A Fish 鱼类，未裹粉/未烟熏）归类，行业 16 渔业/海产品（Fishery/Seafood Products）。同物区分：裹粉罗非鱼 16B-58；鱼饼/鱼球 16C-58；热熏 16I-58；冷熏 16S-58；明确为养殖收获（Aquaculture Harvested）的罗非鱼另见 16X-06；混合菜式 16W-*。16 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋/PE 袋、H 硬塑盒、V 真空/气调等）选，第 5 位按工艺（生鲜冷冻用 D；热处理用 N；具体以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Tilapia",
+    "product_zh": "罗非鱼"
+  },
+  "tilapia fillets": {
+    "industry": "16",
+    "class_product": "A-58",
+    "note": "冷冻罗非鱼片（Frozen Tilapia Fillets）按官方条目 16A-58 Tilapia（Class A Fish 鱼类，未裹粉/未烟熏）归类，行业 16 渔业/海产品（Fishery/Seafood Products）。同物区分：裹粉罗非鱼 16B-58；鱼饼/鱼球 16C-58；热熏 16I-58；冷熏 16S-58；明确为养殖收获（Aquaculture Harvested）的罗非鱼另见 16X-06；混合菜式 16W-*。16 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋/PE 袋、H 硬塑盒、V 真空/气调等）选，第 5 位按工艺（生鲜冷冻用 D；热处理用 N；具体以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Tilapia",
+    "product_zh": "罗非鱼"
+  },
+  "tilapia fillet": {
+    "industry": "16",
+    "class_product": "A-58",
+    "note": "冷冻罗非鱼片（Frozen Tilapia Fillets）按官方条目 16A-58 Tilapia（Class A Fish 鱼类，未裹粉/未烟熏）归类，行业 16 渔业/海产品（Fishery/Seafood Products）。同物区分：裹粉罗非鱼 16B-58；鱼饼/鱼球 16C-58；热熏 16I-58；冷熏 16S-58；明确为养殖收获（Aquaculture Harvested）的罗非鱼另见 16X-06；混合菜式 16W-*。16 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋/PE 袋、H 硬塑盒、V 真空/气调等）选，第 5 位按工艺（生鲜冷冻用 D；热处理用 N；具体以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Tilapia",
+    "product_zh": "罗非鱼"
+  },
+  "frozen tilapia": {
+    "industry": "16",
+    "class_product": "A-58",
+    "note": "冷冻罗非鱼片（Frozen Tilapia Fillets）按官方条目 16A-58 Tilapia（Class A Fish 鱼类，未裹粉/未烟熏）归类，行业 16 渔业/海产品（Fishery/Seafood Products）。同物区分：裹粉罗非鱼 16B-58；鱼饼/鱼球 16C-58；热熏 16I-58；冷熏 16S-58；明确为养殖收获（Aquaculture Harvested）的罗非鱼另见 16X-06；混合菜式 16W-*。16 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋/PE 袋、H 硬塑盒、V 真空/气调等）选，第 5 位按工艺（生鲜冷冻用 D；热处理用 N；具体以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Tilapia",
+    "product_zh": "罗非鱼"
   }
 }
