@@ -95,12 +95,13 @@ python skill/scripts/fda.py add-case 33MHI06 --desc "品名" --note "依据"
 
 | 端点 | 用途 |
 |---|---|
-| `GET /` | 网页查码界面（含官方别名、中文别名依据提示、废码红标） |
-| `GET /query?q=...&industry=&topk=` | 本地检索，返回三段码推导与依据 |
+| `GET /` | 网页查码界面（证据等级、置信度分差、可解释依据行、三段状态、配料冲突提醒、易混对提示、回流入口） |
+| `GET /query?q=...&industry=&topk=` | 本地检索，返回三段码推导与依据；新增只读 `explain`（证据等级 / 分差 / 易混对）与每条结果的 `evidence_level`、`basis`、`segment_state` |
 | `GET /verify?code=...` | 本地预检 7 位码（仅结构合规，不替代官方 Verify） |
 | `GET /apiverify?code=...`、`GET /apisearch?name=...` | 官方 REST API 异步作业（需本地凭据） |
 | `GET /webverify?code=...`、`GET /websearch?name=...` | 官方网页 Option 4 / Option 3 异步作业 |
 | `GET /officialsearch?q=...` | 离线检索官方全表 `official_cache/product.json`（表需自行落盘） |
+| `POST /feedback` | 记录页面「采纳并回流」的候选码与品名/配料到 `feedback.jsonl`（本地待审核，不自动写入案例库、不上传 git） |
 | `GET /job?id=...`、`GET /health` | 作业轮询 / 服务状态与行数 |
 
 服务仅监听 `127.0.0.1`，无鉴权、无限流，请勿直接暴露到公网。
