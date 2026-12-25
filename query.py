@@ -349,10 +349,11 @@ def search(query, industry=None, topk=8, explain=False):
             if industry and ind_z != industry:
                 continue
             rid = -100 - len(scores)
+            show_en = item.get("product_en") or m["cp"].get((ind_z, cp_z), ("", ""))[0]
+            show_zh = item.get("product_zh") or m["cp"].get((ind_z, cp_z), ("", ""))[1]
             by_id[rid] = {
                 "id": rid, "industry": ind_z, "industry_name": m["names"].get(ind_z, ind_z),
-                "class_product": cp_z, "product_en": m["cp"].get((ind_z, cp_z), ("", ""))[0],
-                "product_zh": m["cp"].get((ind_z, cp_z), ("", ""))[1],
+                "class_product": cp_z, "product_en": show_en, "product_zh": show_zh,
                 "_alias_src": src_tag, "_alias_name": name, "_alias_note": item.get("note", ""),
             }
             scores[rid] = 11.0
