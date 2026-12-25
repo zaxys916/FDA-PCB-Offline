@@ -12,5 +12,33 @@
     "note": "寿喜烧酱（Sukiyaki Sauce，日式甜咸调味汁：酱油+糖/味醂/清酒熬制，蘸食或调味）在官方全表无专门条目；全表唯一的 Sukiyaki 在 25 行业 J-32（与 Konjac/Konnyaku/Sirataki 同组的魔芋制品条目，非酱料）。按 37J-99 Sauces, n.e.c.（37 行业 J 类 Sauces, other than seafood、酱料其他未列名）兜底，参照同组 Tonkatsu Sosu 日式酱；若为纯酱油型可另核 37J-05 Soy Sauce。37 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋 / H 硬塑瓶罐 / C 玻璃 / E 金属 / F 纸 / M 多容器 / V 真空气调…）、第 5 位按工艺（T 非商业无菌包装食品 / N 热处理 / O 巴氏杀菌 / E 商业无菌 / I 酸化…）选定，首票须官方 Option 4 Verify",
     "product_en": "Sauces, n.e.c.",
     "product_zh": "酱汁（其他未列名）"
+  },
+  "cumin powder": {
+    "industry": "28",
+    "class_product": "B-16",
+    "note": "孜然粉（Cumin Powder）对应官方条目 28B-16 Cumin, Ground, Cracked (Spice)；整粒孜然粒用 28A-16 Cumin, Whole (Spice)，提取物/香精 28C-16；黑孜然（Black Cumin/Kala Jeera）另核 28B-67。28 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋 / H 硬塑瓶罐 / C 玻璃 / E 金属 / F 纸袋 / D 层压复合），第 5 位按工艺（干混分装常温非商业无菌 T；干燥口径 H），首票须官方 Option 4 Verify",
+    "product_en": "Cumin, Ground, Cracked (Spice)",
+    "product_zh": "枯茗/孜然（粉碎/破碎）"
+  },
+  "ground cumin": {
+    "industry": "28",
+    "class_product": "B-16",
+    "note": "孜然粉（Cumin Powder）对应官方条目 28B-16 Cumin, Ground, Cracked (Spice)；整粒孜然粒用 28A-16 Cumin, Whole (Spice)，提取物/香精 28C-16；黑孜然（Black Cumin/Kala Jeera）另核 28B-67。28 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋 / H 硬塑瓶罐 / C 玻璃 / E 金属 / F 纸袋 / D 层压复合），第 5 位按工艺（干混分装常温非商业无菌 T；干燥口径 H），首票须官方 Option 4 Verify",
+    "product_en": "Cumin, Ground, Cracked (Spice)",
+    "product_zh": "枯茗/孜然（粉碎/破碎）"
+  },
+  "cumin seeds": {
+    "industry": "28",
+    "class_product": "A-16",
+    "note": "整粒孜然籽对应官方 28A-16 Cumin, Whole (Spice)；粉碎/孜然粉 28B-16；提取物/香精 28C-16；28 行业通用 14/17 表已核实，4/5 位按实物包装工艺选，首票 Option 4 Verify",
+    "product_en": "Cumin, Whole (Spice)",
+    "product_zh": "枯茗/孜然（整粒）"
+  },
+  "cumin seed": {
+    "industry": "28",
+    "class_product": "A-16",
+    "note": "整粒孜然籽对应官方 28A-16 Cumin, Whole (Spice)；粉碎/孜然粉 28B-16；提取物/香精 28C-16；44 行业通用 14/17 表已核实，4/5 位按实物包装工艺选，首票 Option 4 Verify",
+    "product_en": "Cumin, Whole (Spice)",
+    "product_zh": "枯茗/孜然（整粒）"
   }
 }

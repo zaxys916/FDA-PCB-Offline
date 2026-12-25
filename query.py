@@ -199,7 +199,15 @@ def load_official_alias_index():
     return idx
 
 def official_alias_hits(query, topn=3):
-    """官方英文品名/别名的精确或短语命中，直接给出三段码，避免向量排序稀释。"""
+    """官方英文品名/别名的精确或短语命中，直接给出三段码，避免向量排序稀释。
+
+    收紧（2026-12-25）：
+    - 短查询（如 cumin，<8 字符）不再在长描述里做子串命中，避免命中
+      「Alino Criollo (... salt cumin ...)」这类把原料词写进描述的混合调味料；
+    - 短语命中必须是整词边界、长度相近（key 不超出查询 20 字符或反过来）；
+    - 词集覆盖要求候选描述的英文词只比查询多 ≤2 个，且 key 长度 ≤ 3×查询长+20，
+      避免「CUMIN POWDER」靠词集覆盖命中长别名条目。
+    """
     idx = load_official_alias_index()
     if not idx:
         return []
@@ -208,26 +216,34 @@ def official_alias_hits(query, topn=3):
         return []
     hits = list(idx.get(q, []))
     if len(hits) < topn and len(q) <= 90:
-        # 短语命中：官方描述含完整查询词，或查询词含较长的官方专名（≥8 字符）
+        # 短语命中（优先级：0 官方名=查询+括号/破折号释义；1 查询短语出现在较短描述；
+        #          2 查询里嵌有较长官方专名）。整词边界，避免原料词命中长配方描述。
         found = []
         for key, vals in idx.items():
-            if q in key or (len(key) >= 8 and key in q):
-                found.append((len(key), vals))
-        found.sort(key=lambda x: -x[0])
+            if key == q:
+                continue
+            if len(q) >= 4 and (key.startswith(q + " (") or key.startswith(q + " -")):
+                found.append(((0, len(key)), vals))
+            elif len(q) >= 8 and q in key and len(key) <= len(q) + 50 and re.search(r"(?<![a-z])" + re.escape(q), key):
+                found.append(((1, len(key)), vals))
+            elif len(key) >= 8 and key in q and re.search(r"(?<![a-z])" + re.escape(key), q):
+                found.append(((2, -len(key)), vals))
+        found.sort(key=lambda x: x[0])
         seen = {(h[0], h[1], h[2]) for h in hits}
         for _, vals in found[:topn]:
             for v in vals:
                 if v not in seen:
                     hits.append(v); seen.add(v)
     if len(hits) < topn and len(q) <= 90:
-        # 词集覆盖：查询中的长词全部出现在官方描述中（如 Chicory Root Powder -> Chicory (Root) Powder (Coffee Substitute)）
+        # 词集覆盖：查询中的长词全部出现在官方描述中，且候选描述只多 ≤2 个英文词
         qw = set(re.findall(r"[a-z]{4,}", q))
         if len(qw) >= 2:
             cov = []
             for key, vals in idx.items():
-                if len(key) > 140:
+                if len(key) > 3 * len(q) + 20:
                     continue
-                if qw <= set(re.findall(r"[a-z]{4,}", key)):
+                kw = set(re.findall(r"[a-z]{4,}", key))
+                if qw <= kw and len(kw - qw) <= 2:
                     cov.append((len(qw) * 100 - len(key), vals))
             cov.sort(key=lambda x: -x[0])
             seen = {(h[0], h[1], h[2]) for h in hits}
@@ -275,15 +291,20 @@ def search(query, industry=None, topk=8, explain=False):
     ZH_CATS = set("面米粉酱油茶糖盐肉汁饼饭菜果干粉条包奶酒醋汤粥品")
     tail_cat = zh_parts[0][-1] if zh_parts and zh_parts[0][-1] in ZH_CATS else None
     NOODLE_HINT = ("螺蛳", "螺丝", "酸辣", "河粉", "米线", "炒粉", "汤粉", "拌粉", "方便", "速食")
+    SPICE_HINT = ("孜然", "枯茗", "安息茴香", "胡椒", "花椒", "辣椒", "五香", "咖喱", "姜黄", "肉桂", "桂皮", "八角", "丁香", "小茴香", "茴香", "十三香", "芥末", "香辛")
     noodle_mode = tail_cat == "粉" and any(h in (query or "") for h in NOODLE_HINT)
-    like_terms = list(zh_parts[:3]) + ([tail_cat] if tail_cat else []) + en_words[:2]
+    spice_mode = tail_cat == "粉" and not noodle_mode and any(h in (query or "") for h in SPICE_HINT)
+    # 英文 LIKE 需小写（LanceDB 的 LIKE 区分大小写，「CUMIN」匹配不到「Cumin, Ground...」）
+    like_terms = list(zh_parts[:3]) + ([tail_cat] if tail_cat else []) + [w.lower() for w in en_words[:2]]
     like_hits = []
     for kw in like_terms:
         kw_esc = kw.replace("'", "''")
         cond = f"(product_zh LIKE '%{kw_esc}%' OR product_en LIKE '%{kw_esc}%')"
-        # 单字「粉」在面制品语境下只召回 04 行业，避免 02 行业谷物粉占满 40 条上限
+        # 单字「粉」在面制品/香辛料语境下分别只召回 04/28 行业，避免 02 行业谷物粉占满 40 条上限
         if noodle_mode and kw == tail_cat:
             cond = f"(industry = '04') AND {cond}"
+        elif spice_mode and kw == tail_cat:
+            cond = f"(industry = '28') AND {cond}"
         if where:
             cond = f"({where}) AND {cond}"
         try:
@@ -310,6 +331,10 @@ def search(query, industry=None, topk=8, explain=False):
         if noodle_mode:
             for r in like_hits:
                 if r["industry"] == "04":
+                    exact_boost[r["id"]] = exact_boost.get(r["id"], 0.0) + 3.0
+        elif spice_mode:
+            for r in like_hits:
+                if r["industry"] == "28":
                     exact_boost[r["id"]] = exact_boost.get(r["id"], 0.0) + 3.0
         else:
             # 只加权「真实面/粉/茶等品类结尾」的条目，排除「面粉/面筋」等派生词
