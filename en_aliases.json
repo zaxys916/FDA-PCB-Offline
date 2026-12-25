@@ -271,5 +271,47 @@
     "note": "盐酸小檗碱（Berberine HCl / Berberine Hydrochloride，黄连素）是黄连、黄柏、北美黄连（Goldenseal）等植物中提取的生物碱单体，常作膳食补充剂原料（血糖/代谢类），按 54 行业 Herbal & Botanicals (not Teas) 兜底：54F-99 Herbals & Botanicals (not Teas), N.E.C.。官方全表 26,357 行无 berberine / goldenseal / hydrastis / coptis 专门条目；20A~F-21 Berberis Dumetorum / Barberry 是**小檗果实及其果酱果汁**（20 行业水果），不是小檗碱提取物，勿用；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类表，纯生物碱单体不属茶饮。若为已获批人用药品制剂，不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
     "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
     "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
+  },
+  "huperzine a": {
+    "industry": "54",
+    "class_product": "F-99",
+    "note": "石杉碱甲（Huperzine A，1% 规格）是蛇足石杉（Huperzia serrata，toothed clubmoss）提取的倍半萜生物碱，作膳食补充剂原料（记忆/认知类），按 54F-99 Herbals & Botanicals (not Teas), N.E.C.（草本及植物制剂，非茶饮，其他未列名）兜底。官方全表 26,357 行无 huperzine / huperzia / clubmoss 专门条目（54E-91/F-91 是 Boswellia serrata 乳香，仅种加词 serrata 相同，无关）；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类，纯石杉碱甲原料不属茶饮。若报的是已获批人用药品制剂（如石杉碱甲片），不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
+    "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
+    "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
+  },
+  "huperzine": {
+    "industry": "54",
+    "class_product": "F-99",
+    "note": "石杉碱甲（Huperzine A，1% 规格）是蛇足石杉（Huperzia serrata，toothed clubmoss）提取的倍半萜生物碱，作膳食补充剂原料（记忆/认知类），按 54F-99 Herbals & Botanicals (not Teas), N.E.C.（草本及植物制剂，非茶饮，其他未列名）兜底。官方全表 26,357 行无 huperzine / huperzia / clubmoss 专门条目（54E-91/F-91 是 Boswellia serrata 乳香，仅种加词 serrata 相同，无关）；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类，纯石杉碱甲原料不属茶饮。若报的是已获批人用药品制剂（如石杉碱甲片），不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
+    "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
+    "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
+  },
+  "huperzia serrata": {
+    "industry": "54",
+    "class_product": "F-99",
+    "note": "石杉碱甲（Huperzine A，1% 规格）是蛇足石杉（Huperzia serrata，toothed clubmoss）提取的倍半萜生物碱，作膳食补充剂原料（记忆/认知类），按 54F-99 Herbals & Botanicals (not Teas), N.E.C.（草本及植物制剂，非茶饮，其他未列名）兜底。官方全表 26,357 行无 huperzine / huperzia / clubmoss 专门条目（54E-91/F-91 是 Boswellia serrata 乳香，仅种加词 serrata 相同，无关）；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类，纯石杉碱甲原料不属茶饮。若报的是已获批人用药品制剂（如石杉碱甲片），不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
+    "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
+    "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
+  },
+  "huperzia serrata extract": {
+    "industry": "54",
+    "class_product": "F-99",
+    "note": "石杉碱甲（Huperzine A，1% 规格）是蛇足石杉（Huperzia serrata，toothed clubmoss）提取的倍半萜生物碱，作膳食补充剂原料（记忆/认知类），按 54F-99 Herbals & Botanicals (not Teas), N.E.C.（草本及植物制剂，非茶饮，其他未列名）兜底。官方全表 26,357 行无 huperzine / huperzia / clubmoss 专门条目（54E-91/F-91 是 Boswellia serrata 乳香，仅种加词 serrata 相同，无关）；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类，纯石杉碱甲原料不属茶饮。若报的是已获批人用药品制剂（如石杉碱甲片），不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
+    "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
+    "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
+  },
+  "huperzia": {
+    "industry": "54",
+    "class_product": "F-99",
+    "note": "石杉碱甲（Huperzine A，1% 规格）是蛇足石杉（Huperzia serrata，toothed clubmoss）提取的倍半萜生物碱，作膳食补充剂原料（记忆/认知类），按 54F-99 Herbals & Botanicals (not Teas), N.E.C.（草本及植物制剂，非茶饮，其他未列名）兜底。官方全表 26,357 行无 huperzine / huperzia / clubmoss 专门条目（54E-91/F-91 是 Boswellia serrata 乳香，仅种加词 serrata 相同，无关）；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类，纯石杉碱甲原料不属茶饮。若报的是已获批人用药品制剂（如石杉碱甲片），不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
+    "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
+    "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
+  },
+  "toothed clubmoss extract": {
+    "industry": "54",
+    "class_product": "F-99",
+    "note": "石杉碱甲（Huperzine A，1% 规格）是蛇足石杉（Huperzia serrata，toothed clubmoss）提取的倍半萜生物碱，作膳食补充剂原料（记忆/认知类），按 54F-99 Herbals & Botanicals (not Teas), N.E.C.（草本及植物制剂，非茶饮，其他未列名）兜底。官方全表 26,357 行无 huperzine / huperzia / clubmoss 专门条目（54E-91/F-91 是 Boswellia serrata 乳香，仅种加词 serrata 相同，无关）；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类，纯石杉碱甲原料不属茶饮。若报的是已获批人用药品制剂（如石杉碱甲片），不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
+    "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
+    "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
   }
 }
