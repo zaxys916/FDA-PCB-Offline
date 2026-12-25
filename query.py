@@ -1,4 +1,5 @@
 import json, math, os, re, sys, time
+from bisect import bisect_left, bisect_right
 from pathlib import Path
 import lancedb
 import numpy as np
@@ -57,7 +58,62 @@ _rules_mtime = None
 _cases_lex = None
 _cases_lex_mtime = None
 _alias_idx = None
+_alias_entries = None
+_alias_postings = None
+_alias_sorted = None
+_alias_offsets = None
+_alias_blob = ""
+_alias_index = None
 _alias_mtime = None
+_WORD4 = re.compile(r"[a-z]{4,}")
+_vec_store = None
+
+
+def _vec_store_for(tbl):
+    """products 向量矩阵常驻内存（numpy float32），替代每次查询对 13,814×384 的磁盘扫描。
+
+    行字段与 LanceDB to_list() 的 products 行一致（去掉未使用的 vector/embed_text 等）。
+    排序规则：平方 L2 距离，距离相同按表内行序（与 LanceDB 平局顺序实测一致）。
+    """
+    global _vec_store
+    n = tbl.count_rows()
+    if _vec_store is not None and _vec_store["n"] == n:
+        return _vec_store
+    arr = tbl.to_arrow()
+    mat = np.stack(arr.column("vector").to_numpy(zero_copy_only=False)).astype(np.float32)
+    norms = np.einsum("ij,ij->i", mat, mat)
+    names = ("id", "industry", "industry_name", "class_product", "product_en", "product_zh")
+    cols = [arr.column(k).to_pylist() for k in names]
+    rows = [dict(zip(names, t)) for t in zip(*cols)]
+    _vec_store = {"n": n, "mat": mat, "norms": norms, "rows": rows, "inds": np.asarray(cols[1], dtype=object)}
+    return _vec_store
+
+
+def _vec_search(tbl, qvec, industry, limit):
+    store = _vec_store_for(tbl)
+    qv = np.asarray(qvec, dtype=np.float32)
+    d = store["norms"] + float(qv @ qv) - 2.0 * (store["mat"] @ qv)
+    if industry:
+        pos = np.nonzero(store["inds"] == industry)[0]
+        order = pos[np.argsort(d[pos], kind="stable")[:limit]]
+    else:
+        order = np.argsort(d, kind="stable")[:limit]
+    rows = store["rows"]
+    return [{**rows[int(k)], "_distance": float(d[int(k)])} for k in order]
+
+
+def _word_bounded_in(needle, hay):
+    """等价于 re.search(r'(?<![a-z])' + re.escape(needle), hay)，纯字符串查找、避免逐条编译正则。"""
+    if not needle:
+        return False
+    start = 0
+    while True:
+        i = hay.find(needle, start)
+        if i < 0:
+            return False
+        if i == 0 or not ("a" <= hay[i - 1] <= "z"):
+            return True
+        start = i + 1
 
 def load_industry_rules():
     """官方 Option 2 抓到的各行业合法 Subclass/PIC 选项（industry_rules.json），没有则返回 {}。"""
@@ -182,8 +238,16 @@ def case_lexical_hits(query, topn=2):
     return [{"code": d["code"], "desc": d["desc"], "note": d["note"]} for _, d in scored[:topn]]
 
 def load_official_alias_index():
-    """官方 GET /product/ 全表别名索引（13,516 行 42 食品行业），按 mtime 缓存。"""
-    global _alias_idx, _alias_mtime
+    """官方 GET /product/ 全表别名索引（13,516 行 42 食品行业），按 mtime 缓存。
+
+    载入时一次性建辅助结构（查询时不再遍历 2.4 万条）：
+    - entries: (key, vals, 长词集)
+    - postings: 长词 → 条目下标（词集覆盖用倒排相交）
+    - sorted/offsets/blob: 排序键 + 共享大串（`q in key` 子串检索用 find + bisect）
+    - index: key → 条目下标（还原原插入顺序，保证同分 tie-break 与旧逻辑一致）
+    """
+    global _alias_idx, _alias_entries, _alias_postings, _alias_sorted, _alias_offsets
+    global _alias_blob, _alias_index, _alias_mtime
     p = HERE / "official_cache" / "product.json"
     if not p.exists():
         return {}
@@ -195,6 +259,22 @@ def load_official_alias_index():
         key = norm_text(r.get("PRODDESC"))
         if len(key) >= 4:
             idx.setdefault(key, []).append((r["INDID"], r["CLASSCODE"] + "-" + r["GROUPCODE"], r["PRODDESC"]))
+    entries, postings = [], {}
+    for i, (k, v) in enumerate(idx.items()):
+        kw = frozenset(_WORD4.findall(k))
+        entries.append((k, v, kw))
+        for t in kw:
+            postings.setdefault(t, []).append(i)
+    order = sorted(range(len(entries)), key=lambda i: entries[i][0])
+    sorted_keys = [entries[i][0] for i in order]
+    offsets, pos = [], 0
+    for k in sorted_keys:
+        offsets.append(pos)
+        pos += len(k) + 1
+    _alias_entries, _alias_postings = entries, postings
+    _alias_sorted, _alias_offsets = sorted_keys, offsets
+    _alias_blob = "\x00".join(sorted_keys)
+    _alias_index = {e[0]: i for i, e in enumerate(entries)}
     _alias_idx, _alias_mtime = idx, mt
     return idx
 
@@ -215,42 +295,86 @@ def official_alias_hits(query, topn=3):
     if len(q) < 4:
         return []
     hits = list(idx.get(q, []))
-    if len(hits) < topn and len(q) <= 90:
+    entries = _alias_entries or []
+    lq = len(q)
+    if len(hits) < topn and lq <= 90:
         # 短语命中（优先级：0 官方名=查询+括号/破折号释义；1 查询短语出现在较短描述；
         #          2 查询里嵌有较长官方专名）。整词边界，避免原料词命中长配方描述。
-        found = []
-        for key, vals in idx.items():
-            if key == q:
-                continue
-            if len(q) >= 4 and (key.startswith(q + " (") or key.startswith(q + " -")):
-                found.append(((0, len(key)), vals))
-            elif len(q) >= 8 and q in key and len(key) <= len(q) + 50 and re.search(r"(?<![a-z])" + re.escape(q), key):
-                found.append(((1, len(key)), vals))
-            elif len(key) >= 8 and key in q and re.search(r"(?<![a-z])" + re.escape(key), q):
-                found.append(((2, -len(key)), vals))
-        found.sort(key=lambda x: x[0])
-        seen = {(h[0], h[1], h[2]) for h in hits}
-        for _, vals in found[:topn]:
-            for v in vals:
-                if v not in seen:
-                    hits.append(v); seen.add(v)
-    if len(hits) < topn and len(q) <= 90:
-        # 词集覆盖：查询中的长词全部出现在官方描述中，且候选描述只多 ≤2 个英文词
-        qw = set(re.findall(r"[a-z]{4,}", q))
-        if len(qw) >= 2:
-            cov = []
-            for key, vals in idx.items():
-                if len(key) > 3 * len(q) + 20:
+        # 用三路候选代替全表遍历：前缀范围(bisect) / 共享大串 find / q 的子串查字典。
+        idx_map = _alias_index
+        sorted_keys = _alias_sorted or []
+        cands = {}
+        for pref in (q + " (", q + " -"):
+            i = bisect_left(sorted_keys, pref)
+            while i < len(sorted_keys) and sorted_keys[i].startswith(pref):
+                cands[idx_map[sorted_keys[i]]] = 0
+                i += 1
+        if lq >= 8:
+            max_key = lq + 50
+            blob = _alias_blob
+            offsets = _alias_offsets
+            start = 0
+            while True:
+                pos = blob.find(q, start)
+                if pos < 0:
+                    break
+                start = pos + 1
+                si = bisect_right(offsets, pos) - 1
+                key = sorted_keys[si]
+                if pos + lq > offsets[si] + len(key) or key == q:
                     continue
-                kw = set(re.findall(r"[a-z]{4,}", key))
-                if qw <= kw and len(kw - qw) <= 2:
-                    cov.append((len(qw) * 100 - len(key), vals))
-            cov.sort(key=lambda x: -x[0])
+                ei = idx_map[key]
+                if ei in cands:
+                    continue
+                if len(key) <= max_key and _word_bounded_in(q, key):
+                    cands[ei] = 1
+            seen_sub = set()
+            for i in range(0, lq - 7):
+                for j in range(i + 8, lq + 1):
+                    sub = q[i:j]
+                    if sub == q or sub in seen_sub:
+                        continue
+                    seen_sub.add(sub)
+                    ei = idx_map.get(sub)
+                    if ei is None or ei in cands:
+                        continue
+                    if _word_bounded_in(sub, q):
+                        cands[ei] = 2
+        if cands:
+            found = []
+            for ei, prio in cands.items():
+                lk = len(entries[ei][0])
+                tie = (0, lk) if prio == 0 else ((1, lk) if prio == 1 else (2, -lk))
+                found.append((tie, ei))
+            found.sort(key=lambda x: (x[0], x[1]))
             seen = {(h[0], h[1], h[2]) for h in hits}
-            for _, vals in cov[:topn]:
-                for v in vals:
+            for _, ei in found[:topn]:
+                for v in entries[ei][1]:
                     if v not in seen:
                         hits.append(v); seen.add(v)
+    if len(hits) < topn and lq <= 90:
+        # 词集覆盖：查询中的长词全部出现在官方描述中，且候选描述只多 ≤2 个英文词
+        qw = set(_WORD4.findall(q))
+        if len(qw) >= 2:
+            lists = [_alias_postings.get(t) for t in qw]
+            if all(lists):
+                cand = set(lists[0])
+                for lst in lists[1:]:
+                    cand &= set(lst)
+                max_key = 3 * lq + 20
+                cov = []
+                for ei in sorted(cand):
+                    key, vals, kw = entries[ei]
+                    if len(key) > max_key:
+                        continue
+                    if qw <= kw and len(kw - qw) <= 2:
+                        cov.append((len(qw) * 100 - len(key), ei))
+                cov.sort(key=lambda x: (-x[0], x[1]))
+                seen = {(h[0], h[1], h[2]) for h in hits}
+                for _, ei in cov[:topn]:
+                    for v in entries[ei][1]:
+                        if v not in seen:
+                            hits.append(v); seen.add(v)
     return hits[:topn]
 
 def search(query, industry=None, topk=8, explain=False):
@@ -266,8 +390,11 @@ def search(query, industry=None, topk=8, explain=False):
             qb = qb.where(where)
         return qb.limit(n)
 
-    # 1) exact vector (flat, no ANN index)
-    vec_hits = limit_builder(tbl.search(qvec), 40).to_list()
+    # 1) exact vector (flat, no ANN index)：内存矩阵 BLAS 求距离（与 LanceDB 全量 L2 扫描结果一致）
+    try:
+        vec_hits = _vec_search(tbl, qvec, industry, 40)
+    except Exception:
+        vec_hits = limit_builder(tbl.search(qvec), 40).to_list()
 
     # 2) FTS: English tokens on product_en + Chinese bigrams on zh_tokens
     fts_hits = []
