@@ -334,69 +334,6 @@
     "product_en": "Shrimp & Prawns, Breaded",
     "product_zh": "虾（裹面包屑）"
   },
-  "冷冻罗非鱼片": {
-    "industry": "16",
-    "class_product": "X-06",
-    "note": "冷冻罗非鱼片（Frozen Tilapia Fillets）：优先 16X-06 Tilapia, Aquaculture Harvested（16 行业 X 类 养殖收获水产；罗非鱼进口几乎全为养殖），对应完整码 16XGD06（G 塑料软包装 + D 生鲜冷冻）——官方 API /productcode/ 实测 valid；若单据未体现养殖/按鱼种报，16A-58 Tilapia 对应 16AGD58 亦实测 valid（A 类 Fish 未裹粉未烟熏）；16XGD58（X 类配 A 类产品号 58）组合不存在，实测 invalid，禁止使用。同鱼种其他形态：裹粉 16B-58、鱼饼鱼球 16C-58、热熏 16I-58、冷熏 16S-58、混合菜式 16W-*。第 4 位按包装（PE 袋/彩盒外箱 → G；真空铝箔复合袋 → D 层压复合，改码后须再 Verify）；第 5 位生冻 → D、熟制/烟熏另判。合规要点：水产 HACCP+FSVP；SIMP 现不覆盖罗非鱼但留原产地与物种证明；养殖药残（孔雀石绿、结晶紫、硝基呋喃、氯霉素）抽检重点；确认无未声明一氧化碳（CO）处理；包冰率如实申报、净重扣冰衣；Prior Notice+全程冷链；标签英文品名、原产国、净重（去冰）、过敏原鱼类。首票 Option 4 Verify",
-    "product_en": "Tilapia, Aquaculture Harvested Fishery/Seafood Products",
-    "product_zh": "罗非鱼（养殖收获水产）"
-  },
-  "冻罗非鱼片": {
-    "industry": "16",
-    "class_product": "X-06",
-    "note": "冷冻罗非鱼片（Frozen Tilapia Fillets）：优先 16X-06 Tilapia, Aquaculture Harvested（16 行业 X 类 养殖收获水产；罗非鱼进口几乎全为养殖），对应完整码 16XGD06（G 塑料软包装 + D 生鲜冷冻）——官方 API /productcode/ 实测 valid；若单据未体现养殖/按鱼种报，16A-58 Tilapia 对应 16AGD58 亦实测 valid（A 类 Fish 未裹粉未烟熏）；16XGD58（X 类配 A 类产品号 58）组合不存在，实测 invalid，禁止使用。同鱼种其他形态：裹粉 16B-58、鱼饼鱼球 16C-58、热熏 16I-58、冷熏 16S-58、混合菜式 16W-*。第 4 位按包装（PE 袋/彩盒外箱 → G；真空铝箔复合袋 → D 层压复合，改码后须再 Verify）；第 5 位生冻 → D、熟制/烟熏另判。合规要点：水产 HACCP+FSVP；SIMP 现不覆盖罗非鱼但留原产地与物种证明；养殖药残（孔雀石绿、结晶紫、硝基呋喃、氯霉素）抽检重点；确认无未声明一氧化碳（CO）处理；包冰率如实申报、净重扣冰衣；Prior Notice+全程冷链；标签英文品名、原产国、净重（去冰）、过敏原鱼类。首票 Option 4 Verify",
-    "product_en": "Tilapia, Aquaculture Harvested Fishery/Seafood Products",
-    "product_zh": "罗非鱼（养殖收获水产）"
-  },
-  "罗非鱼片": {
-    "industry": "16",
-    "class_product": "X-06",
-    "note": "冷冻罗非鱼片（Frozen Tilapia Fillets）：优先 16X-06 Tilapia, Aquaculture Harvested（16 行业 X 类 养殖收获水产；罗非鱼进口几乎全为养殖），对应完整码 16XGD06（G 塑料软包装 + D 生鲜冷冻）——官方 API /productcode/ 实测 valid；若单据未体现养殖/按鱼种报，16A-58 Tilapia 对应 16AGD58 亦实测 valid（A 类 Fish 未裹粉未烟熏）；16XGD58（X 类配 A 类产品号 58）组合不存在，实测 invalid，禁止使用。同鱼种其他形态：裹粉 16B-58、鱼饼鱼球 16C-58、热熏 16I-58、冷熏 16S-58、混合菜式 16W-*。第 4 位按包装（PE 袋/彩盒外箱 → G；真空铝箔复合袋 → D 层压复合，改码后须再 Verify）；第 5 位生冻 → D、熟制/烟熏另判。合规要点：水产 HACCP+FSVP；SIMP 现不覆盖罗非鱼但留原产地与物种证明；养殖药残（孔雀石绿、结晶紫、硝基呋喃、氯霉素）抽检重点；确认无未声明一氧化碳（CO）处理；包冰率如实申报、净重扣冰衣；Prior Notice+全程冷链；标签英文品名、原产国、净重（去冰）、过敏原鱼类。首票 Option 4 Verify",
-    "product_en": "Tilapia, Aquaculture Harvested Fishery/Seafood Products",
-    "product_zh": "罗非鱼（养殖收获水产）"
-  },
-  "罗非鱼": {
-    "industry": "16",
-    "class_product": "X-06",
-    "note": "冷冻罗非鱼片（Frozen Tilapia Fillets）：优先 16X-06 Tilapia, Aquaculture Harvested（16 行业 X 类 养殖收获水产；罗非鱼进口几乎全为养殖），对应完整码 16XGD06（G 塑料软包装 + D 生鲜冷冻）——官方 API /productcode/ 实测 valid；若单据未体现养殖/按鱼种报，16A-58 Tilapia 对应 16AGD58 亦实测 valid（A 类 Fish 未裹粉未烟熏）；16XGD58（X 类配 A 类产品号 58）组合不存在，实测 invalid，禁止使用。同鱼种其他形态：裹粉 16B-58、鱼饼鱼球 16C-58、热熏 16I-58、冷熏 16S-58、混合菜式 16W-*。第 4 位按包装（PE 袋/彩盒外箱 → G；真空铝箔复合袋 → D 层压复合，改码后须再 Verify）；第 5 位生冻 → D、熟制/烟熏另判。合规要点：水产 HACCP+FSVP；SIMP 现不覆盖罗非鱼但留原产地与物种证明；养殖药残（孔雀石绿、结晶紫、硝基呋喃、氯霉素）抽检重点；确认无未声明一氧化碳（CO）处理；包冰率如实申报、净重扣冰衣；Prior Notice+全程冷链；标签英文品名、原产国、净重（去冰）、过敏原鱼类。首票 Option 4 Verify",
-    "product_en": "Tilapia, Aquaculture Harvested Fishery/Seafood Products",
-    "product_zh": "罗非鱼（养殖收获水产）"
-  },
-  "养殖罗非鱼": {
-    "industry": "16",
-    "class_product": "X-06",
-    "note": "冷冻罗非鱼片（Frozen Tilapia Fillets）：优先 16X-06 Tilapia, Aquaculture Harvested（16 行业 X 类 养殖收获水产；罗非鱼进口几乎全为养殖），对应完整码 16XGD06（G 塑料软包装 + D 生鲜冷冻）——官方 API /productcode/ 实测 valid；若单据未体现养殖/按鱼种报，16A-58 Tilapia 对应 16AGD58 亦实测 valid（A 类 Fish 未裹粉未烟熏）；16XGD58（X 类配 A 类产品号 58）组合不存在，实测 invalid，禁止使用。同鱼种其他形态：裹粉 16B-58、鱼饼鱼球 16C-58、热熏 16I-58、冷熏 16S-58、混合菜式 16W-*。第 4 位按包装（PE 袋/彩盒外箱 → G；真空铝箔复合袋 → D 层压复合，改码后须再 Verify）；第 5 位生冻 → D、熟制/烟熏另判。合规要点：水产 HACCP+FSVP；SIMP 现不覆盖罗非鱼但留原产地与物种证明；养殖药残（孔雀石绿、结晶紫、硝基呋喃、氯霉素）抽检重点；确认无未声明一氧化碳（CO）处理；包冰率如实申报、净重扣冰衣；Prior Notice+全程冷链；标签英文品名、原产国、净重（去冰）、过敏原鱼类。首票 Option 4 Verify",
-    "product_en": "Tilapia, Aquaculture Harvested Fishery/Seafood Products",
-    "product_zh": "罗非鱼（养殖收获水产）"
-  },
-  "养殖罗非鱼片": {
-    "industry": "16",
-    "class_product": "X-06",
-    "note": "冷冻罗非鱼片（Frozen Tilapia Fillets）：优先 16X-06 Tilapia, Aquaculture Harvested（16 行业 X 类 养殖收获水产；罗非鱼进口几乎全为养殖），对应完整码 16XGD06（G 塑料软包装 + D 生鲜冷冻）——官方 API /productcode/ 实测 valid；若单据未体现养殖/按鱼种报，16A-58 Tilapia 对应 16AGD58 亦实测 valid（A 类 Fish 未裹粉未烟熏）；16XGD58（X 类配 A 类产品号 58）组合不存在，实测 invalid，禁止使用。同鱼种其他形态：裹粉 16B-58、鱼饼鱼球 16C-58、热熏 16I-58、冷熏 16S-58、混合菜式 16W-*。第 4 位按包装（PE 袋/彩盒外箱 → G；真空铝箔复合袋 → D 层压复合，改码后须再 Verify）；第 5 位生冻 → D、熟制/烟熏另判。合规要点：水产 HACCP+FSVP；SIMP 现不覆盖罗非鱼但留原产地与物种证明；养殖药残（孔雀石绿、结晶紫、硝基呋喃、氯霉素）抽检重点；确认无未声明一氧化碳（CO）处理；包冰率如实申报、净重扣冰衣；Prior Notice+全程冷链；标签英文品名、原产国、净重（去冰）、过敏原鱼类。首票 Option 4 Verify",
-    "product_en": "Tilapia, Aquaculture Harvested Fishery/Seafood Products",
-    "product_zh": "罗非鱼（养殖收获水产）"
-  },
-  "野生罗非鱼": {
-    "industry": "16",
-    "class_product": "A-58",
-    "product_en": "Tilapia",
-    "product_zh": "罗非鱼",
-    "note": "野生捕捞/未体现养殖的罗非鱼按 16A-58 Tilapia（16 行业 A 类 Fish，未裹粉未烟熏），完整码参考 16AGD58（G 塑料软包 + D 生鲜冷冻，官方 API 实测 valid）；养殖收获优先 16X-06（16XGD06）。16XGD58 组合不存在（invalid）。第4/5位按包装与工艺选，首票 Option 4 Verify"
-  },
-  "捕捞罗非鱼": {
-    "industry": "16",
-    "class_product": "A-58",
-    "product_en": "Tilapia",
-    "product_zh": "罗非鱼",
-    "note": "野生捕捞/未体现养殖的罗非鱼按 16A-58 Tilapia（16 行业 A 类 Fish，未裹粉未烟熏），完整码参考 16AGD58（G 塑料软包 + D 生鲜冷冻，官方 API 实测 valid）；养殖收获优先 16X-06（16XGD06）。16XGD58 组合不存在（invalid）。第4/5位按包装与工艺选，首票 Option 4 Verify"
-  },
-  "整条罗非鱼": {
-    "industry": "16",
-    "class_product": "A-58",
-    "product_en": "Tilapia",
-    "product_zh": "罗非鱼",
-    "note": "野生捕捞/未体现养殖的罗非鱼按 16A-58 Tilapia（16 行业 A 类 Fish，未裹粉未烟熏），完整码参考 16AGD58（G 塑料软包 + D 生鲜冷冻，官方 API 实测 valid）；养殖收获优先 16X-06（16XGD06）。16XGD58 组合不存在（invalid）。第4/5位按包装与工艺选，首票 Option 4 Verify"
-  },
   "橄榄提取物": {
     "industry": "54",
     "class_product": "Y-99",
@@ -431,5 +368,131 @@
     "product_en": "Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C.",
     "product_zh": "维生素/矿物质/蛋白质及非常规膳食成分（其他未列名）",
     "note": "橄榄提取物（Olive Extract / 橄榄叶提取物 Olive Leaf Extract，常为羟基酪醇/橄榄多酚类膳食补充剂原料）：官方全表 26,357 行无 olive leaf / olea europaea / olive extract 条目（橄榄油、油橄榄果渣属 26 行业油脂，橄榄果/果酱属 21 行业核果，均非提取物），按 54Y-99 Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C. 兜底。若实为橄榄油/果渣油→26A/B 而非本节；作为食品调味/配料用另核 21/26/28；作为着色/抗氧化食品添加剂用途另核 46/50。54 行业 Subclass/PIC 为专用清单，须在官方 Option 2 实选，首票 Option 4 Verify"
+  },
+  "养殖罗非鱼片": {
+    "industry": "16",
+    "class_product": "X-06",
+    "note": "养殖罗非鱼/养殖罗非鱼片（单据标明 FARMED / AQUACULTURE / 养殖）：按 16X-06 Tilapia, Aquaculture Harvested（16 行业 X 类养殖收获水产；罗非鱼现实几乎全为养殖）归类，对应完整码 16XGD06（G 塑料软包 + D 生鲜冷冻）——官方 API 实测 valid。单据未体现养殖时用 16A-58（16AGD58 实测 valid）；16XGD58 组合不存在，实测 invalid 禁选。第 4 位按包装（PE 袋/彩盒外箱 G；真空铝箔复合袋 D，改后须再 Verify），第 5 位生冻 D、熟制另判。合规要点：水产 HACCP+FSVP；SIMP 现不覆盖罗非鱼但留原产地与物种证明；养殖药残（孔雀石绿、结晶紫、硝基呋喃、氯霉素）抽检重点；确认无未声明一氧化碳（CO）处理；包冰率如实申报、净重扣冰衣；Prior Notice+全程冷链；标签英文品名、原产国、净重（去冰）、过敏原鱼类。首票 Option 4 Verify",
+    "product_en": "Tilapia, Aquaculture Harvested Fishery/Seafood Products",
+    "product_zh": "罗非鱼（养殖收获水产）"
+  },
+  "养殖罗非鱼": {
+    "industry": "16",
+    "class_product": "X-06",
+    "note": "养殖罗非鱼/养殖罗非鱼片（单据标明 FARMED / AQUACULTURE / 养殖）：按 16X-06 Tilapia, Aquaculture Harvested（16 行业 X 类养殖收获水产；罗非鱼现实几乎全为养殖）归类，对应完整码 16XGD06（G 塑料软包 + D 生鲜冷冻）——官方 API 实测 valid。单据未体现养殖时用 16A-58（16AGD58 实测 valid）；16XGD58 组合不存在，实测 invalid 禁选。第 4 位按包装（PE 袋/彩盒外箱 G；真空铝箔复合袋 D，改后须再 Verify），第 5 位生冻 D、熟制另判。合规要点：水产 HACCP+FSVP；SIMP 现不覆盖罗非鱼但留原产地与物种证明；养殖药残（孔雀石绿、结晶紫、硝基呋喃、氯霉素）抽检重点；确认无未声明一氧化碳（CO）处理；包冰率如实申报、净重扣冰衣；Prior Notice+全程冷链；标签英文品名、原产国、净重（去冰）、过敏原鱼类。首票 Option 4 Verify",
+    "product_en": "Tilapia, Aquaculture Harvested Fishery/Seafood Products",
+    "product_zh": "罗非鱼（养殖收获水产）"
+  },
+  "冷冻罗非鱼片": {
+    "industry": "16",
+    "class_product": "A-58",
+    "note": "罗非鱼/冷冻罗非鱼片（单据未体现养殖）：按官方条目 16A-58 Tilapia（16 行业 A 类 Fish，未裹粉未烟熏）归类，对应完整码 16AGD58（G 塑料软包 + D 生鲜冷冻）——官方 API 实测 valid。若单据/原产地证标明 FARMED / AQUACULTURE / 养殖 → 改 16X-06（16XGD06，实测 valid）；16XGD58（X 类配 58）组合不存在，实测 invalid 禁选。野生/捕捞与按鱼种报均用本节 16A-58；裹粉 16B-58、热熏 16I-58、冷熏 16S-58、鱼饼鱼球 16C-58。第 4 位按包装（PE 袋/彩盒外箱 G；真空铝箔复合袋 D 层压复合，改后须再 Verify），第 5 位生冻 D、熟制另判。合规要点：水产 HACCP+FSVP；SIMP 现不覆盖罗非鱼但留原产地与物种证明；养殖药残（孔雀石绿、结晶紫、硝基呋喃、氯霉素）抽检重点；确认无未声明一氧化碳（CO）处理；包冰率如实申报、净重扣冰衣；Prior Notice+全程冷链；标签英文品名、原产国、净重（去冰）、过敏原鱼类。首票 Option 4 Verify",
+    "product_en": "Tilapia",
+    "product_zh": "罗非鱼"
+  },
+  "冻罗非鱼片": {
+    "industry": "16",
+    "class_product": "A-58",
+    "note": "罗非鱼/冷冻罗非鱼片（单据未体现养殖）：按官方条目 16A-58 Tilapia（16 行业 A 类 Fish，未裹粉未烟熏）归类，对应完整码 16AGD58（G 塑料软包 + D 生鲜冷冻）——官方 API 实测 valid。若单据/原产地证标明 FARMED / AQUACULTURE / 养殖 → 改 16X-06（16XGD06，实测 valid）；16XGD58（X 类配 58）组合不存在，实测 invalid 禁选。野生/捕捞与按鱼种报均用本节 16A-58；裹粉 16B-58、热熏 16I-58、冷熏 16S-58、鱼饼鱼球 16C-58。第 4 位按包装（PE 袋/彩盒外箱 G；真空铝箔复合袋 D 层压复合，改后须再 Verify），第 5 位生冻 D、熟制另判。合规要点：水产 HACCP+FSVP；SIMP 现不覆盖罗非鱼但留原产地与物种证明；养殖药残（孔雀石绿、结晶紫、硝基呋喃、氯霉素）抽检重点；确认无未声明一氧化碳（CO）处理；包冰率如实申报、净重扣冰衣；Prior Notice+全程冷链；标签英文品名、原产国、净重（去冰）、过敏原鱼类。首票 Option 4 Verify",
+    "product_en": "Tilapia",
+    "product_zh": "罗非鱼"
+  },
+  "野生罗非鱼": {
+    "industry": "16",
+    "class_product": "A-58",
+    "note": "罗非鱼/冷冻罗非鱼片（单据未体现养殖）：按官方条目 16A-58 Tilapia（16 行业 A 类 Fish，未裹粉未烟熏）归类，对应完整码 16AGD58（G 塑料软包 + D 生鲜冷冻）——官方 API 实测 valid。若单据/原产地证标明 FARMED / AQUACULTURE / 养殖 → 改 16X-06（16XGD06，实测 valid）；16XGD58（X 类配 58）组合不存在，实测 invalid 禁选。野生/捕捞与按鱼种报均用本节 16A-58；裹粉 16B-58、热熏 16I-58、冷熏 16S-58、鱼饼鱼球 16C-58。第 4 位按包装（PE 袋/彩盒外箱 G；真空铝箔复合袋 D 层压复合，改后须再 Verify），第 5 位生冻 D、熟制另判。合规要点：水产 HACCP+FSVP；SIMP 现不覆盖罗非鱼但留原产地与物种证明；养殖药残（孔雀石绿、结晶紫、硝基呋喃、氯霉素）抽检重点；确认无未声明一氧化碳（CO）处理；包冰率如实申报、净重扣冰衣；Prior Notice+全程冷链；标签英文品名、原产国、净重（去冰）、过敏原鱼类。首票 Option 4 Verify",
+    "product_en": "Tilapia",
+    "product_zh": "罗非鱼"
+  },
+  "捕捞罗非鱼": {
+    "industry": "16",
+    "class_product": "A-58",
+    "note": "罗非鱼/冷冻罗非鱼片（单据未体现养殖）：按官方条目 16A-58 Tilapia（16 行业 A 类 Fish，未裹粉未烟熏）归类，对应完整码 16AGD58（G 塑料软包 + D 生鲜冷冻）——官方 API 实测 valid。若单据/原产地证标明 FARMED / AQUACULTURE / 养殖 → 改 16X-06（16XGD06，实测 valid）；16XGD58（X 类配 58）组合不存在，实测 invalid 禁选。野生/捕捞与按鱼种报均用本节 16A-58；裹粉 16B-58、热熏 16I-58、冷熏 16S-58、鱼饼鱼球 16C-58。第 4 位按包装（PE 袋/彩盒外箱 G；真空铝箔复合袋 D 层压复合，改后须再 Verify），第 5 位生冻 D、熟制另判。合规要点：水产 HACCP+FSVP；SIMP 现不覆盖罗非鱼但留原产地与物种证明；养殖药残（孔雀石绿、结晶紫、硝基呋喃、氯霉素）抽检重点；确认无未声明一氧化碳（CO）处理；包冰率如实申报、净重扣冰衣；Prior Notice+全程冷链；标签英文品名、原产国、净重（去冰）、过敏原鱼类。首票 Option 4 Verify",
+    "product_en": "Tilapia",
+    "product_zh": "罗非鱼"
+  },
+  "整条罗非鱼": {
+    "industry": "16",
+    "class_product": "A-58",
+    "note": "罗非鱼/冷冻罗非鱼片（单据未体现养殖）：按官方条目 16A-58 Tilapia（16 行业 A 类 Fish，未裹粉未烟熏）归类，对应完整码 16AGD58（G 塑料软包 + D 生鲜冷冻）——官方 API 实测 valid。若单据/原产地证标明 FARMED / AQUACULTURE / 养殖 → 改 16X-06（16XGD06，实测 valid）；16XGD58（X 类配 58）组合不存在，实测 invalid 禁选。野生/捕捞与按鱼种报均用本节 16A-58；裹粉 16B-58、热熏 16I-58、冷熏 16S-58、鱼饼鱼球 16C-58。第 4 位按包装（PE 袋/彩盒外箱 G；真空铝箔复合袋 D 层压复合，改后须再 Verify），第 5 位生冻 D、熟制另判。合规要点：水产 HACCP+FSVP；SIMP 现不覆盖罗非鱼但留原产地与物种证明；养殖药残（孔雀石绿、结晶紫、硝基呋喃、氯霉素）抽检重点；确认无未声明一氧化碳（CO）处理；包冰率如实申报、净重扣冰衣；Prior Notice+全程冷链；标签英文品名、原产国、净重（去冰）、过敏原鱼类。首票 Option 4 Verify",
+    "product_en": "Tilapia",
+    "product_zh": "罗非鱼"
+  },
+  "罗非鱼片": {
+    "industry": "16",
+    "class_product": "A-58",
+    "note": "罗非鱼/冷冻罗非鱼片（单据未体现养殖）：按官方条目 16A-58 Tilapia（16 行业 A 类 Fish，未裹粉未烟熏）归类，对应完整码 16AGD58（G 塑料软包 + D 生鲜冷冻）——官方 API 实测 valid。若单据/原产地证标明 FARMED / AQUACULTURE / 养殖 → 改 16X-06（16XGD06，实测 valid）；16XGD58（X 类配 58）组合不存在，实测 invalid 禁选。野生/捕捞与按鱼种报均用本节 16A-58；裹粉 16B-58、热熏 16I-58、冷熏 16S-58、鱼饼鱼球 16C-58。第 4 位按包装（PE 袋/彩盒外箱 G；真空铝箔复合袋 D 层压复合，改后须再 Verify），第 5 位生冻 D、熟制另判。合规要点：水产 HACCP+FSVP；SIMP 现不覆盖罗非鱼但留原产地与物种证明；养殖药残（孔雀石绿、结晶紫、硝基呋喃、氯霉素）抽检重点；确认无未声明一氧化碳（CO）处理；包冰率如实申报、净重扣冰衣；Prior Notice+全程冷链；标签英文品名、原产国、净重（去冰）、过敏原鱼类。首票 Option 4 Verify",
+    "product_en": "Tilapia",
+    "product_zh": "罗非鱼"
+  },
+  "罗非鱼": {
+    "industry": "16",
+    "class_product": "A-58",
+    "note": "罗非鱼/冷冻罗非鱼片（单据未体现养殖）：按官方条目 16A-58 Tilapia（16 行业 A 类 Fish，未裹粉未烟熏）归类，对应完整码 16AGD58（G 塑料软包 + D 生鲜冷冻）——官方 API 实测 valid。若单据/原产地证标明 FARMED / AQUACULTURE / 养殖 → 改 16X-06（16XGD06，实测 valid）；16XGD58（X 类配 58）组合不存在，实测 invalid 禁选。野生/捕捞与按鱼种报均用本节 16A-58；裹粉 16B-58、热熏 16I-58、冷熏 16S-58、鱼饼鱼球 16C-58。第 4 位按包装（PE 袋/彩盒外箱 G；真空铝箔复合袋 D 层压复合，改后须再 Verify），第 5 位生冻 D、熟制另判。合规要点：水产 HACCP+FSVP；SIMP 现不覆盖罗非鱼但留原产地与物种证明；养殖药残（孔雀石绿、结晶紫、硝基呋喃、氯霉素）抽检重点；确认无未声明一氧化碳（CO）处理；包冰率如实申报、净重扣冰衣；Prior Notice+全程冷链；标签英文品名、原产国、净重（去冰）、过敏原鱼类。首票 Option 4 Verify",
+    "product_en": "Tilapia",
+    "product_zh": "罗非鱼"
+  },
+  "裹粉罗非鱼片": {
+    "industry": "16",
+    "class_product": "B-58",
+    "note": "裹粉罗非鱼（Breaded Tilapia）按官方条目 16B-58 Tilapia, Breaded（16 行业 B 类 Fish, Breaded）归类；未裹粉整鱼/鱼片用 16A-58，养殖养殖元信息另见 16X-06。16 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋/PE 袋、H 硬塑盒、V 真空/气调等），第 5 位按工艺（生冻 D、预炸/熟制热处理 N，以官方 Option 2 为准），首票须官方 Option 4 Verify",
+    "product_en": "Tilapia, Breaded",
+    "product_zh": "罗非鱼（裹面包屑）"
+  },
+  "裹粉罗非鱼": {
+    "industry": "16",
+    "class_product": "B-58",
+    "note": "裹粉罗非鱼（Breaded Tilapia）按官方条目 16B-58 Tilapia, Breaded（16 行业 B 类 Fish, Breaded）归类；未裹粉整鱼/鱼片用 16A-58，养殖养殖元信息另见 16X-06。16 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋/PE 袋、H 硬塑盒、V 真空/气调等），第 5 位按工艺（生冻 D、预炸/熟制热处理 N，以官方 Option 2 为准），首票须官方 Option 4 Verify",
+    "product_en": "Tilapia, Breaded",
+    "product_zh": "罗非鱼（裹面包屑）"
+  },
+  "面包屑罗非鱼": {
+    "industry": "16",
+    "class_product": "B-58",
+    "note": "裹粉罗非鱼（Breaded Tilapia）按官方条目 16B-58 Tilapia, Breaded（16 行业 B 类 Fish, Breaded）归类；未裹粉整鱼/鱼片用 16A-58，养殖养殖元信息另见 16X-06。16 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋/PE 袋、H 硬塑盒、V 真空/气调等），第 5 位按工艺（生冻 D、预炸/熟制热处理 N，以官方 Option 2 为准），首票须官方 Option 4 Verify",
+    "product_en": "Tilapia, Breaded",
+    "product_zh": "罗非鱼（裹面包屑）"
+  },
+  "热熏罗非鱼片": {
+    "industry": "16",
+    "class_product": "I-58",
+    "note": "热熏罗非鱼（Hot Smoked Tilapia）按官方条目 16I-58 Tilapia, Hot Smoked, Fish（16 行业 I 类 Fish, Hot Smoked，蛋白已凝固/熟制）归类；冷熏用 16S-58，未熏冻鱼片 16A-58。第 4/5 位按包装与工艺在官方 Option 2/PCB 选定（热处理通常不选生鲜冷冻 D），首票须官方 Option 4 Verify",
+    "product_en": "Tilapia, Hot Smoked, Fish",
+    "product_zh": "罗非鱼（热熏）"
+  },
+  "热熏罗非鱼": {
+    "industry": "16",
+    "class_product": "I-58",
+    "note": "热熏罗非鱼（Hot Smoked Tilapia）按官方条目 16I-58 Tilapia, Hot Smoked, Fish（16 行业 I 类 Fish, Hot Smoked，蛋白已凝固/熟制）归类；冷熏用 16S-58，未熏冻鱼片 16A-58。第 4/5 位按包装与工艺在官方 Option 2/PCB 选定（热处理通常不选生鲜冷冻 D），首票须官方 Option 4 Verify",
+    "product_en": "Tilapia, Hot Smoked, Fish",
+    "product_zh": "罗非鱼（热熏）"
+  },
+  "冷熏罗非鱼片": {
+    "industry": "16",
+    "class_product": "S-58",
+    "note": "冷熏罗非鱼（Cold Smoked Tilapia）按官方条目 16S-58 Tilapia, Cold Smoked, Fish（16 行业 S 类 Fish, Cold Smoked，蛋白未凝固）归类；热熏用 16I-58，未熏冻鱼片 16A-58。第 4/5 位按包装与工艺在官方 Option 2/PCB 选定，首票须官方 Option 4 Verify",
+    "product_en": "Tilapia, Cold Smoked, Fish",
+    "product_zh": "罗非鱼（冷熏）"
+  },
+  "冷熏罗非鱼": {
+    "industry": "16",
+    "class_product": "S-58",
+    "note": "冷熏罗非鱼（Cold Smoked Tilapia）按官方条目 16S-58 Tilapia, Cold Smoked, Fish（16 行业 S 类 Fish, Cold Smoked，蛋白未凝固）归类；热熏用 16I-58，未熏冻鱼片 16A-58。第 4/5 位按包装与工艺在官方 Option 2/PCB 选定，首票须官方 Option 4 Verify",
+    "product_en": "Tilapia, Cold Smoked, Fish",
+    "product_zh": "罗非鱼（冷熏）"
+  },
+  "罗非鱼饼": {
+    "industry": "16",
+    "class_product": "C-58",
+    "note": "罗非鱼饼/鱼球（Tilapia Cakes, Balls）按官方条目 16C-58 Tilapia, Cakes, Balls, Etc.（16 行业 C 类 Fish, Cakes, Balls, etc）归类；整鱼/鱼片 16A-58、裹粉 16B-58。第 4/5 位按包装与工艺在官方 Option 2/PCB 选定，首票须官方 Option 4 Verify",
+    "product_en": "Tilapia, Cakes, Balls, Etc.",
+    "product_zh": "罗非鱼（鱼饼/鱼球等）"
+  },
+  "罗非鱼球": {
+    "industry": "16",
+    "class_product": "C-58",
+    "note": "罗非鱼饼/鱼球（Tilapia Cakes, Balls）按官方条目 16C-58 Tilapia, Cakes, Balls, Etc.（16 行业 C 类 Fish, Cakes, Balls, etc）归类；整鱼/鱼片 16A-58、裹粉 16B-58。第 4/5 位按包装与工艺在官方 Option 2/PCB 选定，首票须官方 Option 4 Verify",
+    "product_en": "Tilapia, Cakes, Balls, Etc.",
+    "product_zh": "罗非鱼（鱼饼/鱼球等）"
   }
 }

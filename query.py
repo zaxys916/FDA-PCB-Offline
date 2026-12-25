@@ -351,10 +351,11 @@ def search(query, industry=None, topk=8, explain=False):
 
     # 5) 品名别名/通名命中（中文 zh_aliases.json + 英文 en_aliases.json）：注入前列
     #    中文键按去标点紧凑串包含匹配；英文键按规范化后的整词短语匹配（避免 tom 命中 tomato）
+    #    多个键同时命中时「最长键胜出」（不再首个命中即 break），避免 tilapia 之类宽泛键压过 wild/breaded/smoked 具体形态键
     m = meta()
     qz = re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", (query or "").lower())
     qn = " " + re.sub(r"[^a-z0-9]+", " ", (query or "").lower()).strip() + " "
-    alias_done = False
+    alias_best, alias_best_len = None, -1
     for fname, src_tag in (("zh_aliases.json", "zh_alias"), ("en_aliases.json", "en_alias")):
         za = HERE / fname
         if not za.exists():
@@ -364,28 +365,33 @@ def search(query, industry=None, topk=8, explain=False):
             if not key:
                 continue
             if re.search(r"[\u4e00-\u9fff]", key):
-                hit = re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", key.lower()) in qz
+                kk = re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", key.lower())
+                hit = bool(kk) and kk in qz
+                klen = len(kk)
             else:
                 kn = re.sub(r"[^a-z0-9]+", " ", key.lower()).strip()
                 hit = bool(kn) and f" {kn} " in qn
+                klen = len(kn)
             if not hit:
                 continue
             ind_z, cp_z = item["industry"], item["class_product"]
             if industry and ind_z != industry:
                 continue
-            rid = -100 - len(scores)
-            show_en = item.get("product_en") or m["cp"].get((ind_z, cp_z), ("", ""))[0]
-            show_zh = item.get("product_zh") or m["cp"].get((ind_z, cp_z), ("", ""))[1]
-            by_id[rid] = {
-                "id": rid, "industry": ind_z, "industry_name": m["names"].get(ind_z, ind_z),
-                "class_product": cp_z, "product_en": show_en, "product_zh": show_zh,
-                "_alias_src": src_tag, "_alias_name": name, "_alias_note": item.get("note", ""),
-            }
-            scores[rid] = 11.0
-            alias_done = True
-            break
-        if alias_done:
-            break
+            # 最长键胜出；等长保留先扫到的（zh 优先）
+            if klen > alias_best_len:
+                alias_best_len = klen
+                alias_best = (name, item, ind_z, cp_z, src_tag)
+    if alias_best:
+        name, item, ind_z, cp_z, src_tag = alias_best
+        rid = -100 - len(scores)
+        show_en = item.get("product_en") or m["cp"].get((ind_z, cp_z), ("", ""))[0]
+        show_zh = item.get("product_zh") or m["cp"].get((ind_z, cp_z), ("", ""))[1]
+        by_id[rid] = {
+            "id": rid, "industry": ind_z, "industry_name": m["names"].get(ind_z, ind_z),
+            "class_product": cp_z, "product_en": show_en, "product_zh": show_zh,
+            "_alias_src": src_tag, "_alias_name": name, "_alias_note": item.get("note", ""),
+        }
+        scores[rid] = 11.0
     alias_hits = official_alias_hits(query, topn=10 if industry else 3)
     if industry:
         alias_hits = [h for h in alias_hits if h[0] == industry][:3]
