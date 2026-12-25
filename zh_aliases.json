@@ -74,5 +74,33 @@
     "note": "枯茗（孜然，Cumin）默认粉碎/粉状 28B-16；整粒 28A-16、提取物/香精 28C-16、黑孜然 28B-67；4/5 位按实物包装工艺选，首票 Option 4 Verify",
     "product_en": "Cumin, Ground, Cracked (Spice)",
     "product_zh": "枯茗/孜然（粉碎/破碎）"
+  },
+  "姜粉": {
+    "industry": "28",
+    "class_product": "B-19",
+    "note": "姜粉/生姜粉（磨粉）按官方条目 28B-19 Ginger, Ground, Cracked (Spice) 归类；整粒干姜用 28A-19，姜提取物/精油/香精 28C-19；新鲜生姜当蔬菜卖另核 25J-24 Ginger Root (Root & Tuber Vegetable)；第 4/5 位按实物包装与工艺自选，首票须 PCB Option 4 Verify",
+    "product_en": "Ginger, Ground, Cracked (Spice)",
+    "product_zh": "姜（粉碎/破碎）"
+  },
+  "生姜粉": {
+    "industry": "28",
+    "class_product": "B-19",
+    "note": "姜粉/生姜粉（磨粉）按官方条目 28B-19 Ginger, Ground, Cracked (Spice) 归类；整粒干姜用 28A-19，姜提取物/精油/香精 28C-19；新鲜生姜当蔬菜卖另核 25J-24 Ginger Root (Root & Tuber Vegetable)；第 4/5 位按实物包装与工艺自选，首票须 PCB Option 4 Verify",
+    "product_en": "Ginger, Ground, Cracked (Spice)",
+    "product_zh": "姜（粉碎/破碎）"
+  },
+  "干姜粉": {
+    "industry": "28",
+    "class_product": "B-19",
+    "note": "姜粉/生姜粉（磨粉）按官方条目 28B-19 Ginger, Ground, Cracked (Spice) 归类；整粒干姜用 28A-19，姜提取物/精油/香精 28C-19；新鲜生姜当蔬菜卖另核 25J-24 Ginger Root (Root & Tuber Vegetable)；第 4/5 位按实物包装与工艺自选，首票须 PCB Option 4 Verify",
+    "product_en": "Ginger, Ground, Cracked (Spice)",
+    "product_zh": "姜（粉碎/破碎）"
+  },
+  "姜粉末": {
+    "industry": "28",
+    "class_product": "B-19",
+    "note": "姜粉/生姜粉（磨粉）按官方条目 28B-19 Ginger, Ground, Cracked (Spice) 归类；整粒干姜用 28A-19，姜提取物/精油/香精 28C-19；新鲜生姜当蔬菜卖另核 25J-24 Ginger Root (Root & Tuber Vegetable)；第 4/5 位按实物包装与工艺自选，首票须 PCB Option 4 Verify",
+    "product_en": "Ginger, Ground, Cracked (Spice)",
+    "product_zh": "姜（粉碎/破碎）"
   }
 }

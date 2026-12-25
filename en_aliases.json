@@ -40,5 +40,33 @@
     "note": "整粒孜然籽对应官方 28A-16 Cumin, Whole (Spice)；粉碎/孜然粉 28B-16；提取物/香精 28C-16；44 行业通用 14/17 表已核实，4/5 位按实物包装工艺选，首票 Option 4 Verify",
     "product_en": "Cumin, Whole (Spice)",
     "product_zh": "枯茗/孜然（整粒）"
+  },
+  "ginger root powder": {
+    "industry": "28",
+    "class_product": "B-19",
+    "note": "姜粉（Ginger Powder / Ground Ginger）对应官方条目 28B-19 Ginger, Ground, Cracked (Spice)（姜，粉碎/破碎）；整粒干姜用 28A-19 Ginger, Whole (Spice)（另有 Geung 中式姜根 28A-19、Shoga 日式姜根 28A-19）；姜提取物/香精 28C-19；新鲜生姜根茎作蔬菜另核 25J-24 Ginger Root (Root & Tuber Vegetable)，姜黄不是姜（50 行业）。28 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋 / H 硬塑瓶罐 / C 玻璃 / E 金属 / F 纸袋 / D 层压复合），第 5 位按工艺（干混分装常温非商业无菌 T；干燥口径 H），首票须官方 Option 4 Verify",
+    "product_en": "Ginger, Ground, Cracked (Spice)",
+    "product_zh": "姜（粉碎/破碎）"
+  },
+  "ginger powder": {
+    "industry": "28",
+    "class_product": "B-19",
+    "note": "姜粉（Ginger Powder / Ground Ginger）对应官方条目 28B-19 Ginger, Ground, Cracked (Spice)（姜，粉碎/破碎）；整粒干姜用 28A-19 Ginger, Whole (Spice)（另有 Geung 中式姜根 28A-19、Shoga 日式姜根 28A-19）；姜提取物/香精 28C-19；新鲜生姜根茎作蔬菜另核 25J-24 Ginger Root (Root & Tuber Vegetable)，姜黄不是姜（50 行业）。28 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋 / H 硬塑瓶罐 / C 玻璃 / E 金属 / F 纸袋 / D 层压复合），第 5 位按工艺（干混分装常温非商业无菌 T；干燥口径 H），首票须官方 Option 4 Verify",
+    "product_en": "Ginger, Ground, Cracked (Spice)",
+    "product_zh": "姜（粉碎/破碎）"
+  },
+  "ground ginger": {
+    "industry": "28",
+    "class_product": "B-19",
+    "note": "姜粉（Ginger Powder / Ground Ginger）对应官方条目 28B-19 Ginger, Ground, Cracked (Spice)（姜，粉碎/破碎）；整粒干姜用 28A-19 Ginger, Whole (Spice)（另有 Geung 中式姜根 28A-19、Shoga 日式姜根 28A-19）；姜提取物/香精 28C-19；新鲜生姜根茎作蔬菜另核 25J-24 Ginger Root (Root & Tuber Vegetable)，姜黄不是姜（50 行业）。28 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋 / H 硬塑瓶罐 / C 玻璃 / E 金属 / F 纸袋 / D 层压复合），第 5 位按工艺（干混分装常温非商业无菌 T；干燥口径 H），首票须官方 Option 4 Verify",
+    "product_en": "Ginger, Ground, Cracked (Spice)",
+    "product_zh": "姜（粉碎/破碎）"
+  },
+  "dried ginger": {
+    "industry": "28",
+    "class_product": "B-19",
+    "note": "姜粉（Ginger Powder / Ground Ginger）对应官方条目 28B-19 Ginger, Ground, Cracked (Spice)（姜，粉碎/破碎）；整粒干姜用 28A-19 Ginger, Whole (Spice)（另有 Geung 中式姜根 28A-19、Shoga 日式姜根 28A-19）；姜提取物/香精 28C-19；新鲜生姜根茎作蔬菜另核 25J-24 Ginger Root (Root & Tuber Vegetable)，姜黄不是姜（50 行业）。28 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋 / H 硬塑瓶罐 / C 玻璃 / E 金属 / F 纸袋 / D 层压复合），第 5 位按工艺（干混分装常温非商业无菌 T；干燥口径 H），首票须官方 Option 4 Verify",
+    "product_en": "Ginger, Ground, Cracked (Spice)",
+    "product_zh": "姜（粉碎/破碎）"
   }
 }
