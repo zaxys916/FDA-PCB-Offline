@@ -81,9 +81,10 @@ python skill/scripts/fda.py add-case 33MHI06 --desc "品名" --note "依据"
 
 1. **中文通名精确层**（`zh_aliases.json`）：如「火鸡面 → 04C-07」「螺蛳粉 → 04C-07」「米线 → 04Y-02」，命中标 `source=zh_alias`；仅给三段码，第 4/5 位仍按实物选。
 2. **官方英文别名层**：官方全表中的同义品名（如 `Tai Tan Tsoi`、`Ba Mee Noodle`）命中标 `source=official_alias`。
-3. **案例层**：基于 `cases.json` 的词面（英文词 + 中文二元组 IDF）召回，向量相似度仅作兜底且需词面重合（避免「火鸡面」误召「拌面酱」）；案例表需自行维护。
+3. **案例层（置顶）**：基于 `cases.json` 的词面（英文词 + 中文二元组 IDF + 中文整段短语命中如 泡椒/甜辣酱/方便面/速溶咖啡）召回，向量相似度仅作兜底且需词面重合（避免「火鸡面」误召「拌面酱」）；命中后直接注入 `results[0]`，标 `source=case`，完整 7 位参考码时 `subclass_pic_state=verified_case`、仅三段参考码时为 `case_ref`。案例表需自行维护。
 4. **向量 + 全文融合**：384 维多语言向量（paraphrase-multilingual-MiniLM-L12-v2）+ `product_en` FTS + `zh_tokens` 中文二元组 FTS + LIKE，RRF 融合排序。
-5. **历史废码拦截**：17 个行业中的 `H/I/J/K/L/N` 类组合经官方验证为停用码，结果标 `deprecated_17`（网页红标、本地预检 fail），不删除原始数据。
+5. **食品品名默认降权**：未显式指定 `industry` 时，对 `55` 药品辅料/器械容器、`70` 动物饲料、`02` 谷物研磨淀粉按系数降分（0.20 / 0.20 / 0.35），避免食品查询被辅料、饲料、研磨原料挤占；显式传 `industry`（如 `industry=02`）或查询中文别名/案例时不受影响。
+6. **历史废码拦截**：17 个行业中的 `H/I/J/K/L/N` 类组合经官方验证为停用码，结果标 `deprecated_17`（网页红标、本地预检 fail），不删除原始数据。
 
 热查询约 40–90ms；含模型冷启动的首次查询约 1–3 秒。
 

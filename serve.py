@@ -128,13 +128,14 @@ async function doQuery(){
   const d=await call('/query?q='+encodeURIComponent(q));
   let h='<div class="muted">'+d.ms+' ms · '+d.count+' 条 · 官方 Verify 仍必需</div>';
   if(d.cases.length) h+='<div class="box"><b>已核实案例</b> '+esc(d.cases[0].code)+' — '+esc(d.cases[0].desc)+'<br>'+esc(d.cases[0].note.slice(0,300))+'</div>';
-  const an=(d.results.find(r=>r.note)||{}).note;
+  const an=(d.results.find(r=>r.source==='zh_alias'&&r.note)||{}).note;
   if(an) h+='<div class="box"><b>中文别名依据</b> '+esc(an)+'</div>';
   h+='<table><tr><th>推导</th><th>Class-Product</th><th>英文品名</th><th>中文</th><th>行业</th><th>细分位</th></tr>';
   for(const r of d.results){
-    const st = r.subclass_pic_state==='deprecated_17'
-      ? '<b style="color:#c00">deprecated_17（勿用）</b>'
-      : esc(r.subclass_pic_state)+(r.source?' <span class="muted">['+esc(r.source)+']</span>':'');
+    let st;
+    if(r.subclass_pic_state==='deprecated_17') st='<b style="color:#c00">deprecated_17（勿用）</b>';
+    else if(r.subclass_pic_state==='verified_case') st='<b style="color:#0a7a3a">verified 案例</b>'+(r.source?' <span class="muted">['+esc(r.source)+']</span>':'');
+    else st=esc(r.subclass_pic_state)+(r.source?' <span class="muted">['+esc(r.source)+']</span>':'');
     h+='<tr><td><code>'+esc(r.derived)+'</code></td><td>'+esc(r.class_product)+'</td><td>'+esc(r.product_en)+'</td><td>'+esc(r.product_zh)+'</td><td>'+esc(r.industry)+' '+esc(r.industry_name.slice(0,18))+'</td><td>'+st+'</td></tr>';
   }
   out.innerHTML=h+'</table>';

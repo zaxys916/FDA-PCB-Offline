@@ -16,6 +16,9 @@ SPECIAL_RULES = {
     "45": "45 行业 Option 2 无 PIC 下拉（PIC 不适用），Subclass 标签与通用表不同（Flex Plastic - G 等）",
     "54": "54 行业 Subclass/PIC 为药品/膳食补充剂专用清单（如 Animal Food... - L/M/N/R、Active Pharm Ingred - S 等），与通用表完全不同",
 }
+# 食品品名默认降权：非食品成品行业（55 药品辅料/器械容器、70 动物饲料、02 谷物研磨淀粉）
+# 未显式指定 industry 时生效，避免食品查询被辅料/饲料/研磨原料条目挤占前列；案例与中文别名不受影响。
+FOOD_DEMOTE = {"55": 0.20, "70": 0.20, "02": 0.35}
 PCB_URL = "https://www.accessdata.fda.gov/scripts/ora/pcb/index.cfm?action=main.pcb"
 
 SUBCLASS = {
@@ -133,6 +136,7 @@ def load_cases_lex():
         docs.append({
             "code": c["code"].upper(), "desc": c["desc"], "note": c["note"],
             "en": en, "zh": zh,
+            "zh_segs": set(re.findall(r"[\u4e00-\u9fff]{2,}", text)),
             "compact": re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", text.lower()),
         })
         for t in en:
@@ -148,6 +152,7 @@ def case_lexical_hits(query, topn=2):
     q_en = set(re.findall(r"[a-z]{3,}", (query or "").lower()))
     q_zh = set(zh_bigrams(query).split())
     q_compact = re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", (query or "").lower())
+    q_zh_phrase = (query or "").strip() if re.fullmatch(r"[\u4e00-\u9fff]{2,}", (query or "").strip()) else ""
     scored = []
     for d in load_cases_lex():
         en_hit = [t for t in q_en if t in d["en"]]
@@ -160,15 +165,20 @@ def case_lexical_hits(query, topn=2):
             s += 20
         if len(q_compact) >= 8 and q_compact in d["compact"]:
             s += 6
+        # 中文短语整段命中（如 泡椒 / 甜辣酱 / 方便面 / 速溶咖啡）：按整词段匹配，避免「芝麻」误配「芝麻油」
+        zh_seg_hit = bool(q_zh_phrase) and q_zh_phrase in d["zh_segs"]
+        if zh_seg_hit:
+            s += 6.0 + 0.2 * min(len(q_zh_phrase), 8)
         en_cov = len(en_hit) / max(len(q_en), 1)
         zh_cov = len(zh_hit) / max(len(q_zh), 1)
-        strong = (code_hit or
+        strong = (code_hit or zh_seg_hit or
                   (en_cov >= 0.6 and len(en_hit) >= 2) or
                   (zh_cov >= 0.5 and len(zh_hit) >= 2) or
                   (en_cov >= 0.5 and zh_cov >= 0.4))
         if strong and s >= 3.0:
             scored.append((s, d))
-    scored.sort(key=lambda x: -x[0])
+    # 得分相同优先较短的匹配文本（例：「速溶咖啡」优先 31AHS03 而非「脱咖啡因速溶咖啡」）
+    scored.sort(key=lambda x: (-x[0], len(x[1]["desc"])))
     return [{"code": d["code"], "desc": d["desc"], "note": d["note"]} for _, d in scored[:topn]]
 
 def load_official_alias_index():
@@ -346,26 +356,17 @@ def search(query, industry=None, topk=8, explain=False):
         }
         scores[rid] = 10.0 - j * 0.2
 
-    # 每个三段码只保留得分最高的一条（官方别名精确命中优先），并去除标点差异造成的重名
-    dedup, seen_cp, seen_name = [], set(), set()
-    for i in sorted(scores, key=lambda x: -scores[x]):
-        r = by_id[i]
-        cp_key = (r["industry"], r["class_product"])
-        name_key = re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", (r["product_en"] or "").lower())
-        if cp_key in seen_cp or name_key in seen_name:
-            continue
-        seen_cp.add(cp_key)
-        seen_name.add(name_key)
-        dedup.append(r)
-        if len(dedup) >= topk:
-            break
-    ranked = dedup
-    dt = time.perf_counter() - t0
+    # 食品品名默认降权非食品成品行业（55 药品辅料 / 70 动物饲料 / 02 谷物研磨淀粉）；
+    # 显式指定 industry 时不降权，避免影响定向查询。案例与中文别名在下一步注入，不参与降权。
+    if not industry:
+        for rid, sc in list(scores.items()):
+            ind_r = by_id[rid]["industry"]
+            if ind_r in FOOD_DEMOTE:
+                scores[rid] = sc * FOOD_DEMOTE[ind_r]
 
-    doc_hits = docs.search(qvec).limit(2).to_list() if explain else []
-    # 案例：词面/IDF 优先召回，向量相似度兜底，两者按 code 去重
+    # 6) 案例：词面/IDF 优先召回，向量相似度兜底，两者按 code 去重；命中后注入第 1 条
     case_hits = case_lexical_hits(query, topn=2)
-    seen_codes = {c["code"] for c in case_hits}
+    seen_codes = {c["code"].upper() for c in case_hits}
     try:
         vec_cases = _db.open_table("cases").search(qvec).limit(2).to_list()
         if vec_cases:
@@ -382,7 +383,48 @@ def search(query, industry=None, topk=8, explain=False):
                         seen_codes.add(c["code"].upper())
     except Exception:
         pass
-    return ranked, dt, scores, doc_hits, case_hits[:2]
+    case_hits = case_hits[:2]
+    for j, c in enumerate(case_hits):
+        code_c = str(c.get("code") or "").strip().upper()
+        mc = re.match(r"^(\d{2})([A-Z])", code_c)
+        mp = re.search(r"(\d{2})$", code_c)
+        if not mc or not mp:
+            continue
+        ind_c, cls_c, prod_c = mc.group(1), mc.group(2), mp.group(1)
+        if industry and ind_c != industry:
+            continue
+        cp_c = f"{cls_c}-{prod_c}"
+        desc_c = str(c.get("desc") or "")
+        # 展示用：取案例自顾名本身（英文段 / 首段中文），不取 meta 中同组合的任意别名行
+        en_c = re.split(r"[\u4e00-\u9fff]", desc_c)[0].strip(" （(") or desc_c
+        mz = re.search(r"[\u4e00-\u9fff][^（(；;]*", desc_c)
+        zh_c = mz.group(0).strip() if mz else ""
+        rid = -5000 - j
+        by_id[rid] = {
+            "id": rid, "industry": ind_c, "industry_name": m["names"].get(ind_c, ind_c),
+            "class_product": cp_c, "product_en": en_c, "product_zh": zh_c,
+            "_case": c,
+        }
+        scores[rid] = 50.0 - j * 0.5
+
+    # 每个三段码只保留得分最高的一条（案例与官方别名精确命中优先），并去除标点差异造成的重名
+    dedup, seen_cp, seen_name = [], set(), set()
+    for i in sorted(scores, key=lambda x: -scores[x]):
+        r = by_id[i]
+        cp_key = (r["industry"], r["class_product"])
+        name_key = re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", (r["product_en"] or "").lower())
+        if cp_key in seen_cp or name_key in seen_name:
+            continue
+        seen_cp.add(cp_key)
+        seen_name.add(name_key)
+        dedup.append(r)
+        if len(dedup) >= topk:
+            break
+    ranked = dedup
+    dt = time.perf_counter() - t0
+
+    doc_hits = docs.search(qvec).limit(2).to_list() if explain else []
+    return ranked, dt, scores, doc_hits, case_hits
 
 def show(ranked, dt, scores, doc_hits=None, query="", case_hits=None):
     print(f"query: {query}  |  {dt*1000:.1f} ms")
@@ -421,6 +463,23 @@ def result_dict(rank, r, scores):
         "product_en": r["product_en"], "product_zh": r["product_zh"],
         "derived": derived, "subclass_pic_state": state,
     }
+    if r.get("_case"):
+        c = r["_case"]
+        code_c = str(c.get("code") or "").strip().upper()
+        res["source"] = "case"
+        res["case_code"] = code_c
+        res["case_desc"] = c.get("desc", "")
+        res["case_note"] = c.get("note", "")
+        if re.fullmatch(r"\d{2}[A-Z0-9-]{3}\d{2}", code_c):
+            # 完整 7 位码（含 53 形态码如 53GK-05）：已验证案例，直接作为推导码置顶
+            res["derived"] = code_c
+            res["subclass_pic_state"] = "verified_case"
+        else:
+            res["subclass_pic_state"] = "case_ref"
+        if ind == "17" and cls in "HIJKLN":
+            res["subclass_pic_state"] = "deprecated_17"
+            res["warning"] = "17 行业现行 PCB 无此 Class（官方 GET /product/ 与 /productcode/ 实测无效），本地为历史表条目，勿用"
+        return res
     if r["id"] < -99:
         res["source"] = "zh_alias"
         if r.get("_alias_note"):
