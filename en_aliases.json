@@ -691,5 +691,159 @@
     "note": "罗非鱼饼/鱼球（Tilapia Cakes, Balls）按官方条目 16C-58 Tilapia, Cakes, Balls, Etc.（16 行业 C 类 Fish, Cakes, Balls, etc）归类；整鱼/鱼片 16A-58、裹粉 16B-58。第 4/5 位按包装与工艺在官方 Option 2/PCB 选定，首票须官方 Option 4 Verify",
     "product_en": "Tilapia, Cakes, Balls, Etc.",
     "product_zh": "罗非鱼（鱼饼/鱼球等）"
+  },
+  "flaxseed oil 66% ala": {
+    "industry": "26",
+    "class_product": "C-10",
+    "note": "亚麻籽油（Flaxseed Oil / Linseed Oil，标 66% ALA 即 α-亚麻酸含量规格）按官方条目 26C-10 Flaxseed/Linseed Oil, Refined, Single Ingredient（精炼亚麻籽油，单一成分）归类，行业 26 植物油（Vegetable Oils）。ALA 百分比属质量规格/天然脂肪酸组成，不改变产品身份；同行业区分：毛油/未精炼 26A-11 Flaxseed/Linseed Oil, Crude；油料籽 26B-10；与其他油调配 26D（Refined Blend Veg Oil）；食用亚麻籽 23K-10 Flax Seed (Edible Seed)；亚麻籽粉/籽酱 23R-20；动物饲料用 70F-01；亚麻籽粕 linseed meal 71L-05。若实为膳食补充剂omega-3原料（胶囊灌装用、按Omega-3宣称销售）：官方 54H 类无亚麻籽油专条，按 54H-05 Omega-3 (Fats and Lipid Substances) 或 54H-99 N.E.C.，但 54 行业 Subclass/PIC 为专用清单（不套通用表），须官方 Option 2 实选。26 行业通用 14/17 表已核实：第 4 位按包装（散装钢桶/IBC → E 金属；塑料桶/壶 → G/H；玻璃瓶 → C；复合袋/纸箱内衬 → D/F），第 5 位按工艺（精炼脱臭热处理 → N；常温灌装非商业无菌 → T；以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Flaxseed/Linseed Oil, Refined, Single Ingredient",
+    "product_zh": "精炼亚麻籽油（单一成分）"
+  },
+  "flaxseed oil 66 % ala": {
+    "industry": "26",
+    "class_product": "C-10",
+    "note": "亚麻籽油（Flaxseed Oil / Linseed Oil，标 66% ALA 即 α-亚麻酸含量规格）按官方条目 26C-10 Flaxseed/Linseed Oil, Refined, Single Ingredient（精炼亚麻籽油，单一成分）归类，行业 26 植物油（Vegetable Oils）。ALA 百分比属质量规格/天然脂肪酸组成，不改变产品身份；同行业区分：毛油/未精炼 26A-11 Flaxseed/Linseed Oil, Crude；油料籽 26B-10；与其他油调配 26D（Refined Blend Veg Oil）；食用亚麻籽 23K-10 Flax Seed (Edible Seed)；亚麻籽粉/籽酱 23R-20；动物饲料用 70F-01；亚麻籽粕 linseed meal 71L-05。若实为膳食补充剂omega-3原料（胶囊灌装用、按Omega-3宣称销售）：官方 54H 类无亚麻籽油专条，按 54H-05 Omega-3 (Fats and Lipid Substances) 或 54H-99 N.E.C.，但 54 行业 Subclass/PIC 为专用清单（不套通用表），须官方 Option 2 实选。26 行业通用 14/17 表已核实：第 4 位按包装（散装钢桶/IBC → E 金属；塑料桶/壶 → G/H；玻璃瓶 → C；复合袋/纸箱内衬 → D/F），第 5 位按工艺（精炼脱臭热处理 → N；常温灌装非商业无菌 → T；以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Flaxseed/Linseed Oil, Refined, Single Ingredient",
+    "product_zh": "精炼亚麻籽油（单一成分）"
+  },
+  "flaxseed oil high ala": {
+    "industry": "26",
+    "class_product": "C-10",
+    "note": "亚麻籽油（Flaxseed Oil / Linseed Oil，标 66% ALA 即 α-亚麻酸含量规格）按官方条目 26C-10 Flaxseed/Linseed Oil, Refined, Single Ingredient（精炼亚麻籽油，单一成分）归类，行业 26 植物油（Vegetable Oils）。ALA 百分比属质量规格/天然脂肪酸组成，不改变产品身份；同行业区分：毛油/未精炼 26A-11 Flaxseed/Linseed Oil, Crude；油料籽 26B-10；与其他油调配 26D（Refined Blend Veg Oil）；食用亚麻籽 23K-10 Flax Seed (Edible Seed)；亚麻籽粉/籽酱 23R-20；动物饲料用 70F-01；亚麻籽粕 linseed meal 71L-05。若实为膳食补充剂omega-3原料（胶囊灌装用、按Omega-3宣称销售）：官方 54H 类无亚麻籽油专条，按 54H-05 Omega-3 (Fats and Lipid Substances) 或 54H-99 N.E.C.，但 54 行业 Subclass/PIC 为专用清单（不套通用表），须官方 Option 2 实选。26 行业通用 14/17 表已核实：第 4 位按包装（散装钢桶/IBC → E 金属；塑料桶/壶 → G/H；玻璃瓶 → C；复合袋/纸箱内衬 → D/F），第 5 位按工艺（精炼脱臭热处理 → N；常温灌装非商业无菌 → T；以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Flaxseed/Linseed Oil, Refined, Single Ingredient",
+    "product_zh": "精炼亚麻籽油（单一成分）"
+  },
+  "high ala flaxseed oil": {
+    "industry": "26",
+    "class_product": "C-10",
+    "note": "亚麻籽油（Flaxseed Oil / Linseed Oil，标 66% ALA 即 α-亚麻酸含量规格）按官方条目 26C-10 Flaxseed/Linseed Oil, Refined, Single Ingredient（精炼亚麻籽油，单一成分）归类，行业 26 植物油（Vegetable Oils）。ALA 百分比属质量规格/天然脂肪酸组成，不改变产品身份；同行业区分：毛油/未精炼 26A-11 Flaxseed/Linseed Oil, Crude；油料籽 26B-10；与其他油调配 26D（Refined Blend Veg Oil）；食用亚麻籽 23K-10 Flax Seed (Edible Seed)；亚麻籽粉/籽酱 23R-20；动物饲料用 70F-01；亚麻籽粕 linseed meal 71L-05。若实为膳食补充剂omega-3原料（胶囊灌装用、按Omega-3宣称销售）：官方 54H 类无亚麻籽油专条，按 54H-05 Omega-3 (Fats and Lipid Substances) 或 54H-99 N.E.C.，但 54 行业 Subclass/PIC 为专用清单（不套通用表），须官方 Option 2 实选。26 行业通用 14/17 表已核实：第 4 位按包装（散装钢桶/IBC → E 金属；塑料桶/壶 → G/H；玻璃瓶 → C；复合袋/纸箱内衬 → D/F），第 5 位按工艺（精炼脱臭热处理 → N；常温灌装非商业无菌 → T；以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Flaxseed/Linseed Oil, Refined, Single Ingredient",
+    "product_zh": "精炼亚麻籽油（单一成分）"
+  },
+  "high-ala flaxseed oil": {
+    "industry": "26",
+    "class_product": "C-10",
+    "note": "亚麻籽油（Flaxseed Oil / Linseed Oil，标 66% ALA 即 α-亚麻酸含量规格）按官方条目 26C-10 Flaxseed/Linseed Oil, Refined, Single Ingredient（精炼亚麻籽油，单一成分）归类，行业 26 植物油（Vegetable Oils）。ALA 百分比属质量规格/天然脂肪酸组成，不改变产品身份；同行业区分：毛油/未精炼 26A-11 Flaxseed/Linseed Oil, Crude；油料籽 26B-10；与其他油调配 26D（Refined Blend Veg Oil）；食用亚麻籽 23K-10 Flax Seed (Edible Seed)；亚麻籽粉/籽酱 23R-20；动物饲料用 70F-01；亚麻籽粕 linseed meal 71L-05。若实为膳食补充剂omega-3原料（胶囊灌装用、按Omega-3宣称销售）：官方 54H 类无亚麻籽油专条，按 54H-05 Omega-3 (Fats and Lipid Substances) 或 54H-99 N.E.C.，但 54 行业 Subclass/PIC 为专用清单（不套通用表），须官方 Option 2 实选。26 行业通用 14/17 表已核实：第 4 位按包装（散装钢桶/IBC → E 金属；塑料桶/壶 → G/H；玻璃瓶 → C；复合袋/纸箱内衬 → D/F），第 5 位按工艺（精炼脱臭热处理 → N；常温灌装非商业无菌 → T；以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Flaxseed/Linseed Oil, Refined, Single Ingredient",
+    "product_zh": "精炼亚麻籽油（单一成分）"
+  },
+  "flaxseed oil": {
+    "industry": "26",
+    "class_product": "C-10",
+    "note": "亚麻籽油（Flaxseed Oil / Linseed Oil，标 66% ALA 即 α-亚麻酸含量规格）按官方条目 26C-10 Flaxseed/Linseed Oil, Refined, Single Ingredient（精炼亚麻籽油，单一成分）归类，行业 26 植物油（Vegetable Oils）。ALA 百分比属质量规格/天然脂肪酸组成，不改变产品身份；同行业区分：毛油/未精炼 26A-11 Flaxseed/Linseed Oil, Crude；油料籽 26B-10；与其他油调配 26D（Refined Blend Veg Oil）；食用亚麻籽 23K-10 Flax Seed (Edible Seed)；亚麻籽粉/籽酱 23R-20；动物饲料用 70F-01；亚麻籽粕 linseed meal 71L-05。若实为膳食补充剂omega-3原料（胶囊灌装用、按Omega-3宣称销售）：官方 54H 类无亚麻籽油专条，按 54H-05 Omega-3 (Fats and Lipid Substances) 或 54H-99 N.E.C.，但 54 行业 Subclass/PIC 为专用清单（不套通用表），须官方 Option 2 实选。26 行业通用 14/17 表已核实：第 4 位按包装（散装钢桶/IBC → E 金属；塑料桶/壶 → G/H；玻璃瓶 → C；复合袋/纸箱内衬 → D/F），第 5 位按工艺（精炼脱臭热处理 → N；常温灌装非商业无菌 → T；以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Flaxseed/Linseed Oil, Refined, Single Ingredient",
+    "product_zh": "精炼亚麻籽油（单一成分）"
+  },
+  "flax seed oil": {
+    "industry": "26",
+    "class_product": "C-10",
+    "note": "亚麻籽油（Flaxseed Oil / Linseed Oil，标 66% ALA 即 α-亚麻酸含量规格）按官方条目 26C-10 Flaxseed/Linseed Oil, Refined, Single Ingredient（精炼亚麻籽油，单一成分）归类，行业 26 植物油（Vegetable Oils）。ALA 百分比属质量规格/天然脂肪酸组成，不改变产品身份；同行业区分：毛油/未精炼 26A-11 Flaxseed/Linseed Oil, Crude；油料籽 26B-10；与其他油调配 26D（Refined Blend Veg Oil）；食用亚麻籽 23K-10 Flax Seed (Edible Seed)；亚麻籽粉/籽酱 23R-20；动物饲料用 70F-01；亚麻籽粕 linseed meal 71L-05。若实为膳食补充剂omega-3原料（胶囊灌装用、按Omega-3宣称销售）：官方 54H 类无亚麻籽油专条，按 54H-05 Omega-3 (Fats and Lipid Substances) 或 54H-99 N.E.C.，但 54 行业 Subclass/PIC 为专用清单（不套通用表），须官方 Option 2 实选。26 行业通用 14/17 表已核实：第 4 位按包装（散装钢桶/IBC → E 金属；塑料桶/壶 → G/H；玻璃瓶 → C；复合袋/纸箱内衬 → D/F），第 5 位按工艺（精炼脱臭热处理 → N；常温灌装非商业无菌 → T；以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Flaxseed/Linseed Oil, Refined, Single Ingredient",
+    "product_zh": "精炼亚麻籽油（单一成分）"
+  },
+  "linseed oil": {
+    "industry": "26",
+    "class_product": "C-10",
+    "note": "亚麻籽油（Flaxseed Oil / Linseed Oil，标 66% ALA 即 α-亚麻酸含量规格）按官方条目 26C-10 Flaxseed/Linseed Oil, Refined, Single Ingredient（精炼亚麻籽油，单一成分）归类，行业 26 植物油（Vegetable Oils）。ALA 百分比属质量规格/天然脂肪酸组成，不改变产品身份；同行业区分：毛油/未精炼 26A-11 Flaxseed/Linseed Oil, Crude；油料籽 26B-10；与其他油调配 26D（Refined Blend Veg Oil）；食用亚麻籽 23K-10 Flax Seed (Edible Seed)；亚麻籽粉/籽酱 23R-20；动物饲料用 70F-01；亚麻籽粕 linseed meal 71L-05。若实为膳食补充剂omega-3原料（胶囊灌装用、按Omega-3宣称销售）：官方 54H 类无亚麻籽油专条，按 54H-05 Omega-3 (Fats and Lipid Substances) 或 54H-99 N.E.C.，但 54 行业 Subclass/PIC 为专用清单（不套通用表），须官方 Option 2 实选。26 行业通用 14/17 表已核实：第 4 位按包装（散装钢桶/IBC → E 金属；塑料桶/壶 → G/H；玻璃瓶 → C；复合袋/纸箱内衬 → D/F），第 5 位按工艺（精炼脱臭热处理 → N；常温灌装非商业无菌 → T；以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Flaxseed/Linseed Oil, Refined, Single Ingredient",
+    "product_zh": "精炼亚麻籽油（单一成分）"
+  },
+  "refined flaxseed oil": {
+    "industry": "26",
+    "class_product": "C-10",
+    "note": "亚麻籽油（Flaxseed Oil / Linseed Oil，标 66% ALA 即 α-亚麻酸含量规格）按官方条目 26C-10 Flaxseed/Linseed Oil, Refined, Single Ingredient（精炼亚麻籽油，单一成分）归类，行业 26 植物油（Vegetable Oils）。ALA 百分比属质量规格/天然脂肪酸组成，不改变产品身份；同行业区分：毛油/未精炼 26A-11 Flaxseed/Linseed Oil, Crude；油料籽 26B-10；与其他油调配 26D（Refined Blend Veg Oil）；食用亚麻籽 23K-10 Flax Seed (Edible Seed)；亚麻籽粉/籽酱 23R-20；动物饲料用 70F-01；亚麻籽粕 linseed meal 71L-05。若实为膳食补充剂omega-3原料（胶囊灌装用、按Omega-3宣称销售）：官方 54H 类无亚麻籽油专条，按 54H-05 Omega-3 (Fats and Lipid Substances) 或 54H-99 N.E.C.，但 54 行业 Subclass/PIC 为专用清单（不套通用表），须官方 Option 2 实选。26 行业通用 14/17 表已核实：第 4 位按包装（散装钢桶/IBC → E 金属；塑料桶/壶 → G/H；玻璃瓶 → C；复合袋/纸箱内衬 → D/F），第 5 位按工艺（精炼脱臭热处理 → N；常温灌装非商业无菌 → T；以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Flaxseed/Linseed Oil, Refined, Single Ingredient",
+    "product_zh": "精炼亚麻籽油（单一成分）"
+  },
+  "refined linseed oil": {
+    "industry": "26",
+    "class_product": "C-10",
+    "note": "亚麻籽油（Flaxseed Oil / Linseed Oil，标 66% ALA 即 α-亚麻酸含量规格）按官方条目 26C-10 Flaxseed/Linseed Oil, Refined, Single Ingredient（精炼亚麻籽油，单一成分）归类，行业 26 植物油（Vegetable Oils）。ALA 百分比属质量规格/天然脂肪酸组成，不改变产品身份；同行业区分：毛油/未精炼 26A-11 Flaxseed/Linseed Oil, Crude；油料籽 26B-10；与其他油调配 26D（Refined Blend Veg Oil）；食用亚麻籽 23K-10 Flax Seed (Edible Seed)；亚麻籽粉/籽酱 23R-20；动物饲料用 70F-01；亚麻籽粕 linseed meal 71L-05。若实为膳食补充剂omega-3原料（胶囊灌装用、按Omega-3宣称销售）：官方 54H 类无亚麻籽油专条，按 54H-05 Omega-3 (Fats and Lipid Substances) 或 54H-99 N.E.C.，但 54 行业 Subclass/PIC 为专用清单（不套通用表），须官方 Option 2 实选。26 行业通用 14/17 表已核实：第 4 位按包装（散装钢桶/IBC → E 金属；塑料桶/壶 → G/H；玻璃瓶 → C；复合袋/纸箱内衬 → D/F），第 5 位按工艺（精炼脱臭热处理 → N；常温灌装非商业无菌 → T；以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Flaxseed/Linseed Oil, Refined, Single Ingredient",
+    "product_zh": "精炼亚麻籽油（单一成分）"
+  },
+  "flaxseed oil refined": {
+    "industry": "26",
+    "class_product": "C-10",
+    "note": "亚麻籽油（Flaxseed Oil / Linseed Oil，标 66% ALA 即 α-亚麻酸含量规格）按官方条目 26C-10 Flaxseed/Linseed Oil, Refined, Single Ingredient（精炼亚麻籽油，单一成分）归类，行业 26 植物油（Vegetable Oils）。ALA 百分比属质量规格/天然脂肪酸组成，不改变产品身份；同行业区分：毛油/未精炼 26A-11 Flaxseed/Linseed Oil, Crude；油料籽 26B-10；与其他油调配 26D（Refined Blend Veg Oil）；食用亚麻籽 23K-10 Flax Seed (Edible Seed)；亚麻籽粉/籽酱 23R-20；动物饲料用 70F-01；亚麻籽粕 linseed meal 71L-05。若实为膳食补充剂omega-3原料（胶囊灌装用、按Omega-3宣称销售）：官方 54H 类无亚麻籽油专条，按 54H-05 Omega-3 (Fats and Lipid Substances) 或 54H-99 N.E.C.，但 54 行业 Subclass/PIC 为专用清单（不套通用表），须官方 Option 2 实选。26 行业通用 14/17 表已核实：第 4 位按包装（散装钢桶/IBC → E 金属；塑料桶/壶 → G/H；玻璃瓶 → C；复合袋/纸箱内衬 → D/F），第 5 位按工艺（精炼脱臭热处理 → N；常温灌装非商业无菌 → T；以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Flaxseed/Linseed Oil, Refined, Single Ingredient",
+    "product_zh": "精炼亚麻籽油（单一成分）"
+  },
+  "crude flaxseed oil": {
+    "industry": "26",
+    "class_product": "A-11",
+    "note": "亚麻籽毛油（Crude Flaxseed/Linseed Oil，未精炼、脱胶/脱酸前）按官方条目 26A-11 Flaxseed/Linseed Oil, Crude（26 行业 A 类 Crude Veg Oil）归类；精炼单一成分用 26C-10；油料籽 26B-10。26 行业通用 14/17 表已核实，第 4 位按包装（钢桶 E、塑料桶 G/H、玻璃 C 等），第 5 位按工艺（未精炼常温 → T/B 视包装与储运；以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Flaxseed/Linseed Oil, Crude",
+    "product_zh": "亚麻籽油（毛油）"
+  },
+  "crude linseed oil": {
+    "industry": "26",
+    "class_product": "A-11",
+    "note": "亚麻籽毛油（Crude Flaxseed/Linseed Oil，未精炼、脱胶/脱酸前）按官方条目 26A-11 Flaxseed/Linseed Oil, Crude（26 行业 A 类 Crude Veg Oil）归类；精炼单一成分用 26C-10；油料籽 26B-10。26 行业通用 14/17 表已核实，第 4 位按包装（钢桶 E、塑料桶 G/H、玻璃 C 等），第 5 位按工艺（未精炼常温 → T/B 视包装与储运；以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Flaxseed/Linseed Oil, Crude",
+    "product_zh": "亚麻籽油（毛油）"
+  },
+  "flaxseed oil crude": {
+    "industry": "26",
+    "class_product": "A-11",
+    "note": "亚麻籽毛油（Crude Flaxseed/Linseed Oil，未精炼、脱胶/脱酸前）按官方条目 26A-11 Flaxseed/Linseed Oil, Crude（26 行业 A 类 Crude Veg Oil）归类；精炼单一成分用 26C-10；油料籽 26B-10。26 行业通用 14/17 表已核实，第 4 位按包装（钢桶 E、塑料桶 G/H、玻璃 C 等），第 5 位按工艺（未精炼常温 → T/B 视包装与储运；以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Flaxseed/Linseed Oil, Crude",
+    "product_zh": "亚麻籽油（毛油）"
+  },
+  "linseed oil crude": {
+    "industry": "26",
+    "class_product": "A-11",
+    "note": "亚麻籽毛油（Crude Flaxseed/Linseed Oil，未精炼、脱胶/脱酸前）按官方条目 26A-11 Flaxseed/Linseed Oil, Crude（26 行业 A 类 Crude Veg Oil）归类；精炼单一成分用 26C-10；油料籽 26B-10。26 行业通用 14/17 表已核实，第 4 位按包装（钢桶 E、塑料桶 G/H、玻璃 C 等），第 5 位按工艺（未精炼常温 → T/B 视包装与储运；以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Flaxseed/Linseed Oil, Crude",
+    "product_zh": "亚麻籽油（毛油）"
+  },
+  "flaxseed oil supplement": {
+    "industry": "54",
+    "class_product": "H-05",
+    "note": "以膳食补充剂原料（Omega-3/ALA 浓缩油、胶囊灌装用、按 Omega-3 宣称）身份申报的亚麻籽油：官方 54H 类无亚麻籽油专条，按 54H-05 Omega-3 (Fats and Lipid Substances) 归类（54 行业 脂肪脂质类），N.E.C. 兜底 54H-99。若为普通精炼食用亚麻籽油（非补充剂定位）→ 26C-10 Flaxseed/Linseed Oil, Refined, Single Ingredient（26 行业）。54 行业 Subclass/PIC 为专用清单，须官方 Option 2 实选，首票 Option 4 Verify",
+    "product_en": "Omega-3 (Fats and Lipid Substances)",
+    "product_zh": "欧米伽-3（脂肪与脂质类）"
+  },
+  "flaxseed oil omega-3": {
+    "industry": "54",
+    "class_product": "H-05",
+    "note": "以膳食补充剂原料（Omega-3/ALA 浓缩油、胶囊灌装用、按 Omega-3 宣称）身份申报的亚麻籽油：官方 54H 类无亚麻籽油专条，按 54H-05 Omega-3 (Fats and Lipid Substances) 归类（54 行业 脂肪脂质类），N.E.C. 兜底 54H-99。若为普通精炼食用亚麻籽油（非补充剂定位）→ 26C-10 Flaxseed/Linseed Oil, Refined, Single Ingredient（26 行业）。54 行业 Subclass/PIC 为专用清单，须官方 Option 2 实选，首票 Option 4 Verify",
+    "product_en": "Omega-3 (Fats and Lipid Substances)",
+    "product_zh": "欧米伽-3（脂肪与脂质类）"
+  },
+  "flaxseed oil omega 3": {
+    "industry": "54",
+    "class_product": "H-05",
+    "note": "以膳食补充剂原料（Omega-3/ALA 浓缩油、胶囊灌装用、按 Omega-3 宣称）身份申报的亚麻籽油：官方 54H 类无亚麻籽油专条，按 54H-05 Omega-3 (Fats and Lipid Substances) 归类（54 行业 脂肪脂质类），N.E.C. 兜底 54H-99。若为普通精炼食用亚麻籽油（非补充剂定位）→ 26C-10 Flaxseed/Linseed Oil, Refined, Single Ingredient（26 行业）。54 行业 Subclass/PIC 为专用清单，须官方 Option 2 实选，首票 Option 4 Verify",
+    "product_en": "Omega-3 (Fats and Lipid Substances)",
+    "product_zh": "欧米伽-3（脂肪与脂质类）"
+  },
+  "ala omega-3": {
+    "industry": "54",
+    "class_product": "H-05",
+    "note": "以膳食补充剂原料（Omega-3/ALA 浓缩油、胶囊灌装用、按 Omega-3 宣称）身份申报的亚麻籽油：官方 54H 类无亚麻籽油专条，按 54H-05 Omega-3 (Fats and Lipid Substances) 归类（54 行业 脂肪脂质类），N.E.C. 兜底 54H-99。若为普通精炼食用亚麻籽油（非补充剂定位）→ 26C-10 Flaxseed/Linseed Oil, Refined, Single Ingredient（26 行业）。54 行业 Subclass/PIC 为专用清单，须官方 Option 2 实选，首票 Option 4 Verify",
+    "product_en": "Omega-3 (Fats and Lipid Substances)",
+    "product_zh": "欧米伽-3（脂肪与脂质类）"
+  },
+  "ala omega 3": {
+    "industry": "54",
+    "class_product": "H-05",
+    "note": "以膳食补充剂原料（Omega-3/ALA 浓缩油、胶囊灌装用、按 Omega-3 宣称）身份申报的亚麻籽油：官方 54H 类无亚麻籽油专条，按 54H-05 Omega-3 (Fats and Lipid Substances) 归类（54 行业 脂肪脂质类），N.E.C. 兜底 54H-99。若为普通精炼食用亚麻籽油（非补充剂定位）→ 26C-10 Flaxseed/Linseed Oil, Refined, Single Ingredient（26 行业）。54 行业 Subclass/PIC 为专用清单，须官方 Option 2 实选，首票 Option 4 Verify",
+    "product_en": "Omega-3 (Fats and Lipid Substances)",
+    "product_zh": "欧米伽-3（脂肪与脂质类）"
+  },
+  "alpha-linolenic acid oil": {
+    "industry": "54",
+    "class_product": "H-05",
+    "note": "以膳食补充剂原料（Omega-3/ALA 浓缩油、胶囊灌装用、按 Omega-3 宣称）身份申报的亚麻籽油：官方 54H 类无亚麻籽油专条，按 54H-05 Omega-3 (Fats and Lipid Substances) 归类（54 行业 脂肪脂质类），N.E.C. 兜底 54H-99。若为普通精炼食用亚麻籽油（非补充剂定位）→ 26C-10 Flaxseed/Linseed Oil, Refined, Single Ingredient（26 行业）。54 行业 Subclass/PIC 为专用清单，须官方 Option 2 实选，首票 Option 4 Verify",
+    "product_en": "Omega-3 (Fats and Lipid Substances)",
+    "product_zh": "欧米伽-3（脂肪与脂质类）"
+  },
+  "alpha linolenic acid": {
+    "industry": "54",
+    "class_product": "H-05",
+    "note": "以膳食补充剂原料（Omega-3/ALA 浓缩油、胶囊灌装用、按 Omega-3 宣称）身份申报的亚麻籽油：官方 54H 类无亚麻籽油专条，按 54H-05 Omega-3 (Fats and Lipid Substances) 归类（54 行业 脂肪脂质类），N.E.C. 兜底 54H-99。若为普通精炼食用亚麻籽油（非补充剂定位）→ 26C-10 Flaxseed/Linseed Oil, Refined, Single Ingredient（26 行业）。54 行业 Subclass/PIC 为专用清单，须官方 Option 2 实选，首票 Option 4 Verify",
+    "product_en": "Omega-3 (Fats and Lipid Substances)",
+    "product_zh": "欧米伽-3（脂肪与脂质类）"
   }
 }
