@@ -189,66 +189,66 @@
   },
   "盐酸小檗碱": {
     "industry": "54",
-    "class_product": "F-99",
-    "note": "盐酸小檗碱（Berberine HCl / Berberine Hydrochloride，黄连素）是黄连、黄柏、北美黄连（Goldenseal）等植物中提取的生物碱单体，常作膳食补充剂原料（血糖/代谢类），按 54 行业 Herbal & Botanicals (not Teas) 兜底：54F-99 Herbals & Botanicals (not Teas), N.E.C.。官方全表 26,357 行无 berberine / goldenseal / hydrastis / coptis 专门条目；20A~F-21 Berberis Dumetorum / Barberry 是**小檗果实及其果酱果汁**（20 行业水果），不是小檗碱提取物，勿用；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类表，纯生物碱单体不属茶饮。若为已获批人用药品制剂，不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
-    "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
-    "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
+    "class_product": "Y-99",
+    "product_en": "Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C.",
+    "product_zh": "维生素/矿物质/蛋白质及非常规膳食成分（其他未列名）",
+    "note": "盐酸小檗碱（Berberine HCl / 黄连素）是黄连、黄柏、北美黄连等植物的生物碱单体，作膳食补充剂原料，按 54Y-99 Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C. 兜底。为何不用 54F-99：官方全表 54 F 类里 Herbals & Botanicals (not Teas), N.E.C. 与 Swedish Bilberry（越橘）共用 F-99 两位码，反译结果只显示 Swedish Bilberry，品名与代码描述不符易被复核打回；54Y-99 唯一对应 N.E.C. 描述，无歧义。20A~F-21 Berberis Dumetorum/Barberry 是小檗果实/果酱/果汁（20 行业水果），非提取物；54E-99 为草本茶饮 N.E.C.；若为已获批人用药品制剂另按 6x 行业核对。54 行业 Subclass/PIC 为专用清单（不套通用 G=塑料/T=包装），须在官方 Option 2 实选，首票 Option 4 Verify"
   },
   "小檗碱": {
     "industry": "54",
-    "class_product": "F-99",
-    "note": "盐酸小檗碱（Berberine HCl / Berberine Hydrochloride，黄连素）是黄连、黄柏、北美黄连（Goldenseal）等植物中提取的生物碱单体，常作膳食补充剂原料（血糖/代谢类），按 54 行业 Herbal & Botanicals (not Teas) 兜底：54F-99 Herbals & Botanicals (not Teas), N.E.C.。官方全表 26,357 行无 berberine / goldenseal / hydrastis / coptis 专门条目；20A~F-21 Berberis Dumetorum / Barberry 是**小檗果实及其果酱果汁**（20 行业水果），不是小檗碱提取物，勿用；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类表，纯生物碱单体不属茶饮。若为已获批人用药品制剂，不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
-    "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
-    "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
+    "class_product": "Y-99",
+    "product_en": "Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C.",
+    "product_zh": "维生素/矿物质/蛋白质及非常规膳食成分（其他未列名）",
+    "note": "盐酸小檗碱（Berberine HCl / 黄连素）是黄连、黄柏、北美黄连等植物的生物碱单体，作膳食补充剂原料，按 54Y-99 Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C. 兜底。为何不用 54F-99：官方全表 54 F 类里 Herbals & Botanicals (not Teas), N.E.C. 与 Swedish Bilberry（越橘）共用 F-99 两位码，反译结果只显示 Swedish Bilberry，品名与代码描述不符易被复核打回；54Y-99 唯一对应 N.E.C. 描述，无歧义。20A~F-21 Berberis Dumetorum/Barberry 是小檗果实/果酱/果汁（20 行业水果），非提取物；54E-99 为草本茶饮 N.E.C.；若为已获批人用药品制剂另按 6x 行业核对。54 行业 Subclass/PIC 为专用清单（不套通用 G=塑料/T=包装），须在官方 Option 2 实选，首票 Option 4 Verify"
   },
   "黄连素": {
     "industry": "54",
-    "class_product": "F-99",
-    "note": "盐酸小檗碱（Berberine HCl / Berberine Hydrochloride，黄连素）是黄连、黄柏、北美黄连（Goldenseal）等植物中提取的生物碱单体，常作膳食补充剂原料（血糖/代谢类），按 54 行业 Herbal & Botanicals (not Teas) 兜底：54F-99 Herbals & Botanicals (not Teas), N.E.C.。官方全表 26,357 行无 berberine / goldenseal / hydrastis / coptis 专门条目；20A~F-21 Berberis Dumetorum / Barberry 是**小檗果实及其果酱果汁**（20 行业水果），不是小檗碱提取物，勿用；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类表，纯生物碱单体不属茶饮。若为已获批人用药品制剂，不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
-    "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
-    "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
+    "class_product": "Y-99",
+    "product_en": "Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C.",
+    "product_zh": "维生素/矿物质/蛋白质及非常规膳食成分（其他未列名）",
+    "note": "盐酸小檗碱（Berberine HCl / 黄连素）是黄连、黄柏、北美黄连等植物的生物碱单体，作膳食补充剂原料，按 54Y-99 Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C. 兜底。为何不用 54F-99：官方全表 54 F 类里 Herbals & Botanicals (not Teas), N.E.C. 与 Swedish Bilberry（越橘）共用 F-99 两位码，反译结果只显示 Swedish Bilberry，品名与代码描述不符易被复核打回；54Y-99 唯一对应 N.E.C. 描述，无歧义。20A~F-21 Berberis Dumetorum/Barberry 是小檗果实/果酱/果汁（20 行业水果），非提取物；54E-99 为草本茶饮 N.E.C.；若为已获批人用药品制剂另按 6x 行业核对。54 行业 Subclass/PIC 为专用清单（不套通用 G=塑料/T=包装），须在官方 Option 2 实选，首票 Option 4 Verify"
   },
   "盐酸黄连素": {
     "industry": "54",
-    "class_product": "F-99",
-    "note": "盐酸小檗碱（Berberine HCl / Berberine Hydrochloride，黄连素）是黄连、黄柏、北美黄连（Goldenseal）等植物中提取的生物碱单体，常作膳食补充剂原料（血糖/代谢类），按 54 行业 Herbal & Botanicals (not Teas) 兜底：54F-99 Herbals & Botanicals (not Teas), N.E.C.。官方全表 26,357 行无 berberine / goldenseal / hydrastis / coptis 专门条目；20A~F-21 Berberis Dumetorum / Barberry 是**小檗果实及其果酱果汁**（20 行业水果），不是小檗碱提取物，勿用；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类表，纯生物碱单体不属茶饮。若为已获批人用药品制剂，不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
-    "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
-    "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
+    "class_product": "Y-99",
+    "product_en": "Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C.",
+    "product_zh": "维生素/矿物质/蛋白质及非常规膳食成分（其他未列名）",
+    "note": "盐酸小檗碱（Berberine HCl / 黄连素）是黄连、黄柏、北美黄连等植物的生物碱单体，作膳食补充剂原料，按 54Y-99 Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C. 兜底。为何不用 54F-99：官方全表 54 F 类里 Herbals & Botanicals (not Teas), N.E.C. 与 Swedish Bilberry（越橘）共用 F-99 两位码，反译结果只显示 Swedish Bilberry，品名与代码描述不符易被复核打回；54Y-99 唯一对应 N.E.C. 描述，无歧义。20A~F-21 Berberis Dumetorum/Barberry 是小檗果实/果酱/果汁（20 行业水果），非提取物；54E-99 为草本茶饮 N.E.C.；若为已获批人用药品制剂另按 6x 行业核对。54 行业 Subclass/PIC 为专用清单（不套通用 G=塑料/T=包装），须在官方 Option 2 实选，首票 Option 4 Verify"
   },
   "石杉碱甲": {
     "industry": "54",
-    "class_product": "F-99",
-    "note": "石杉碱甲（Huperzine A，1% 规格）是蛇足石杉（Huperzia serrata，toothed clubmoss）提取的倍半萜生物碱，作膳食补充剂原料（记忆/认知类），按 54F-99 Herbals & Botanicals (not Teas), N.E.C.（草本及植物制剂，非茶饮，其他未列名）兜底。官方全表 26,357 行无 huperzine / huperzia / clubmoss 专门条目（54E-91/F-91 是 Boswellia serrata 乳香，仅种加词 serrata 相同，无关）；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类，纯石杉碱甲原料不属茶饮。若报的是已获批人用药品制剂（如石杉碱甲片），不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
-    "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
-    "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
+    "class_product": "Y-99",
+    "product_en": "Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C.",
+    "product_zh": "维生素/矿物质/蛋白质及非常规膳食成分（其他未列名）",
+    "note": "石杉碱甲（Huperzine A，1%）是蛇足石杉（Huperzia serrata）提取的生物碱，作膳食补充剂原料，按 54Y-99 Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C. 兜底。为何不用 54F-99：官方全表 54 F 类里 Herbals & Botanicals (not Teas), N.E.C. 与 Swedish Bilberry（越橘）共用 F-99 两位码，反译只显示 Swedish Bilberry，易与报单品名对不上；54Y-99 唯一对应 N.E.C. 描述，无歧义。官方全表无 huperzine/huperzia/clubmoss 专门条目（54E/F-91 是 Boswellia serrata 乳香，无关）；54E-99 为草本茶饮 N.E.C.；若为已获批人用药品制剂（石杉碱甲片）另按 6x 行业核对。54 行业 Subclass/PIC 为专用清单，须在官方 Option 2 实选，首票 Option 4 Verify"
   },
   "石杉碱": {
     "industry": "54",
-    "class_product": "F-99",
-    "note": "石杉碱甲（Huperzine A，1% 规格）是蛇足石杉（Huperzia serrata，toothed clubmoss）提取的倍半萜生物碱，作膳食补充剂原料（记忆/认知类），按 54F-99 Herbals & Botanicals (not Teas), N.E.C.（草本及植物制剂，非茶饮，其他未列名）兜底。官方全表 26,357 行无 huperzine / huperzia / clubmoss 专门条目（54E-91/F-91 是 Boswellia serrata 乳香，仅种加词 serrata 相同，无关）；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类，纯石杉碱甲原料不属茶饮。若报的是已获批人用药品制剂（如石杉碱甲片），不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
-    "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
-    "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
+    "class_product": "Y-99",
+    "product_en": "Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C.",
+    "product_zh": "维生素/矿物质/蛋白质及非常规膳食成分（其他未列名）",
+    "note": "石杉碱甲（Huperzine A，1%）是蛇足石杉（Huperzia serrata）提取的生物碱，作膳食补充剂原料，按 54Y-99 Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C. 兜底。为何不用 54F-99：官方全表 54 F 类里 Herbals & Botanicals (not Teas), N.E.C. 与 Swedish Bilberry（越橘）共用 F-99 两位码，反译只显示 Swedish Bilberry，易与报单品名对不上；54Y-99 唯一对应 N.E.C. 描述，无歧义。官方全表无 huperzine/huperzia/clubmoss 专门条目（54E/F-91 是 Boswellia serrata 乳香，无关）；54E-99 为草本茶饮 N.E.C.；若为已获批人用药品制剂（石杉碱甲片）另按 6x 行业核对。54 行业 Subclass/PIC 为专用清单，须在官方 Option 2 实选，首票 Option 4 Verify"
   },
   "蛇足石杉提取物": {
     "industry": "54",
-    "class_product": "F-99",
-    "note": "石杉碱甲（Huperzine A，1% 规格）是蛇足石杉（Huperzia serrata，toothed clubmoss）提取的倍半萜生物碱，作膳食补充剂原料（记忆/认知类），按 54F-99 Herbals & Botanicals (not Teas), N.E.C.（草本及植物制剂，非茶饮，其他未列名）兜底。官方全表 26,357 行无 huperzine / huperzia / clubmoss 专门条目（54E-91/F-91 是 Boswellia serrata 乳香，仅种加词 serrata 相同，无关）；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类，纯石杉碱甲原料不属茶饮。若报的是已获批人用药品制剂（如石杉碱甲片），不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
-    "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
-    "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
+    "class_product": "Y-99",
+    "product_en": "Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C.",
+    "product_zh": "维生素/矿物质/蛋白质及非常规膳食成分（其他未列名）",
+    "note": "石杉碱甲（Huperzine A，1%）是蛇足石杉（Huperzia serrata）提取的生物碱，作膳食补充剂原料，按 54Y-99 Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C. 兜底。为何不用 54F-99：官方全表 54 F 类里 Herbals & Botanicals (not Teas), N.E.C. 与 Swedish Bilberry（越橘）共用 F-99 两位码，反译只显示 Swedish Bilberry，易与报单品名对不上；54Y-99 唯一对应 N.E.C. 描述，无歧义。官方全表无 huperzine/huperzia/clubmoss 专门条目（54E/F-91 是 Boswellia serrata 乳香，无关）；54E-99 为草本茶饮 N.E.C.；若为已获批人用药品制剂（石杉碱甲片）另按 6x 行业核对。54 行业 Subclass/PIC 为专用清单，须在官方 Option 2 实选，首票 Option 4 Verify"
   },
   "蛇足石杉": {
     "industry": "54",
-    "class_product": "F-99",
-    "note": "石杉碱甲（Huperzine A，1% 规格）是蛇足石杉（Huperzia serrata，toothed clubmoss）提取的倍半萜生物碱，作膳食补充剂原料（记忆/认知类），按 54F-99 Herbals & Botanicals (not Teas), N.E.C.（草本及植物制剂，非茶饮，其他未列名）兜底。官方全表 26,357 行无 huperzine / huperzia / clubmoss 专门条目（54E-91/F-91 是 Boswellia serrata 乳香，仅种加词 serrata 相同，无关）；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类，纯石杉碱甲原料不属茶饮。若报的是已获批人用药品制剂（如石杉碱甲片），不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
-    "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
-    "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
+    "class_product": "Y-99",
+    "product_en": "Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C.",
+    "product_zh": "维生素/矿物质/蛋白质及非常规膳食成分（其他未列名）",
+    "note": "石杉碱甲（Huperzine A，1%）是蛇足石杉（Huperzia serrata）提取的生物碱，作膳食补充剂原料，按 54Y-99 Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C. 兜底。为何不用 54F-99：官方全表 54 F 类里 Herbals & Botanicals (not Teas), N.E.C. 与 Swedish Bilberry（越橘）共用 F-99 两位码，反译只显示 Swedish Bilberry，易与报单品名对不上；54Y-99 唯一对应 N.E.C. 描述，无歧义。官方全表无 huperzine/huperzia/clubmoss 专门条目（54E/F-91 是 Boswellia serrata 乳香，无关）；54E-99 为草本茶饮 N.E.C.；若为已获批人用药品制剂（石杉碱甲片）另按 6x 行业核对。54 行业 Subclass/PIC 为专用清单，须在官方 Option 2 实选，首票 Option 4 Verify"
   },
   "千层塔提取物": {
     "industry": "54",
-    "class_product": "F-99",
-    "note": "石杉碱甲（Huperzine A，1% 规格）是蛇足石杉（Huperzia serrata，toothed clubmoss）提取的倍半萜生物碱，作膳食补充剂原料（记忆/认知类），按 54F-99 Herbals & Botanicals (not Teas), N.E.C.（草本及植物制剂，非茶饮，其他未列名）兜底。官方全表 26,357 行无 huperzine / huperzia / clubmoss 专门条目（54E-91/F-91 是 Boswellia serrata 乳香，仅种加词 serrata 相同，无关）；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类，纯石杉碱甲原料不属茶饮。若报的是已获批人用药品制剂（如石杉碱甲片），不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
-    "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
-    "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
+    "class_product": "Y-99",
+    "product_en": "Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C.",
+    "product_zh": "维生素/矿物质/蛋白质及非常规膳食成分（其他未列名）",
+    "note": "石杉碱甲（Huperzine A，1%）是蛇足石杉（Huperzia serrata）提取的生物碱，作膳食补充剂原料，按 54Y-99 Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C. 兜底。为何不用 54F-99：官方全表 54 F 类里 Herbals & Botanicals (not Teas), N.E.C. 与 Swedish Bilberry（越橘）共用 F-99 两位码，反译只显示 Swedish Bilberry，易与报单品名对不上；54Y-99 唯一对应 N.E.C. 描述，无歧义。官方全表无 huperzine/huperzia/clubmoss 专门条目（54E/F-91 是 Boswellia serrata 乳香，无关）；54E-99 为草本茶饮 N.E.C.；若为已获批人用药品制剂（石杉碱甲片）另按 6x 行业核对。54 行业 Subclass/PIC 为专用清单，须在官方 Option 2 实选，首票 Option 4 Verify"
   },
   "欧米伽-3脂肪酸": {
     "industry": "54",
@@ -396,5 +396,40 @@
     "product_en": "Tilapia",
     "product_zh": "罗非鱼",
     "note": "野生捕捞/未体现养殖的罗非鱼按 16A-58 Tilapia（16 行业 A 类 Fish，未裹粉未烟熏），完整码参考 16AGD58（G 塑料软包 + D 生鲜冷冻，官方 API 实测 valid）；养殖收获优先 16X-06（16XGD06）。16XGD58 组合不存在（invalid）。第4/5位按包装与工艺选，首票 Option 4 Verify"
+  },
+  "橄榄提取物": {
+    "industry": "54",
+    "class_product": "Y-99",
+    "product_en": "Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C.",
+    "product_zh": "维生素/矿物质/蛋白质及非常规膳食成分（其他未列名）",
+    "note": "橄榄提取物（Olive Extract / 橄榄叶提取物 Olive Leaf Extract，常为羟基酪醇/橄榄多酚类膳食补充剂原料）：官方全表 26,357 行无 olive leaf / olea europaea / olive extract 条目（橄榄油、油橄榄果渣属 26 行业油脂，橄榄果/果酱属 21 行业核果，均非提取物），按 54Y-99 Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C. 兜底。若实为橄榄油/果渣油→26A/B 而非本节；作为食品调味/配料用另核 21/26/28；作为着色/抗氧化食品添加剂用途另核 46/50。54 行业 Subclass/PIC 为专用清单，须在官方 Option 2 实选，首票 Option 4 Verify"
+  },
+  "橄榄叶提取物": {
+    "industry": "54",
+    "class_product": "Y-99",
+    "product_en": "Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C.",
+    "product_zh": "维生素/矿物质/蛋白质及非常规膳食成分（其他未列名）",
+    "note": "橄榄提取物（Olive Extract / 橄榄叶提取物 Olive Leaf Extract，常为羟基酪醇/橄榄多酚类膳食补充剂原料）：官方全表 26,357 行无 olive leaf / olea europaea / olive extract 条目（橄榄油、油橄榄果渣属 26 行业油脂，橄榄果/果酱属 21 行业核果，均非提取物），按 54Y-99 Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C. 兜底。若实为橄榄油/果渣油→26A/B 而非本节；作为食品调味/配料用另核 21/26/28；作为着色/抗氧化食品添加剂用途另核 46/50。54 行业 Subclass/PIC 为专用清单，须在官方 Option 2 实选，首票 Option 4 Verify"
+  },
+  "油橄榄叶提取物": {
+    "industry": "54",
+    "class_product": "Y-99",
+    "product_en": "Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C.",
+    "product_zh": "维生素/矿物质/蛋白质及非常规膳食成分（其他未列名）",
+    "note": "橄榄提取物（Olive Extract / 橄榄叶提取物 Olive Leaf Extract，常为羟基酪醇/橄榄多酚类膳食补充剂原料）：官方全表 26,357 行无 olive leaf / olea europaea / olive extract 条目（橄榄油、油橄榄果渣属 26 行业油脂，橄榄果/果酱属 21 行业核果，均非提取物），按 54Y-99 Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C. 兜底。若实为橄榄油/果渣油→26A/B 而非本节；作为食品调味/配料用另核 21/26/28；作为着色/抗氧化食品添加剂用途另核 46/50。54 行业 Subclass/PIC 为专用清单，须在官方 Option 2 实选，首票 Option 4 Verify"
+  },
+  "橄榄果提取物": {
+    "industry": "54",
+    "class_product": "Y-99",
+    "product_en": "Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C.",
+    "product_zh": "维生素/矿物质/蛋白质及非常规膳食成分（其他未列名）",
+    "note": "橄榄提取物（Olive Extract / 橄榄叶提取物 Olive Leaf Extract，常为羟基酪醇/橄榄多酚类膳食补充剂原料）：官方全表 26,357 行无 olive leaf / olea europaea / olive extract 条目（橄榄油、油橄榄果渣属 26 行业油脂，橄榄果/果酱属 21 行业核果，均非提取物），按 54Y-99 Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C. 兜底。若实为橄榄油/果渣油→26A/B 而非本节；作为食品调味/配料用另核 21/26/28；作为着色/抗氧化食品添加剂用途另核 46/50。54 行业 Subclass/PIC 为专用清单，须在官方 Option 2 实选，首票 Option 4 Verify"
+  },
+  "橄榄多酚提取物": {
+    "industry": "54",
+    "class_product": "Y-99",
+    "product_en": "Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C.",
+    "product_zh": "维生素/矿物质/蛋白质及非常规膳食成分（其他未列名）",
+    "note": "橄榄提取物（Olive Extract / 橄榄叶提取物 Olive Leaf Extract，常为羟基酪醇/橄榄多酚类膳食补充剂原料）：官方全表 26,357 行无 olive leaf / olea europaea / olive extract 条目（橄榄油、油橄榄果渣属 26 行业油脂，橄榄果/果酱属 21 行业核果，均非提取物），按 54Y-99 Vitamin, Mineral, Proteins and Unconventional Dietary Specialities For Humans and Animals, N.E.C. 兜底。若实为橄榄油/果渣油→26A/B 而非本节；作为食品调味/配料用另核 21/26/28；作为着色/抗氧化食品添加剂用途另核 46/50。54 行业 Subclass/PIC 为专用清单，须在官方 Option 2 实选，首票 Option 4 Verify"
   }
 }

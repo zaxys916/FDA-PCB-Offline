@@ -28,3 +28,9 @@ __pycache__/
 # 官方全表快照与变更报告（派生数据，不入库）
 official_snapshots/
 official_diffs/
+
+# 别名文件编辑备份（临时）
+*.bak
+*.bak[0-9]*
+en_aliases.json.bak*
+zh_aliases.json.bak*
