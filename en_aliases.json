@@ -376,5 +376,61 @@
     "note": "Omega-3 脂肪酸（Omega-3 Fatty Acids，EPA/DHA 鱼油来源或浓缩酯型）作膳食补充剂/食品配料，对应官方条目 54H-05 Omega-3 (Fats and Lipid Substances)（54 行业 脂肪与脂质类）。区分：鱼油本身（未富集）54H-04 Fish Oil；处方药级 Omega-3-Acid Ethyl Esters（如降甘油三酯药 Lovaza）是 62B-14（62 人用药品行业），不按膳食补充剂走 54；70E-20 Fatty acids 是动物饲料行业，勿用；强化食品成品另按 41 行业或对应食品行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型（软胶囊/油液/粉）选定，首票须 Option 4 Verify",
     "product_en": "Omega-3 (Fats and Lipid Substances)",
     "product_zh": "欧米伽-3（脂肪与脂质类）"
+  },
+  "frozen breaded butterfly shrimp": {
+    "industry": "16",
+    "class_product": "K-05",
+    "note": "冷冻裹粉蝴蝶虾（Frozen Breaded Butterfly Shrimp）按官方条目 16K-05 Shrimp & Prawns, Breaded（虾/对虾，裹面包屑）归类，行业 16 渔业/海产品（Fishery/Seafood Products）。同行业区分：未裹粉的原虾/冻虾 16J-05 Shrimp & Prawns；虾饼/虾球 16L-05；仿虾 16R-03；水产养殖来源 16X-21；虾酱 16Y-12；混合菜式 16W-*。16 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋/PE 袋、H 硬塑盒/瓶罐、C 玻璃、E 金属、F 纸、M 多容器、V 真空/气调）选，第 5 位按工艺（生冻未热处理用 D 生鲜冷冻；预炸/熟制等热处理用 N；具体以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Shrimp & Prawns, Breaded",
+    "product_zh": "虾（裹面包屑）"
+  },
+  "breaded butterfly shrimp": {
+    "industry": "16",
+    "class_product": "K-05",
+    "note": "冷冻裹粉蝴蝶虾（Frozen Breaded Butterfly Shrimp）按官方条目 16K-05 Shrimp & Prawns, Breaded（虾/对虾，裹面包屑）归类，行业 16 渔业/海产品（Fishery/Seafood Products）。同行业区分：未裹粉的原虾/冻虾 16J-05 Shrimp & Prawns；虾饼/虾球 16L-05；仿虾 16R-03；水产养殖来源 16X-21；虾酱 16Y-12；混合菜式 16W-*。16 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋/PE 袋、H 硬塑盒/瓶罐、C 玻璃、E 金属、F 纸、M 多容器、V 真空/气调）选，第 5 位按工艺（生冻未热处理用 D 生鲜冷冻；预炸/熟制等热处理用 N；具体以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Shrimp & Prawns, Breaded",
+    "product_zh": "虾（裹面包屑）"
+  },
+  "butterfly shrimp": {
+    "industry": "16",
+    "class_product": "K-05",
+    "note": "冷冻裹粉蝴蝶虾（Frozen Breaded Butterfly Shrimp）按官方条目 16K-05 Shrimp & Prawns, Breaded（虾/对虾，裹面包屑）归类，行业 16 渔业/海产品（Fishery/Seafood Products）。同行业区分：未裹粉的原虾/冻虾 16J-05 Shrimp & Prawns；虾饼/虾球 16L-05；仿虾 16R-03；水产养殖来源 16X-21；虾酱 16Y-12；混合菜式 16W-*。16 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋/PE 袋、H 硬塑盒/瓶罐、C 玻璃、E 金属、F 纸、M 多容器、V 真空/气调）选，第 5 位按工艺（生冻未热处理用 D 生鲜冷冻；预炸/熟制等热处理用 N；具体以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Shrimp & Prawns, Breaded",
+    "product_zh": "虾（裹面包屑）"
+  },
+  "frozen breaded shrimp": {
+    "industry": "16",
+    "class_product": "K-05",
+    "note": "冷冻裹粉蝴蝶虾（Frozen Breaded Butterfly Shrimp）按官方条目 16K-05 Shrimp & Prawns, Breaded（虾/对虾，裹面包屑）归类，行业 16 渔业/海产品（Fishery/Seafood Products）。同行业区分：未裹粉的原虾/冻虾 16J-05 Shrimp & Prawns；虾饼/虾球 16L-05；仿虾 16R-03；水产养殖来源 16X-21；虾酱 16Y-12；混合菜式 16W-*。16 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋/PE 袋、H 硬塑盒/瓶罐、C 玻璃、E 金属、F 纸、M 多容器、V 真空/气调）选，第 5 位按工艺（生冻未热处理用 D 生鲜冷冻；预炸/熟制等热处理用 N；具体以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Shrimp & Prawns, Breaded",
+    "product_zh": "虾（裹面包屑）"
+  },
+  "breaded shrimp": {
+    "industry": "16",
+    "class_product": "K-05",
+    "note": "冷冻裹粉蝴蝶虾（Frozen Breaded Butterfly Shrimp）按官方条目 16K-05 Shrimp & Prawns, Breaded（虾/对虾，裹面包屑）归类，行业 16 渔业/海产品（Fishery/Seafood Products）。同行业区分：未裹粉的原虾/冻虾 16J-05 Shrimp & Prawns；虾饼/虾球 16L-05；仿虾 16R-03；水产养殖来源 16X-21；虾酱 16Y-12；混合菜式 16W-*。16 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋/PE 袋、H 硬塑盒/瓶罐、C 玻璃、E 金属、F 纸、M 多容器、V 真空/气调）选，第 5 位按工艺（生冻未热处理用 D 生鲜冷冻；预炸/熟制等热处理用 N；具体以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Shrimp & Prawns, Breaded",
+    "product_zh": "虾（裹面包屑）"
+  },
+  "frozen breaded prawn": {
+    "industry": "16",
+    "class_product": "K-05",
+    "note": "冷冻裹粉蝴蝶虾（Frozen Breaded Butterfly Shrimp）按官方条目 16K-05 Shrimp & Prawns, Breaded（虾/对虾，裹面包屑）归类，行业 16 渔业/海产品（Fishery/Seafood Products）。同行业区分：未裹粉的原虾/冻虾 16J-05 Shrimp & Prawns；虾饼/虾球 16L-05；仿虾 16R-03；水产养殖来源 16X-21；虾酱 16Y-12；混合菜式 16W-*。16 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋/PE 袋、H 硬塑盒/瓶罐、C 玻璃、E 金属、F 纸、M 多容器、V 真空/气调）选，第 5 位按工艺（生冻未热处理用 D 生鲜冷冻；预炸/熟制等热处理用 N；具体以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Shrimp & Prawns, Breaded",
+    "product_zh": "虾（裹面包屑）"
+  },
+  "breaded prawns": {
+    "industry": "16",
+    "class_product": "K-05",
+    "note": "冷冻裹粉蝴蝶虾（Frozen Breaded Butterfly Shrimp）按官方条目 16K-05 Shrimp & Prawns, Breaded（虾/对虾，裹面包屑）归类，行业 16 渔业/海产品（Fishery/Seafood Products）。同行业区分：未裹粉的原虾/冻虾 16J-05 Shrimp & Prawns；虾饼/虾球 16L-05；仿虾 16R-03；水产养殖来源 16X-21；虾酱 16Y-12；混合菜式 16W-*。16 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋/PE 袋、H 硬塑盒/瓶罐、C 玻璃、E 金属、F 纸、M 多容器、V 真空/气调）选，第 5 位按工艺（生冻未热处理用 D 生鲜冷冻；预炸/熟制等热处理用 N；具体以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Shrimp & Prawns, Breaded",
+    "product_zh": "虾（裹面包屑）"
+  },
+  "breaded prawn": {
+    "industry": "16",
+    "class_product": "K-05",
+    "note": "冷冻裹粉蝴蝶虾（Frozen Breaded Butterfly Shrimp）按官方条目 16K-05 Shrimp & Prawns, Breaded（虾/对虾，裹面包屑）归类，行业 16 渔业/海产品（Fishery/Seafood Products）。同行业区分：未裹粉的原虾/冻虾 16J-05 Shrimp & Prawns；虾饼/虾球 16L-05；仿虾 16R-03；水产养殖来源 16X-21；虾酱 16Y-12；混合菜式 16W-*。16 行业通用 14/17 表已核实：第 4 位按包装（G 软塑袋/PE 袋、H 硬塑盒/瓶罐、C 玻璃、E 金属、F 纸、M 多容器、V 真空/气调）选，第 5 位按工艺（生冻未热处理用 D 生鲜冷冻；预炸/熟制等热处理用 N；具体以官方 Option 2 下拉为准），首票须官方 Option 4 Verify",
+    "product_en": "Shrimp & Prawns, Breaded",
+    "product_zh": "虾（裹面包屑）"
   }
 }
