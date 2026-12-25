@@ -249,5 +249,40 @@
     "note": "石杉碱甲（Huperzine A，1% 规格）是蛇足石杉（Huperzia serrata，toothed clubmoss）提取的倍半萜生物碱，作膳食补充剂原料（记忆/认知类），按 54F-99 Herbals & Botanicals (not Teas), N.E.C.（草本及植物制剂，非茶饮，其他未列名）兜底。官方全表 26,357 行无 huperzine / huperzia / clubmoss 专门条目（54E-91/F-91 是 Boswellia serrata 乳香，仅种加词 serrata 相同，无关）；54E 为草本茶饮形态、54J/K 为 Herbal & Botanicals II 专类，纯石杉碱甲原料不属茶饮。若报的是已获批人用药品制剂（如石杉碱甲片），不归 54 行业，另按人用药品 6x 行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型选定，首票须 Option 4 Verify",
     "product_en": "Herbals & Botanicals (not Teas), N.E.C.",
     "product_zh": "草本及植物制剂（非茶饮，其他未列名）"
+  },
+  "欧米伽-3脂肪酸": {
+    "industry": "54",
+    "class_product": "H-05",
+    "note": "Omega-3 脂肪酸（Omega-3 Fatty Acids，EPA/DHA 鱼油来源或浓缩酯型）作膳食补充剂/食品配料，对应官方条目 54H-05 Omega-3 (Fats and Lipid Substances)（54 行业 脂肪与脂质类）。区分：鱼油本身（未富集）54H-04 Fish Oil；处方药级 Omega-3-Acid Ethyl Esters（如降甘油三酯药 Lovaza）是 62B-14（62 人用药品行业），不按膳食补充剂走 54；70E-20 Fatty acids 是动物饲料行业，勿用；强化食品成品另按 41 行业或对应食品行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型（软胶囊/油液/粉）选定，首票须 Option 4 Verify",
+    "product_en": "Omega-3 (Fats and Lipid Substances)",
+    "product_zh": "欧米伽-3（脂肪与脂质类）"
+  },
+  "欧米伽3脂肪酸": {
+    "industry": "54",
+    "class_product": "H-05",
+    "note": "Omega-3 脂肪酸（Omega-3 Fatty Acids，EPA/DHA 鱼油来源或浓缩酯型）作膳食补充剂/食品配料，对应官方条目 54H-05 Omega-3 (Fats and Lipid Substances)（54 行业 脂肪与脂质类）。区分：鱼油本身（未富集）54H-04 Fish Oil；处方药级 Omega-3-Acid Ethyl Esters（如降甘油三酯药 Lovaza）是 62B-14（62 人用药品行业），不按膳食补充剂走 54；70E-20 Fatty acids 是动物饲料行业，勿用；强化食品成品另按 41 行业或对应食品行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型（软胶囊/油液/粉）选定，首票须 Option 4 Verify",
+    "product_en": "Omega-3 (Fats and Lipid Substances)",
+    "product_zh": "欧米伽-3（脂肪与脂质类）"
+  },
+  "ω-3脂肪酸": {
+    "industry": "54",
+    "class_product": "H-05",
+    "note": "Omega-3 脂肪酸（Omega-3 Fatty Acids，EPA/DHA 鱼油来源或浓缩酯型）作膳食补充剂/食品配料，对应官方条目 54H-05 Omega-3 (Fats and Lipid Substances)（54 行业 脂肪与脂质类）。区分：鱼油本身（未富集）54H-04 Fish Oil；处方药级 Omega-3-Acid Ethyl Esters（如降甘油三酯药 Lovaza）是 62B-14（62 人用药品行业），不按膳食补充剂走 54；70E-20 Fatty acids 是动物饲料行业，勿用；强化食品成品另按 41 行业或对应食品行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型（软胶囊/油液/粉）选定，首票须 Option 4 Verify",
+    "product_en": "Omega-3 (Fats and Lipid Substances)",
+    "product_zh": "欧米伽-3（脂肪与脂质类）"
+  },
+  "欧米伽-3": {
+    "industry": "54",
+    "class_product": "H-05",
+    "note": "Omega-3 脂肪酸（Omega-3 Fatty Acids，EPA/DHA 鱼油来源或浓缩酯型）作膳食补充剂/食品配料，对应官方条目 54H-05 Omega-3 (Fats and Lipid Substances)（54 行业 脂肪与脂质类）。区分：鱼油本身（未富集）54H-04 Fish Oil；处方药级 Omega-3-Acid Ethyl Esters（如降甘油三酯药 Lovaza）是 62B-14（62 人用药品行业），不按膳食补充剂走 54；70E-20 Fatty acids 是动物饲料行业，勿用；强化食品成品另按 41 行业或对应食品行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型（软胶囊/油液/粉）选定，首票须 Option 4 Verify",
+    "product_en": "Omega-3 (Fats and Lipid Substances)",
+    "product_zh": "欧米伽-3（脂肪与脂质类）"
+  },
+  "omega-3脂肪酸": {
+    "industry": "54",
+    "class_product": "H-05",
+    "note": "Omega-3 脂肪酸（Omega-3 Fatty Acids，EPA/DHA 鱼油来源或浓缩酯型）作膳食补充剂/食品配料，对应官方条目 54H-05 Omega-3 (Fats and Lipid Substances)（54 行业 脂肪与脂质类）。区分：鱼油本身（未富集）54H-04 Fish Oil；处方药级 Omega-3-Acid Ethyl Esters（如降甘油三酯药 Lovaza）是 62B-14（62 人用药品行业），不按膳食补充剂走 54；70E-20 Fatty acids 是动物饲料行业，勿用；强化食品成品另按 41 行业或对应食品行业核对。54 行业 Subclass/PIC 下拉未核实，第 4/5 位须在官方 Option 2/PCB 按剂型（软胶囊/油液/粉）选定，首票须 Option 4 Verify",
+    "product_en": "Omega-3 (Fats and Lipid Substances)",
+    "product_zh": "欧米伽-3（脂肪与脂质类）"
   }
 }
